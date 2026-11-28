@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sat, 28 Nov 2026 00:16:17 +0000`
-> 114 articles (30 derniers jours)
+> Derniere mise a jour : `Sat, 28 Nov 2026 17:25:30 +0000`
+> 111 articles (30 derniers jours)
 
 ---
 
@@ -890,29 +890,5 @@
 `Fri, 30 Oct 2026 09:02:51 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNZElnUDRmM2xQN29teUJXVXFnLXEwWENIUTVDdHd4TS1PNlBmbS0xSktwOGZaeHU2SDhvVlQyRDlfbG1ON3pmeHNCMERjcU1CWGhCSmxIeUw0MnhmMEphcHZjWTB1RHV4cmFfZWhtcmpDOURGUjJHdVk5U3pZU0otRFFOdXR1T2txd2w1N21GaGpaRnFrb2Z1NXBtdzFqQ2VNSTJVR1FiaGhhV0c2S2diclpnYlVVTWs?oc=5" target="_blank">L'emploi fait du surplace dans une économie française en panne</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [On ne s'est pas encore fâchés »﻿ : le patronat et les syndicats lancent les négociations sur la réforme des arrêts maladie - Les Echos](https://news.google.com/rss/articles/CBMigAJBVV95cUxOaXU4YmhDOFhQRXdhY0lQSmZUN18zLXRSSDlnMEhUb1lzQ1lKWXc3U3E3Y3NWR3FVU2xjNFdnR3RvS0Y0dFJ6RFFiazlDUzBwN1M2b1REeUxMQkhWczFhVGtwUG9OQlhPWktOek9Mc0U1RFc0NURTREtTTGFHVDFLZnZPTUxPT1BWMFlfVHZfX0tFY0Y4ZEJxeW9PamxEc3FQZVoydndYUS0tUlBRc1VKcjU5c3p3U19yMTNpb1BtN2V5TV9PZDFOTEJUX2swTDNqYUh4QTdQUHNBbWlPd0VlR2F0WjJXQlBiRjl3U0tINDZubFl5U3Z3bUtwajVhS3ky?oc=5)
-
-`Thu, 29 Oct 2026 17:11:16 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxOaXU4YmhDOFhQRXdhY0lQSmZUN18zLXRSSDlnMEhUb1lzQ1lKWXc3U3E3Y3NWR3FVU2xjNFdnR3RvS0Y0dFJ6RFFiazlDUzBwN1M2b1REeUxMQkhWczFhVGtwUG9OQlhPWktOek9Mc0U1RFc0NURTREtTTGFHVDFLZnZPTUxPT1BWMFlfVHZfX0tFY0Y4ZEJxeW9PamxEc3FQZVoydndYUS0tUlBRc1VKcjU5c3p3U19yMTNpb1BtN2V5TV9PZDFOTEJUX2swTDNqYUh4QTdQUHNBbWlPd0VlR2F0WjJXQlBiRjl3U0tINDZubFl5U3Z3bUtwajVhS3ky?oc=5" target="_blank">On ne s'est pas encore fâchés »﻿ : le patronat et les syndicats lancent les négociations sur la réforme des arrêts maladie</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Le patronat et les syndicats ont touché près de 157 millions d'euros de financements en 2025 - Les Echos](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLTFRSldDZU9mV1hOcHpGVmZsR3A1N205VGdmUVNSNGluU203X1hLSmpKeVlWR1pRZ3EwWE4zLVZ5MTVENFBYNGZhY29PUW40M2NJLUJJZktqbnc4UlBoMFlJMUhDMk01ZVFlYVhBZTdiT2RDaVpXNkk5aVYtOUhTb2tXc2M3a2NxWnlQRjZDUUxoX0JKWHJuUkNCRW10YW5ZOXg3ZlhHcXFXUjdlek5Jc0xVSlRCQ282d1kyMzZNWE05TlhVSnhHOUt5RzFqV3p4QWNBNkVLYWplOVo1SjlZ?oc=5)
-
-`Thu, 29 Oct 2026 05:00:26 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLTFRSldDZU9mV1hOcHpGVmZsR3A1N205VGdmUVNSNGluU203X1hLSmpKeVlWR1pRZ3EwWE4zLVZ5MTVENFBYNGZhY29PUW40M2NJLUJJZktqbnc4UlBoMFlJMUhDMk01ZVFlYVhBZTdiT2RDaVpXNkk5aVYtOUhTb2tXc2M3a2NxWnlQRjZDUUxoX0JKWHJuUkNCRW10YW5ZOXg3ZlhHcXFXUjdlek5Jc0xVSlRCQ282d1kyMzZNWE05TlhVSnhHOUt5RzFqV3p4QWNBNkVLYWplOVo1SjlZ?oc=5" target="_blank">Le patronat et les syndicats ont touché près de 157 millions d'euros de financements en 2025</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [SMIC : le gouvernement face à un dilemme entre pouvoir d'achat et emploi - Les Echos](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1d4YmVHejNPbDlsWTl5Q252ZDZCcjBvOXdkMmxNSVV1N01GMnJlOFFta3l4MkFVU2gtUWQtanQ2c2xBcTBvS2xaUlJhUzRtZ01rMGR6WnJHdGVFMXJVRGRZZXdLLWFrSGxLd3oycFFqbU9TTUJabTBZY3pyamlEdkNDUlBLQ0FiUk94VWxVYklZcDZvcmRid0dFTVFmVUd0ZFFidVFmVFpLU2w4LXBwUkNibmRiMmFvUlpLZ0hfandQUQ?oc=5)
-
-`Thu, 29 Oct 2026 11:18:09 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1d4YmVHejNPbDlsWTl5Q252ZDZCcjBvOXdkMmxNSVV1N01GMnJlOFFta3l4MkFVU2gtUWQtanQ2c2xBcTBvS2xaUlJhUzRtZ01rMGR6WnJHdGVFMXJVRGRZZXdLLWFrSGxLd3oycFFqbU9TTUJabTBZY3pyamlEdkNDUlBLQ0FiUk94VWxVYklZcDZvcmRid0dFTVFmVUd0ZFFidVFmVFpLU2w4LXBwUkNibmRiMmFvUlpLZ0hfandQUQ?oc=5" target="_blank">SMIC : le gouvernement face à un dilemme entre pouvoir d'achat et emploi</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
