@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sat, 28 Nov 2026 17:25:30 +0000`
-> 111 articles (30 derniers jours)
+> Derniere mise a jour : `Sun, 29 Nov 2026 17:30:30 +0000`
+> 108 articles (30 derniers jours)
 
 ---
 
@@ -866,29 +866,5 @@
 `Sat, 31 Oct 2026 08:05:28 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGgxWENjVG5weXUtMGtIeFVvSmJRd3ozNnlwSFg4SGFVcTZkcUNEVVdHbmFfUXJXbUZxbk5wN2ZGSXdaMlV4WkNLODlMVlVmUlhkQzJnMmxpY05pa1dGWVhwQWN6SnowbVRwRFBCNWtHT1ZtSE5yY2EwZFRtdjBtVkxZQ0dvbzhtT1JuSEVYbnB6RjVndUJURVdjVllISFh4VGJ3aVlNMElaMzBLSG5HQVNxMTBlUUhab2ZTSWlfaHF6MThodlpTMnNaYzY4cGhBc2c3TW9hMV9hVFdMV3RmbkpCclJERl9J?oc=5" target="_blank">Prix du gazole et du gaz, retraites, petits colis, découverts bancaires… Ce qui change au 1er novembre</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« L'économie est à l'arrêt » : la croissance française encalminée - Les Echos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTF3REtGdnRia1RWQW1hOEpoTGpNRklCSi1jUTEwb1VwQUNaMXNQNnRjYVNHWEVBb25GeVVWVmVBVDMzRXJRTVp6TDZpMUdWVThJZEdOa0JXQW4zVzFGTDRaRi1FdlFhdXlvQ2UyZWo3QjNhLTdCd3JQQmJDaU8yVE1xX0VTTkVLQURveVBRN1oxN2tlQXNjX2ZwS1o4MGEwZjRRM2NQRGdtc2tpTEJYZ2lNa1B1bGdT?oc=5)
-
-`Fri, 30 Oct 2026 07:00:56 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaTF3REtGdnRia1RWQW1hOEpoTGpNRklCSi1jUTEwb1VwQUNaMXNQNnRjYVNHWEVBb25GeVVWVmVBVDMzRXJRTVp6TDZpMUdWVThJZEdOa0JXQW4zVzFGTDRaRi1FdlFhdXlvQ2UyZWo3QjNhLTdCd3JQQmJDaU8yVE1xX0VTTkVLQURveVBRN1oxN2tlQXNjX2ZwS1o4MGEwZjRRM2NQRGdtc2tpTEJYZ2lNa1B1bGdT?oc=5" target="_blank">« L'économie est à l'arrêt » : la croissance française encalminée</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [France : la flambée de l'énergie fait grimper l'inflation au-delà des 3 % - Les Echos](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2Q4LXNFcmllMHpHNzliNHh3NGpxX0l4TUNTSkZjZFkzOEc3TS0xMGhWREJaOWZfMEVScWtCUnNFcXhkbmtwX1BPcTRNRnNjTVNJc0lZc2JXNVNBc2M4cUVTc2hQNWJxTW9XR2dCVTdyQTBLXzFaMnZWWmcwdElDb1p4SHM4QkRadnBGYjRNRF9IS0oyLUU1OGZ0NkNWTE9iVkl4TUVZdWJUeERGbDJSSWlHQmZFaWhLWlJyR2xpQjI5d0VJX3c?oc=5)
-
-`Fri, 30 Oct 2026 10:41:03 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOM2Q4LXNFcmllMHpHNzliNHh3NGpxX0l4TUNTSkZjZFkzOEc3TS0xMGhWREJaOWZfMEVScWtCUnNFcXhkbmtwX1BPcTRNRnNjTVNJc0lZc2JXNVNBc2M4cUVTc2hQNWJxTW9XR2dCVTdyQTBLXzFaMnZWWmcwdElDb1p4SHM4QkRadnBGYjRNRF9IS0oyLUU1OGZ0NkNWTE9iVkl4TUVZdWJUeERGbDJSSWlHQmZFaWhLWlJyR2xpQjI5d0VJX3c?oc=5" target="_blank">France : la flambée de l'énergie fait grimper l'inflation au-delà des 3 %</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [L'emploi fait du surplace dans une économie française en panne - Les Echos](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZElnUDRmM2xQN29teUJXVXFnLXEwWENIUTVDdHd4TS1PNlBmbS0xSktwOGZaeHU2SDhvVlQyRDlfbG1ON3pmeHNCMERjcU1CWGhCSmxIeUw0MnhmMEphcHZjWTB1RHV4cmFfZWhtcmpDOURGUjJHdVk5U3pZU0otRFFOdXR1T2txd2w1N21GaGpaRnFrb2Z1NXBtdzFqQ2VNSTJVR1FiaGhhV0c2S2diclpnYlVVTWs?oc=5)
-
-`Fri, 30 Oct 2026 09:02:51 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNZElnUDRmM2xQN29teUJXVXFnLXEwWENIUTVDdHd4TS1PNlBmbS0xSktwOGZaeHU2SDhvVlQyRDlfbG1ON3pmeHNCMERjcU1CWGhCSmxIeUw0MnhmMEphcHZjWTB1RHV4cmFfZWhtcmpDOURGUjJHdVk5U3pZU0otRFFOdXR1T2txd2w1N21GaGpaRnFrb2Z1NXBtdzFqQ2VNSTJVR1FiaGhhV0c2S2diclpnYlVVTWs?oc=5" target="_blank">L'emploi fait du surplace dans une économie française en panne</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
