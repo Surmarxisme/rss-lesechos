@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Mon, 30 Nov 2026 17:29:36 +0000`
-> 108 articles (30 derniers jours)
+> Derniere mise a jour : `Mon, 30 Nov 2026 22:14:58 +0000`
+> 109 articles (30 derniers jours)
+
+---
+
+### [Peu de salariés du privé échappent au chômage dans leur carrière - Les Echos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2pIQVV3dEZEYmFFaEVWR2dNRGhHR0tHRmVuQ1BiOG1JYmpVdlVrWllQMEhQWHVZVVRMa1hsLUNFMVBzNEtCMDh6ZUo4akZOYnZGQ2pMOFFRVkZudHd3enBrMjV4bjlLTmFJRzJVQkhGb1ZRZXl3eUo4R3lMUzFzRHBBRnVZX1VYVzRiNGFESjg4ZE1tX1R4Zkw3dWpTMFNGdlhxeHRpaXJQeVJnMzVEUi1xcDZabWwwMVY0?oc=5)
+
+`Mon, 30 Nov 2026 17:57:10 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2pIQVV3dEZEYmFFaEVWR2dNRGhHR0tHRmVuQ1BiOG1JYmpVdlVrWllQMEhQWHVZVVRMa1hsLUNFMVBzNEtCMDh6ZUo4akZOYnZGQ2pMOFFRVkZudHd3enBrMjV4bjlLTmFJRzJVQkhGb1ZRZXl3eUo4R3lMUzFzRHBBRnVZX1VYVzRiNGFESjg4ZE1tX1R4Zkw3dWpTMFNGdlhxeHRpaXJQeVJnMzVEUi1xcDZabWwwMVY0?oc=5" target="_blank">Peu de salariés du privé échappent au chômage dans leur carrière</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
