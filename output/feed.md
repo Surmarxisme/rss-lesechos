@@ -1,7 +1,47 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sun, 29 Nov 2026 17:30:30 +0000`
+> Derniere mise a jour : `Mon, 30 Nov 2026 17:29:36 +0000`
 > 108 articles (30 derniers jours)
+
+---
+
+### [France 2030, ce programme d'investissements que Macron voudrait voir prolongé envers et contre tout - Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV2ZCdmQ1R2NoeFRDaU5aX2hvYUlmN1BsNTlIemxlRTFSWDBoVklMaDhvS2h3UkpfcU4tajh6RzRlUEM2VlJ5QUd3MFZHRmJRM0RydHpLWE1tdFJHWVVydW9Sd05EcWRKMGlrcVh1NGNqNGFsSUd0MUFpSDBnMi11VXFOcFhnYmYtMk5yTlZuZ2tUVURpZjBWTlo2TkRXNjBLNDJLUlhfbmJvckJ2Y0ZwRTdaZllLUVRvRzNVOWRHNXZoX3lzcUdzSF9jTDB0SWJqcUhURWZZWnZCd1Z5bjhaU0VoN1BLbC1jNmY5ZjhR?oc=5)
+
+`Mon, 30 Nov 2026 16:24:46 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV2ZCdmQ1R2NoeFRDaU5aX2hvYUlmN1BsNTlIemxlRTFSWDBoVklMaDhvS2h3UkpfcU4tajh6RzRlUEM2VlJ5QUd3MFZHRmJRM0RydHpLWE1tdFJHWVVydW9Sd05EcWRKMGlrcVh1NGNqNGFsSUd0MUFpSDBnMi11VXFOcFhnYmYtMk5yTlZuZ2tUVURpZjBWTlo2TkRXNjBLNDJLUlhfbmJvckJ2Y0ZwRTdaZllLUVRvRzNVOWRHNXZoX3lzcUdzSF9jTDB0SWJqcUhURWZZWnZCd1Z5bjhaU0VoN1BLbC1jNmY5ZjhR?oc=5" target="_blank">France 2030, ce programme d'investissements que Macron voudrait voir prolongé envers et contre tout</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [« Le pari d'un redressement des comptes publics par l'emploi s'est révélé perdant » pour Emmanuel Macron - Les Echos](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGFEYktMeWNQUExYMEl3SG01QXlVV3c4eVNfVUtpdGN0QzdBNkxuZUIxNGRzRkRpTTlUdXc2cFp6UWRRM0ZabEVOekE3TzlYSURtN3U1RGFyekNaeUJfSEFlak9qckRKS1czYmdPNGNjRjJ3Q3ZYaXZyM2NGdndlRXNDa2dHYlVoZFBFZ0xheWttUWU0LXlSZ00zdDlzdVJBd3pCTTB3Z2JQdHYxSFhGbDBHbjZjY203SGU4SzcwSXM1WUF1WFhkdHdCU2c0RGJTNkwxQnRpT2U2VXhEbGlXVUp5ai1CMTJIYlJhRl9vcUx4VkVI?oc=5)
+
+`Mon, 30 Nov 2026 16:00:52 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGFEYktMeWNQUExYMEl3SG01QXlVV3c4eVNfVUtpdGN0QzdBNkxuZUIxNGRzRkRpTTlUdXc2cFp6UWRRM0ZabEVOekE3TzlYSURtN3U1RGFyekNaeUJfSEFlak9qckRKS1czYmdPNGNjRjJ3Q3ZYaXZyM2NGdndlRXNDa2dHYlVoZFBFZ0xheWttUWU0LXlSZ00zdDlzdVJBd3pCTTB3Z2JQdHYxSFhGbDBHbjZjY203SGU4SzcwSXM1WUF1WFhkdHdCU2c0RGJTNkwxQnRpT2U2VXhEbGlXVUp5ai1CMTJIYlJhRl9vcUx4VkVI?oc=5" target="_blank">« Le pari d'un redressement des comptes publics par l'emploi s'est révélé perdant » pour Emmanuel Macron</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : les sénateurs n'arrivent pas à résorber le déficit autant qu'espéré - Les Echos](https://news.google.com/rss/articles/CBMi2gFBVV95cUxONW9XUjYyQ1IyZDAtdHkwS2EyQklVak9acXhOSjF0SlpmYnlhMU8tUUEzUXhXZHlrd1B6LXY4TFpiRXRlbl9obXQyTi01WG96V0psSmhVZWdLeUpqT2ozSkFWczRvWXY3RFVCb2ZtVGdGMjVIMkdWTkRHZXFVX1B3dE1XOXBYd0xVeXNBdXJpWV9YaFRUd280V3FvTVRzdm0wakJ4blJSZUtYQXRoUmF5ZllPU3hBTFFGYm8wX21WbkxJZ0ZlYmFJcGR0SDFHTTZxZkpnNlFEdlhSZw?oc=5)
+
+`Sun, 29 Nov 2026 17:56:47 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxONW9XUjYyQ1IyZDAtdHkwS2EyQklVak9acXhOSjF0SlpmYnlhMU8tUUEzUXhXZHlrd1B6LXY4TFpiRXRlbl9obXQyTi01WG96V0psSmhVZWdLeUpqT2ozSkFWczRvWXY3RFVCb2ZtVGdGMjVIMkdWTkRHZXFVX1B3dE1XOXBYd0xVeXNBdXJpWV9YaFRUd280V3FvTVRzdm0wakJ4blJSZUtYQXRoUmF5ZllPU3hBTFFGYm8wX21WbkxJZ0ZlYmFJcGR0SDFHTTZxZkpnNlFEdlhSZw?oc=5" target="_blank">Budget 2027 : les sénateurs n'arrivent pas à résorber le déficit autant qu'espéré</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [« Passer d'un sprint à un marathon » ou comment lutter contre l'abstention abyssale aux élections professionnelles dans les TPE - Les Echos](https://news.google.com/rss/articles/CBMihwJBVV95cUxNZ05abXA4WmVMRGxLSHluNXBFWUxfTmJjbW5VR2MxbDhyRDFTVG4tVnh0Y0VJSUp6TVVNeUMwQTlXdVhudGhaRVJFczl0UUtaMF9EUGN0NUprMmNyMG1RVkJNRkJnaWE5UTI0UVJXYVh6azJ4ak4tRk43aVhHZ0dEUnBDdGNEYkgzcUZ4cHlrYnBkWkRHcnFQMjFxX2p2ckZMbU9FZVAxQXA0NzZVMHF1ZUE5QVRDU0x6V096ZXdoUHJNWmF6UmptTFNOd2VPNVZyYVk0VGowSTg1N3QxWXJpVWk3bk1ZbzFBWnJvcTBBblROMFFPVXlreVhZRlA1SWFmNExvMnV4cw?oc=5)
+
+`Mon, 30 Nov 2026 14:24:14 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMihwJBVV95cUxNZ05abXA4WmVMRGxLSHluNXBFWUxfTmJjbW5VR2MxbDhyRDFTVG4tVnh0Y0VJSUp6TVVNeUMwQTlXdVhudGhaRVJFczl0UUtaMF9EUGN0NUprMmNyMG1RVkJNRkJnaWE5UTI0UVJXYVh6azJ4ak4tRk43aVhHZ0dEUnBDdGNEYkgzcUZ4cHlrYnBkWkRHcnFQMjFxX2p2ckZMbU9FZVAxQXA0NzZVMHF1ZUE5QVRDU0x6V096ZXdoUHJNWmF6UmptTFNOd2VPNVZyYVk0VGowSTg1N3QxWXJpVWk3bk1ZbzFBWnJvcTBBblROMFFPVXlreVhZRlA1SWFmNExvMnV4cw?oc=5" target="_blank">« Passer d'un sprint à un marathon » ou comment lutter contre l'abstention abyssale aux élections professionnelles dans les TPE</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Après les inondations, l'incroyable casse-tête des collectivités locales pour trier les milliers de tonnes de déchets - Les Echos](https://news.google.com/rss/articles/CBMihgJBVV95cUxPbjd2QnhXYVVUNEhrWGJ2aE81aUJsWU81N21YQmxQTE9aRFFDUjhYaVlJc2NFMFZ3MzJnbXVhazFJM2hZWGJQaHBDY1ItSFE2SktwaU8yWUY1blg5a3YwaWItbGJaeksyQm1vbll3VzhldERFQXkxYnc3dEpjMDhrZkd0b2V0SWtLd0NVSnBUdlI2Y2Z1UWlhSlZZTzR3X0FjeEdESXdCOHBIaHgtck1UV1dRWS03cmNmblZlQnZES0d4Y3NINEVyRm13Tlh3Q2luLThCeUxLLXVPTHFjSUYySF9ENHlwOXJRNEVUT3k1YmRZSHAzbnhfV3A1dERDb0tnWmJTRHJR?oc=5)
+
+`Mon, 30 Nov 2026 16:27:23 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxPbjd2QnhXYVVUNEhrWGJ2aE81aUJsWU81N21YQmxQTE9aRFFDUjhYaVlJc2NFMFZ3MzJnbXVhazFJM2hZWGJQaHBDY1ItSFE2SktwaU8yWUY1blg5a3YwaWItbGJaeksyQm1vbll3VzhldERFQXkxYnc3dEpjMDhrZkd0b2V0SWtLd0NVSnBUdlI2Y2Z1UWlhSlZZTzR3X0FjeEdESXdCOHBIaHgtck1UV1dRWS03cmNmblZlQnZES0d4Y3NINEVyRm13Tlh3Q2luLThCeUxLLXVPTHFjSUYySF9ENHlwOXJRNEVUT3k1YmRZSHAzbnhfV3A1dERDb0tnWmJTRHJR?oc=5" target="_blank">Après les inondations, l'incroyable casse-tête des collectivités locales pour trier les milliers de tonnes de déchets</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -826,45 +866,5 @@
 `Sun, 01 Nov 2026 15:30:08 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxNVW91Z3RNYXh0NkRRU2NETHdCRTZlaTl4TDcxOXpqSHBNOHdSYnRaZkcwOTk5S0JZejNlRm1YaVpCTFRBTVNWT1hDVzd0VkJkaWRNYjZ5bHFhZW9FNWtRZnAzRFNyeVZSblEwbFZuMkhVeW9tNTVMLUNETDNreFRLXzhkV013UlJIeV94c0hUNDNqZ0VKeTdyT21nMjdidHFoeHVwTFpoRjQyVEZvWWY1X21tZndaU3loZGNaSkxtcWxVVGlmbWNMQm9nTUNLWUdCS05nNWNXU1Q5eDlPcVRqLUZRYnRpSGhsbmpjbVktcVRSQU1HaG1sZDR0QWdXUWlrX1d5dHNR?oc=5" target="_blank">Budget 2027 : faute de croissance, le gouvernement va devoir revoir sa copie pour durcir son plan de redressement</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [DIRECT - Manifestations du 31 octobre : suivez l'« acte III » de la mobilisation contre la vie chère - Les Echos](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM09VN3V6TDVJN2RIUzFKNm42RmdYUGdyc1JkWVk2bVpnWkFSUU4wZm5JVDhoZF9pbHdmbC1neGNMN3N2a3hYSWZPWUhCWmlFSHEwZ0RLOUNVSUMzV0RISkdWVm92WVBDdDQ4UDZUNDB5Ml9JNUdoa0syTDh0UG5BOG8tX0FXOUxiVDVzVmdPaWtyeGtIN2hXa2dIcTNneVJsVWJEaDYyWmtMX05nVmZzdE9lVVNXdUdtVzQ4UGoyM3NCTzVXSFR2aHM2Nlo2UGZjU3BGT1pSbzdNMFVnX3lqWDNVTzFpMm1KZF80c0JnYmFkUWZ6WXRfZFRB?oc=5)
-
-`Sat, 31 Oct 2026 07:26:02 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM09VN3V6TDVJN2RIUzFKNm42RmdYUGdyc1JkWVk2bVpnWkFSUU4wZm5JVDhoZF9pbHdmbC1neGNMN3N2a3hYSWZPWUhCWmlFSHEwZ0RLOUNVSUMzV0RISkdWVm92WVBDdDQ4UDZUNDB5Ml9JNUdoa0syTDh0UG5BOG8tX0FXOUxiVDVzVmdPaWtyeGtIN2hXa2dIcTNneVJsVWJEaDYyWmtMX05nVmZzdE9lVVNXdUdtVzQ4UGoyM3NCTzVXSFR2aHM2Nlo2UGZjU3BGT1pSbzdNMFVnX3lqWDNVTzFpMm1KZF80c0JnYmFkUWZ6WXRfZFRB?oc=5" target="_blank">DIRECT - Manifestations du 31 octobre : suivez l'« acte III » de la mobilisation contre la vie chère</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« La France n'apparaît plus comme un pays stable » : les investisseurs américains « déboussolés » par les tensions politiques et sociales - Les Echos](https://news.google.com/rss/articles/CBMilAJBVV95cUxQRzdZTVVVRUxobGNYZk5OZHE5ZXk5SkcxU2xMaXYyYVB5YkhfOTJheFRnSkhaeHBHZXI0TDJPYmdBUV94ZDhHRnR1Z2dYa2pTdWZSSXJkQ0tmY05yemozeXlSVUo0Szl2eXV6R1FpM2dRcHBBZ1dLMUN1Y1pVakFKaERkdlVUQlZxMW50T3g0QzhiREF4M2wwSFJGQTAwcUM1djVPOThYNk1oM0t6RldEN0oyTWlZUEtRSkZyaU5acmZpc1h2SVd4TnRFR3NBN3phQlQ4ZEFmOTdfeXctVWdkQ2N1aTlPSmdqRzZqVXg4X0hCcW9VdVRmTnlXZFFDRVhHM09wUTlIZFItaWlEakpSSVB1Z3A?oc=5)
-
-`Sat, 31 Oct 2026 08:00:08 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMilAJBVV95cUxQRzdZTVVVRUxobGNYZk5OZHE5ZXk5SkcxU2xMaXYyYVB5YkhfOTJheFRnSkhaeHBHZXI0TDJPYmdBUV94ZDhHRnR1Z2dYa2pTdWZSSXJkQ0tmY05yemozeXlSVUo0Szl2eXV6R1FpM2dRcHBBZ1dLMUN1Y1pVakFKaERkdlVUQlZxMW50T3g0QzhiREF4M2wwSFJGQTAwcUM1djVPOThYNk1oM0t6RldEN0oyTWlZUEtRSkZyaU5acmZpc1h2SVd4TnRFR3NBN3phQlQ4ZEFmOTdfeXctVWdkQ2N1aTlPSmdqRzZqVXg4X0hCcW9VdVRmTnlXZFFDRVhHM09wUTlIZFItaWlEakpSSVB1Z3A?oc=5" target="_blank">« La France n'apparaît plus comme un pays stable » : les investisseurs américains « déboussolés » par les tensions politiques et sociales</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Dette : l'agence Fitch abaisse la perspective de la France - Les Echos](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ1hPZkVOYzJ1Ty0yLTl0c3Q0aHlnc2dZQm94QWNZeVVpQTJLNFhDS1dBeW42OFdMb002cncxVmZXV29PN2J6VlNWemVCbk9tYUVaYzVaUzNFaFpvbTlxQUJTMG5aeVF0MGFqMkN4V2MtSXR2MDhHeVVkU3dWZVdsYU1zUHJjbGhFZnF2ZGZmNU1XRDZDaVpuMXRoV1A1eHJFM2MxME5wQlQ5aHRIU25xdC1jRE5MMS1QQWlWTg?oc=5)
-
-`Fri, 30 Oct 2026 22:38:43 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ1hPZkVOYzJ1Ty0yLTl0c3Q0aHlnc2dZQm94QWNZeVVpQTJLNFhDS1dBeW42OFdMb002cncxVmZXV29PN2J6VlNWemVCbk9tYUVaYzVaUzNFaFpvbTlxQUJTMG5aeVF0MGFqMkN4V2MtSXR2MDhHeVVkU3dWZVdsYU1zUHJjbGhFZnF2ZGZmNU1XRDZDaVpuMXRoV1A1eHJFM2MxME5wQlQ5aHRIU25xdC1jRE5MMS1QQWlWTg?oc=5" target="_blank">Dette : l'agence Fitch abaisse la perspective de la France</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Les mots éco - Présidentielle 2027 : c'est quoi le pouvoir d'achat ? - Les Echos](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjlad3EwZFBQb2xTVVhBR2taOGRoeWN5TmQxcjFVdlhSRVEyRC1NVUxIeG1ZNXVNUEpGbWppZ1lyVmJnMl90SFIyeGh4RmdrdFNuQ1BYTkxYV0ptYmNtR2dzZlFnQXg3dzBPWUJpQzJva3o1bFFGLUdiYWhfalJoZVFYMUtaaTlPUldybm9GX3I3bkNBeUhjSDZWR3JGOEdMY1ZwUW5UV3ZWaDlRaVN2OENra241cnprZ3RNaQ?oc=5)
-
-`Sat, 31 Oct 2026 09:00:10 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjlad3EwZFBQb2xTVVhBR2taOGRoeWN5TmQxcjFVdlhSRVEyRC1NVUxIeG1ZNXVNUEpGbWppZ1lyVmJnMl90SFIyeGh4RmdrdFNuQ1BYTkxYV0ptYmNtR2dzZlFnQXg3dzBPWUJpQzJva3o1bFFGLUdiYWhfalJoZVFYMUtaaTlPUldybm9GX3I3bkNBeUhjSDZWR3JGOEdMY1ZwUW5UV3ZWaDlRaVN2OENra241cnprZ3RNaQ?oc=5" target="_blank">Les mots éco - Présidentielle 2027 : c'est quoi le pouvoir d'achat ?</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Prix du gazole et du gaz, retraites, petits colis, découverts bancaires… Ce qui change au 1er novembre - Les Echos](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGgxWENjVG5weXUtMGtIeFVvSmJRd3ozNnlwSFg4SGFVcTZkcUNEVVdHbmFfUXJXbUZxbk5wN2ZGSXdaMlV4WkNLODlMVlVmUlhkQzJnMmxpY05pa1dGWVhwQWN6SnowbVRwRFBCNWtHT1ZtSE5yY2EwZFRtdjBtVkxZQ0dvbzhtT1JuSEVYbnB6RjVndUJURVdjVllISFh4VGJ3aVlNMElaMzBLSG5HQVNxMTBlUUhab2ZTSWlfaHF6MThodlpTMnNaYzY4cGhBc2c3TW9hMV9hVFdMV3RmbkpCclJERl9J?oc=5)
-
-`Sat, 31 Oct 2026 08:05:28 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOGgxWENjVG5weXUtMGtIeFVvSmJRd3ozNnlwSFg4SGFVcTZkcUNEVVdHbmFfUXJXbUZxbk5wN2ZGSXdaMlV4WkNLODlMVlVmUlhkQzJnMmxpY05pa1dGWVhwQWN6SnowbVRwRFBCNWtHT1ZtSE5yY2EwZFRtdjBtVkxZQ0dvbzhtT1JuSEVYbnB6RjVndUJURVdjVllISFh4VGJ3aVlNMElaMzBLSG5HQVNxMTBlUUhab2ZTSWlfaHF6MThodlpTMnNaYzY4cGhBc2c3TW9hMV9hVFdMV3RmbkpCclJERl9J?oc=5" target="_blank">Prix du gazole et du gaz, retraites, petits colis, découverts bancaires… Ce qui change au 1er novembre</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
