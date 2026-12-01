@@ -1,6 +1,6 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Mon, 30 Nov 2026 22:14:58 +0000`
+> Derniere mise a jour : `Tue, 01 Dec 2026 00:43:40 +0000`
 > 109 articles (30 derniers jours)
 
 ---
