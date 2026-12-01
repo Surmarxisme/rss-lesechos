@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 01 Dec 2026 00:43:40 +0000`
-> 109 articles (30 derniers jours)
+> Derniere mise a jour : `Tue, 01 Dec 2026 07:23:42 +0000`
+> 110 articles (30 derniers jours)
+
+---
+
+### [Retraites : vive passe d'armes entre le ministre du Travail et le RN sur la réforme de Marine Le Pen - Les Echos](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRElNM0dWcXZVc3I1NkZvekhWNVQ5NEZGWnVPb2RzNGFYdElYSThYQkR1MHBxekJEaklGSE9DQWoyTXhnVnB4VGhzSG10TkRBRThpRXM3Y19GS0RLSkZYQW9mR2lYNm1UdnM5Y180RnlaZnRWTVlHWnhCQUJTVlFzRWFXYjc3XzAxTnZMT3pkN2xoOVVYU1BUenZRS0tHdlRJRDNXd2FPSnY1b1Q0anpleERqeWUweVVCQlhWVkVsQ0k4cWlRWVM0X2FFUW9Vd2xBNXptVXd1OXNZX0lEVmh0MGJfQTV1RTQ?oc=5)
+
+`Tue, 01 Dec 2026 05:20:08 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRElNM0dWcXZVc3I1NkZvekhWNVQ5NEZGWnVPb2RzNGFYdElYSThYQkR1MHBxekJEaklGSE9DQWoyTXhnVnB4VGhzSG10TkRBRThpRXM3Y19GS0RLSkZYQW9mR2lYNm1UdnM5Y180RnlaZnRWTVlHWnhCQUJTVlFzRWFXYjc3XzAxTnZMT3pkN2xoOVVYU1BUenZRS0tHdlRJRDNXd2FPSnY1b1Q0anpleERqeWUweVVCQlhWVkVsQ0k4cWlRWVM0X2FFUW9Vd2xBNXptVXd1OXNZX0lEVmh0MGJfQTV1RTQ?oc=5" target="_blank">Retraites : vive passe d'armes entre le ministre du Travail et le RN sur la réforme de Marine Le Pen</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
