@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 01 Dec 2026 07:23:42 +0000`
-> 110 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 02 Dec 2026 00:30:16 +0000`
+> 108 articles (30 derniers jours)
+
+---
+
+### [Ordonnances, 49.3, loi spéciale… Lecornu prêt à tous les scénarios sur le budget et à quelques gestes pour les lycéens et les entreprises - Les Echos](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjRtXzQzSHVOY3NoQXV6S1EyREE4VnR6Q2haWGlIbDNEZXpRbWlfc0NWckVibzJUUUFpSnRKSEdGenk1d2p4T0FNM1RfUkE2VEYwV1c1djM2THNIOWpXYUJOVkJLMmVMUG01alpuaDZVbGRXeEhmVkVuUS0zMzFTQmRkUlVFeUdtalhZdW1MUjZqVXM5QXVndGVnbWl2Y1dUeHZFaF9BQ1N3ZlhEWlNxY29UT0Q3bGNuWXJjN3pGVDBvd3BUUlZ4OVA2RDVoNVZkeGpFY3JpWXdxbFA0aXVyN1Y1OGF4Mktqd1kzMk9DUGx5eW5yVE56eEpJZVBSYnBjMjM3WjBzQnBQaEJialpPZUtldndvQkNETVd2WHNVUVdQUGky?oc=5)
+
+`Tue, 01 Dec 2026 18:41:58 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjRtXzQzSHVOY3NoQXV6S1EyREE4VnR6Q2haWGlIbDNEZXpRbWlfc0NWckVibzJUUUFpSnRKSEdGenk1d2p4T0FNM1RfUkE2VEYwV1c1djM2THNIOWpXYUJOVkJLMmVMUG01alpuaDZVbGRXeEhmVkVuUS0zMzFTQmRkUlVFeUdtalhZdW1MUjZqVXM5QXVndGVnbWl2Y1dUeHZFaF9BQ1N3ZlhEWlNxY29UT0Q3bGNuWXJjN3pGVDBvd3BUUlZ4OVA2RDVoNVZkeGpFY3JpWXdxbFA0aXVyN1Y1OGF4Mktqd1kzMk9DUGx5eW5yVE56eEpJZVBSYnBjMjM3WjBzQnBQaEJialpPZUtldndvQkNETVd2WHNVUVdQUGky?oc=5" target="_blank">Ordonnances, 49.3, loi spéciale… Lecornu prêt à tous les scénarios sur le budget et à quelques gestes pour les lycéens et les entreprises</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Pouvoir d'achat : la mobilisation dans la rue marque nettement le pas, les syndicats échouent à faire pression sur le patronat - Les Echos](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzhPeVQwUlRGdUo2cW50NGlneWhiSnhSQ2UzaVBUWGVvamw1RENETjVNa2NMLXdXd2lpRmpLbGpDRl8zSGpnMndEOVc3MDVjbXdScDd2ZklHNmdzQUtWNFUxMEViNGxEZDd2b3JjVllVT1dPTm9GX2ZaRm5waW54SExOZ3lIbmZHNm1PTnNTcElKRlRfZTVIcEgzdzRnMXBvMnNJeWxUaE9mZnUwY1VObUNHa2I2STEtVDU2MEp3?oc=5)
+
+`Tue, 01 Dec 2026 18:10:52 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzhPeVQwUlRGdUo2cW50NGlneWhiSnhSQ2UzaVBUWGVvamw1RENETjVNa2NMLXdXd2lpRmpLbGpDRl8zSGpnMndEOVc3MDVjbXdScDd2ZklHNmdzQUtWNFUxMEViNGxEZDd2b3JjVllVT1dPTm9GX2ZaRm5waW54SExOZ3lIbmZHNm1PTnNTcElKRlRfZTVIcEgzdzRnMXBvMnNJeWxUaE9mZnUwY1VObUNHa2I2STEtVDU2MEp3?oc=5" target="_blank">Pouvoir d'achat : la mobilisation dans la rue marque nettement le pas, les syndicats échouent à faire pression sur le patronat</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -850,37 +866,5 @@
 `Mon, 02 Nov 2026 15:52:23 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeC1tdGJpQXpZU2xPWUttRXlMYWtGRjFQbXJLeXh6WnRraWNFNmhxbm9BOWo3ai1RZnpiY0o0cjJEemxNOERvZmpVcWRaRHhwaHl3RFhPWHhsMk1COVRKV2MxbzlnSXBUQjhfclpYZWFNbkFtU0RyUGNmZUk0LVlMS0Nya2xyZkh1UGZON0VJWU9lSWc0ejVpZUQ4SFdJc3RTdHI0TmxJQzMtYUNQdjNuQTRFSHdLNDFzS2FnVVBBaUYtODZCRE1GZmZEdXd6WWhkTlBsQk5B?oc=5" target="_blank">Les « docteurs juniors », ce pari du gouvernement pour lutter contre les déserts médicaux</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Semaine sociale à haut risque pour le gouvernement, coup de pouce significatif en vue sur le SMIC - Les Echos](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcFl2NDlPU25zc0VUOTZyUHdhUjFNRXBaU0lVSnllT2d3aXg5MkdBTWRwYlVuNW5tQzR3RHZZZ283a3BIZTFlQV90TXNaemRPQTFVb1FOSjMxay1XVHBvbTgwTEpRUldsNkd2MU9WUWlhaThSSU92ZEptR25Ua1dFejAxM2dQYW5Xd1lfYXQ0dlJreUcyS1M2Vm9LQlc3MnZhLS12dkt5bEZfQWlrVnBuX3RrODFheVF6MTdkR05kMWtxYURWUTdPN2FCTExBWE9qMFFhbFVVa1B2ZDFpNEE?oc=5)
-
-`Sun, 01 Nov 2026 16:37:51 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcFl2NDlPU25zc0VUOTZyUHdhUjFNRXBaU0lVSnllT2d3aXg5MkdBTWRwYlVuNW5tQzR3RHZZZ283a3BIZTFlQV90TXNaemRPQTFVb1FOSjMxay1XVHBvbTgwTEpRUldsNkd2MU9WUWlhaThSSU92ZEptR25Ua1dFejAxM2dQYW5Xd1lfYXQ0dlJreUcyS1M2Vm9LQlc3MnZhLS12dkt5bEZfQWlrVnBuX3RrODFheVF6MTdkR05kMWtxYURWUTdPN2FCTExBWE9qMFFhbFVVa1B2ZDFpNEE?oc=5" target="_blank">Semaine sociale à haut risque pour le gouvernement, coup de pouce significatif en vue sur le SMIC</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Quand le maire socialiste de Paris appelle le gouvernement à adopter le budget 2027 par ordonnances - Les Echos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQWVDUEZrbzdFS1Z5Ml91aDFtSWpQU0ZMMnV3MmhibFBBSGFEMUFDUGV0Z1d1YWRVdjg5QnNLOGNnQUlhUDdUNXY3Y0p1by05MGdiUjR3TVRyQ09ySHBvdkNuNW9RT3FHSWF4Y2FFRWNacXVTaVhIWC1lQUZuN0RQY1NWa19QMGMtX3otY19DZmpqYXNwS1h6TmhueVp6Y3BxVzlzNVhKY3d1UDFRUlZXakdVQmY3NnZTdzJjZGJ6TWY2YU5OcHdCeVhkMVZmcmN6TnJJTzNOdlg2cHZIZHMxR1VBQnFsWHVhcVJ1VXdxQ3cxb2RXX3Rn?oc=5)
-
-`Sun, 01 Nov 2026 18:41:07 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQWVDUEZrbzdFS1Z5Ml91aDFtSWpQU0ZMMnV3MmhibFBBSGFEMUFDUGV0Z1d1YWRVdjg5QnNLOGNnQUlhUDdUNXY3Y0p1by05MGdiUjR3TVRyQ09ySHBvdkNuNW9RT3FHSWF4Y2FFRWNacXVTaVhIWC1lQUZuN0RQY1NWa19QMGMtX3otY19DZmpqYXNwS1h6TmhueVp6Y3BxVzlzNVhKY3d1UDFRUlZXakdVQmY3NnZTdzJjZGJ6TWY2YU5OcHdCeVhkMVZmcmN6TnJJTzNOdlg2cHZIZHMxR1VBQnFsWHVhcVJ1VXdxQ3cxb2RXX3Rn?oc=5" target="_blank">Quand le maire socialiste de Paris appelle le gouvernement à adopter le budget 2027 par ordonnances</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« Les cortèges se sont bien déroulés » : mobilisation en baisse mais ambiance festive avant le rendez-vous syndical du 5 novembre - Les Echos](https://news.google.com/rss/articles/CBMiigJBVV95cUxOUU1rTXZIM3lKYXFVT21hajlIOU56Z1ZPUG1QYVJ0SDktU2thTHpFU1E4MW5fNVRad2dsbGZ4SGdhY2lubUdqOS1ISk5qVUFfWWswNTFxVURsZmI2S2hXekxIb1NZQjVsbEF5d3V6OEdwcjhISm9yUmZPNkxIVDNNYXNaUkFBRTRkUGNWSXk2dTJxNkRLc1RWRjlNUGk3SDJ5Y0dvWEJJVHhLbURKMkVpY01GSDBid1VKRTV4cmlQa3BFanBzbGlkbTZPdC1UVkhoSG5XV1VCXzNGY0lwZnBEcFVxZ2IyNkJ5TXFKc09uVG1OSkZ0RjFrX2U1VFQ1a0xxenB5OWFac3hkZw?oc=5)
-
-`Sun, 01 Nov 2026 10:47:58 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiigJBVV95cUxOUU1rTXZIM3lKYXFVT21hajlIOU56Z1ZPUG1QYVJ0SDktU2thTHpFU1E4MW5fNVRad2dsbGZ4SGdhY2lubUdqOS1ISk5qVUFfWWswNTFxVURsZmI2S2hXekxIb1NZQjVsbEF5d3V6OEdwcjhISm9yUmZPNkxIVDNNYXNaUkFBRTRkUGNWSXk2dTJxNkRLc1RWRjlNUGk3SDJ5Y0dvWEJJVHhLbURKMkVpY01GSDBid1VKRTV4cmlQa3BFanBzbGlkbTZPdC1UVkhoSG5XV1VCXzNGY0lwZnBEcFVxZ2IyNkJ5TXFKc09uVG1OSkZ0RjFrX2U1VFQ1a0xxenB5OWFac3hkZw?oc=5" target="_blank">« Les cortèges se sont bien déroulés » : mobilisation en baisse mais ambiance festive avant le rendez-vous syndical du 5 novembre</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : faute de croissance, le gouvernement va devoir revoir sa copie pour durcir son plan de redressement - Les Echos](https://news.google.com/rss/articles/CBMihgJBVV95cUxNVW91Z3RNYXh0NkRRU2NETHdCRTZlaTl4TDcxOXpqSHBNOHdSYnRaZkcwOTk5S0JZejNlRm1YaVpCTFRBTVNWT1hDVzd0VkJkaWRNYjZ5bHFhZW9FNWtRZnAzRFNyeVZSblEwbFZuMkhVeW9tNTVMLUNETDNreFRLXzhkV013UlJIeV94c0hUNDNqZ0VKeTdyT21nMjdidHFoeHVwTFpoRjQyVEZvWWY1X21tZndaU3loZGNaSkxtcWxVVGlmbWNMQm9nTUNLWUdCS05nNWNXU1Q5eDlPcVRqLUZRYnRpSGhsbmpjbVktcVRSQU1HaG1sZDR0QWdXUWlrX1d5dHNR?oc=5)
-
-`Sun, 01 Nov 2026 15:30:08 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxNVW91Z3RNYXh0NkRRU2NETHdCRTZlaTl4TDcxOXpqSHBNOHdSYnRaZkcwOTk5S0JZejNlRm1YaVpCTFRBTVNWT1hDVzd0VkJkaWRNYjZ5bHFhZW9FNWtRZnAzRFNyeVZSblEwbFZuMkhVeW9tNTVMLUNETDNreFRLXzhkV013UlJIeV94c0hUNDNqZ0VKeTdyT21nMjdidHFoeHVwTFpoRjQyVEZvWWY1X21tZndaU3loZGNaSkxtcWxVVGlmbWNMQm9nTUNLWUdCS05nNWNXU1Q5eDlPcVRqLUZRYnRpSGhsbmpjbVktcVRSQU1HaG1sZDR0QWdXUWlrX1d5dHNR?oc=5" target="_blank">Budget 2027 : faute de croissance, le gouvernement va devoir revoir sa copie pour durcir son plan de redressement</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
