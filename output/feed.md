@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 02 Dec 2026 00:30:16 +0000`
-> 108 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 02 Dec 2026 06:43:36 +0000`
+> 109 articles (30 derniers jours)
+
+---
+
+### [Fonction publique : ce qui se joue dans les élections professionnelles - Les Echos](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRnRXSjdLWFBMSEpQcjBlRzhlUFlaZzlLMEY5YkZvZDBsSTdybmxVTGYtZWk4a3NEWkZqcEkxaVh0dDJlVlBiUmoyVDRFQjVaUlJkUXJYQmlZdVVmRS12R1RGWVI0QXc4WXhLcUZLR1pYZXFob3c2QVlyRUtvTFhUREZLSFllR29lMF8zVHlsclMtam10SUExVl9tblQxLV9GREZjSkpyeFowem92NkwwTWZEZHRUM2hBZWZGZVpvS3A?oc=5)
+
+`Wed, 02 Dec 2026 05:05:08 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRnRXSjdLWFBMSEpQcjBlRzhlUFlaZzlLMEY5YkZvZDBsSTdybmxVTGYtZWk4a3NEWkZqcEkxaVh0dDJlVlBiUmoyVDRFQjVaUlJkUXJYQmlZdVVmRS12R1RGWVI0QXc4WXhLcUZLR1pYZXFob3c2QVlyRUtvTFhUREZLSFllR29lMF8zVHlsclMtam10SUExVl9tblQxLV9GREZjSkpyeFowem92NkwwTWZEZHRUM2hBZWZGZVpvS3A?oc=5" target="_blank">Fonction publique : ce qui se joue dans les élections professionnelles</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
