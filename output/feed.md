@@ -1,7 +1,39 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 03 Dec 2026 14:12:53 +0000`
+> Derniere mise a jour : `Thu, 03 Dec 2026 18:31:57 +0000`
 > 111 articles (30 derniers jours)
+
+---
+
+### [Inégalités femmes-hommes : ces écarts de carrière qui perdurent - Les Echos](https://news.google.com/rss/articles/CBMitwFBVV95cUxQcWRfcS02aVUxa2RtRDlBQkNSRnZoUWFlSkNpaXRmWUNReTEyVEc0VFVGbzBUTmtqSFJQNmF5VHp4VjdOa2xEOUNhQUMzV2ptYzd4YU9vZm9QbEJodEE2aEpUZkZNX0hEQ25EdkpVQ2tYb3BFdFlWYy1XY3Q2Z1FINm4tWC1JeHlZTGpsRmgwbVlLVE1URGd1SGZYOElKSW5Fako2SXExeWVRRTVOS1RPaEJoVkNJOU0?oc=5)
+
+`Thu, 03 Dec 2026 16:00:55 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQcWRfcS02aVUxa2RtRDlBQkNSRnZoUWFlSkNpaXRmWUNReTEyVEc0VFVGbzBUTmtqSFJQNmF5VHp4VjdOa2xEOUNhQUMzV2ptYzd4YU9vZm9QbEJodEE2aEpUZkZNX0hEQ25EdkpVQ2tYb3BFdFlWYy1XY3Q2Z1FINm4tWC1JeHlZTGpsRmgwbVlLVE1URGd1SGZYOElKSW5Fako2SXExeWVRRTVOS1RPaEJoVkNJOU0?oc=5" target="_blank">Inégalités femmes-hommes : ces écarts de carrière qui perdurent</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : les pistes du gouvernement pour trouver les milliards manquants - Les Echos](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkdpd2MxN09fX1diM0xqOS1pWm1aaUFKOEF1eDNTelNtcVhZb0pENHgzTkdVd3V1LXdOckt6czIxWnZDTnFOdDFiM3p3QUJkN1lYN0d5Tlo5cXFPb1BRSXhEMnJIX3RNUGtUZE4xODlrc1VrOFF0Qjh6UzZkbGtDWGtTajhOTnlLV2pQbl9iSzctLXdWZEFoVDloRWZjR2lTOXZCYk1LbFBpSlhiSXlZRTlVRDFmaHFJcXZLQ184RFhoaktPRzBZZkVfTnoxdTN5N0E3aTAxRQ?oc=5)
+
+`Thu, 03 Dec 2026 16:28:42 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkdpd2MxN09fX1diM0xqOS1pWm1aaUFKOEF1eDNTelNtcVhZb0pENHgzTkdVd3V1LXdOckt6czIxWnZDTnFOdDFiM3p3QUJkN1lYN0d5Tlo5cXFPb1BRSXhEMnJIX3RNUGtUZE4xODlrc1VrOFF0Qjh6UzZkbGtDWGtTajhOTnlLV2pQbl9iSzctLXdWZEFoVDloRWZjR2lTOXZCYk1LbFBpSlhiSXlZRTlVRDFmaHFJcXZLQ184RFhoaktPRzBZZkVfTnoxdTN5N0E3aTAxRQ?oc=5" target="_blank">Budget 2027 : les pistes du gouvernement pour trouver les milliards manquants</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [SONDAGE EXCLUSIF - Effectifs, statut, rémunération : les changements qu'attendent les Français pour la fonction publique - Les Echos](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdG1jcS1JX2RPd1ZoaXdIRmdtSlZwc3c1cUt4YVVvSk5tcWprSEdsSDdrX1RvTlIwNXVaMU4tS05lbVZTbnhvSnZORXpDUXpBdGpoNnduTW1pamRJYVVRYjdMd1JQLUF5YlFBa2JDVkVpSGQ2RU5HczQ1bW5KajU0VFREclk5NVpaNFVOUHAwbDkwc3NkdExxMVB6WDlIYUNDZTNoeEtnSDE2cG54ZmlXckhmUU5yeWkzX21HVG0tYTRNU1hhOUxuY0Y4VFVzemdKX0FlRTlqdmlrRjhqdkN5U2tfdGNucERmRXl2NWhfZ3MxdGVaMEt5S2dEM2E?oc=5)
+
+`Thu, 03 Dec 2026 16:04:34 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdG1jcS1JX2RPd1ZoaXdIRmdtSlZwc3c1cUt4YVVvSk5tcWprSEdsSDdrX1RvTlIwNXVaMU4tS05lbVZTbnhvSnZORXpDUXpBdGpoNnduTW1pamRJYVVRYjdMd1JQLUF5YlFBa2JDVkVpSGQ2RU5HczQ1bW5KajU0VFREclk5NVpaNFVOUHAwbDkwc3NkdExxMVB6WDlIYUNDZTNoeEtnSDE2cG54ZmlXckhmUU5yeWkzX21HVG0tYTRNU1hhOUxuY0Y4VFVzemdKX0FlRTlqdmlrRjhqdkN5U2tfdGNucERmRXl2NWhfZ3MxdGVaMEt5S2dEM2E?oc=5" target="_blank">SONDAGE EXCLUSIF - Effectifs, statut, rémunération : les changements qu'attendent les Français pour la fonction publique</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Grâce au congé paternité, les pères s'impliquent davantage mais les mères restent en première ligne - Les Echos](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcVczT0RWaXg2N1p2QmtFS2IzQTZCS1BKSHM3SGNKMXRmRkM5NjFZZ2RCbjdTMGRMZ2hHeUMydGZUUHZfN0dBazEydFFiR0Y5Q0M3OU5wcFg3Vml5QU1UeEFOQ2ctWHZEalJNb2RrRzlYd0pweWZadjJuNjR5b2t3UFNERW8wYi13VGRRenRHQ2E5d1BVeXVkb2VjRDdZTGF3R2RpS19QcEJFd0pkcV9ESFl3ejBVZ1lYNmJVcEdTSFY2MUphWjBJVjRuVzRVS094N0VMSTRKcVNMRGtjXzllVjl1dDVJaGM?oc=5)
+
+`Thu, 03 Dec 2026 16:13:23 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcVczT0RWaXg2N1p2QmtFS2IzQTZCS1BKSHM3SGNKMXRmRkM5NjFZZ2RCbjdTMGRMZ2hHeUMydGZUUHZfN0dBazEydFFiR0Y5Q0M3OU5wcFg3Vml5QU1UeEFOQ2ctWHZEalJNb2RrRzlYd0pweWZadjJuNjR5b2t3UFNERW8wYi13VGRRenRHQ2E5d1BVeXVkb2VjRDdZTGF3R2RpS19QcEJFd0pkcV9ESFl3ejBVZ1lYNmJVcEdTSFY2MUphWjBJVjRuVzRVS094N0VMSTRKcVNMRGtjXzllVjl1dDVJaGM?oc=5" target="_blank">Grâce au congé paternité, les pères s'impliquent davantage mais les mères restent en première ligne</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -858,37 +890,5 @@
 `Wed, 04 Nov 2026 10:41:13 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQndxYkRNekwwckpYRV9mZ3F1UVppTDNZWWR5TDIxSkgybktQRmxWdVhDck0xYms2UXNQM292V2d4WHRxNFRSdV9HNUxpenRhNWpCVlRKeUZmSmhnMFZyQWV5N2tiNjlfTzg1ZXJaeHVsZ2drekZLVm9WejlIX2VzdUtiYVBIU1pETG0wb2Rqdi12SkI4TncxS1BsUXltVThxM1QzRkU3Y0VqRkpQQTVkN0JWZ2llazA2TllVVXJ6ajRwTjVsSzE4MEtza2FFRTN2c3pqVzhkeGJVMkNSYlQwRmtxUjJNMEtqYjc0?oc=5" target="_blank">« Le noeud coulant de la dette se resserre » : le rapport au vitriol du Sénat sur le budget 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« Nous sommes la lanterne rouge de la zone euro » : pourquoi les marges des entreprises sont plus faibles en France qu'ailleurs - Les Echos](https://news.google.com/rss/articles/CBMijAJBVV95cUxOY1BsTUM4Y0k0XzVfNU5ZLWdkUG12SU1pOGdLTFM1b2lOZGN1SnY2SFphSVQ3Ry1IMzE5cC1lSy1WeXdvUlluaThFVllGanhHSU93cDNmX2FwX1pacjZKT21sdnZOZkQ5M1BCYm56TFA4cjZ4SGUtVmczaHQ5cmNwNGdFT3lPck9fcGd4WlBtTjVUaFBOeF9KVzdoZHBIX0hac3BzbjI0UjBSeDhsREVqTFZLVWxMVFBpSzBHSlFGRm9HYTRmbEx3dnhjWTN1b3lPdE9DaGY5SFFVaVo4aVNYNkdQeElLRGJFV1RjWG1ROXNZOVd3RmNzLUwwNmJuS09CcjNWNGU1RGRkUGlF?oc=5)
-
-`Tue, 03 Nov 2026 17:28:22 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMijAJBVV95cUxOY1BsTUM4Y0k0XzVfNU5ZLWdkUG12SU1pOGdLTFM1b2lOZGN1SnY2SFphSVQ3Ry1IMzE5cC1lSy1WeXdvUlluaThFVllGanhHSU93cDNmX2FwX1pacjZKT21sdnZOZkQ5M1BCYm56TFA4cjZ4SGUtVmczaHQ5cmNwNGdFT3lPck9fcGd4WlBtTjVUaFBOeF9KVzdoZHBIX0hac3BzbjI0UjBSeDhsREVqTFZLVWxMVFBpSzBHSlFGRm9HYTRmbEx3dnhjWTN1b3lPdE9DaGY5SFFVaVo4aVNYNkdQeElLRGJFV1RjWG1ROXNZOVd3RmNzLUwwNmJuS09CcjNWNGU1RGRkUGlF?oc=5" target="_blank">« Nous sommes la lanterne rouge de la zone euro » : pourquoi les marges des entreprises sont plus faibles en France qu'ailleurs</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« Le flot des défaillances va continuer à augmenter » : la grande inquiétude des patrons face à la panne de l'économie française - Les Echos](https://news.google.com/rss/articles/CBMijgJBVV95cUxOQ1BGXzBvM1pzLWRmeXFTWGh1Yktkdl9LcFlfVXNSTjVQeDdFTEU1ZlBRdDlQTDNYOEdRYnJxUEtYZDgzcVJGbjJxeE9oXzBvZzU3UzJlQ2NnRW9MVmNkTzF2a2tqc2lrSm9TNjBpd216WUtPYUwxaTRyZVNBcDBuVjUyemdRUlBTZ2ZBd0ZLVG9QMkY0Q0U5Wm9zNHk2N1R0NVA4ak10bWFIX1lQNzdVMUtwUWhTUkFrVWVtdTFEbWJ4WHRsSGRDQUlFZjVHTEU2Z3RfbmEzN1BrUnpxM3UtTUlYc0xwSWZKWkd4cUNnY0VtaUpTZmNhdzhVc3o1Y1BZRnZ1UVQtakZBNHh4YUE?oc=5)
-
-`Tue, 03 Nov 2026 14:42:28 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxOQ1BGXzBvM1pzLWRmeXFTWGh1Yktkdl9LcFlfVXNSTjVQeDdFTEU1ZlBRdDlQTDNYOEdRYnJxUEtYZDgzcVJGbjJxeE9oXzBvZzU3UzJlQ2NnRW9MVmNkTzF2a2tqc2lrSm9TNjBpd216WUtPYUwxaTRyZVNBcDBuVjUyemdRUlBTZ2ZBd0ZLVG9QMkY0Q0U5Wm9zNHk2N1R0NVA4ak10bWFIX1lQNzdVMUtwUWhTUkFrVWVtdTFEbWJ4WHRsSGRDQUlFZjVHTEU2Z3RfbmEzN1BrUnpxM3UtTUlYc0xwSWZKWkd4cUNnY0VtaUpTZmNhdzhVc3o1Y1BZRnZ1UVQtakZBNHh4YUE?oc=5" target="_blank">« Le flot des défaillances va continuer à augmenter » : la grande inquiétude des patrons face à la panne de l'économie française</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« C'est un accord équilibré » : les biologistes médicaux et l'Assurance Maladie enterrent la hache de guerre - Les Echos](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS3RMd3RKWDl2VldEN1N1Zl9pQjR1MkNVN0NNZW01U0pTVWk4dk1RVnppSU4wT1pZY2hVOExOakRhR2tSbk1xQVpTREs1clVYSnk2YmpnVHhLUzJ2MkEwRVNja1VaSkxWREdMMFNESWYtVUVVbUtrdUpnbnNjbkpsNlAxX1hxRjQyNFIzM1VfcjQ3d3lvUnViOTNqYVVSU2lRNkpvSXFwalJYOXFOZm1fYTlpQkNJa2xZMjNzOGEtZEdiRjVvd2NxUWczNm4xcDY1TUhwYWtPcGNESHdPamMwNDQ3TF91bjMzX0NR?oc=5)
-
-`Tue, 03 Nov 2026 16:31:47 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS3RMd3RKWDl2VldEN1N1Zl9pQjR1MkNVN0NNZW01U0pTVWk4dk1RVnppSU4wT1pZY2hVOExOakRhR2tSbk1xQVpTREs1clVYSnk2YmpnVHhLUzJ2MkEwRVNja1VaSkxWREdMMFNESWYtVUVVbUtrdUpnbnNjbkpsNlAxX1hxRjQyNFIzM1VfcjQ3d3lvUnViOTNqYVVSU2lRNkpvSXFwalJYOXFOZm1fYTlpQkNJa2xZMjNzOGEtZEdiRjVvd2NxUWczNm4xcDY1TUhwYWtPcGNESHdPamMwNDQ3TF91bjMzX0NR?oc=5" target="_blank">« C'est un accord équilibré » : les biologistes médicaux et l'Assurance Maladie enterrent la hache de guerre</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Les partenaires sociaux au chevet de l'emploi des jeunes - Les Echos](https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2Z2a0pJY05FWnROZWoxbE4xYktRVGI2cHhqcGlaZG1nZUVxYWVDbzlyQUFaZGxjNF9JNzlfcXFxTmRValJpLVFuTU1IRnR3TDdvUjYxeC1nd3QwN2I3MEpjRjVIWHNzcVRZdWpNcEZpM0NzaWNyT2hVZUN1cjRESTRjM0JEMTdvZlg5MVBpQXE0QkZqT29VbTNnVEhpYzBqSGtBbUVpa3hNYUlQbUc4?oc=5)
-
-`Tue, 03 Nov 2026 16:07:28 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2Z2a0pJY05FWnROZWoxbE4xYktRVGI2cHhqcGlaZG1nZUVxYWVDbzlyQUFaZGxjNF9JNzlfcXFxTmRValJpLVFuTU1IRnR3TDdvUjYxeC1nd3QwN2I3MEpjRjVIWHNzcVRZdWpNcEZpM0NzaWNyT2hVZUN1cjRESTRjM0JEMTdvZlg5MVBpQXE0QkZqT29VbTNnVEhpYzBqSGtBbUVpa3hNYUlQbUc4?oc=5" target="_blank">Les partenaires sociaux au chevet de l'emploi des jeunes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
