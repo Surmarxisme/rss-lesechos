@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 03 Dec 2026 05:41:23 +0000`
-> 109 articles (30 derniers jours)
+> Derniere mise a jour : `Thu, 03 Dec 2026 11:09:37 +0000`
+> 111 articles (30 derniers jours)
+
+---
+
+### [Arrêts maladie : syndicats et patronat divisés sur un changement des règles du jeu - Les Echos](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNDFjZUhjQWV6cDVjTDBqdW95ZVRCb0lGTm9Ha1M5NHhJNkt3NW43cWFLNkx6SnptRGRfMktCS2s4b1Q3VnhRdFRJOUtILUtiRmFnVTlLX0lIREk2ZUh2WDJ0NWU5SkRoR3d5RVZBNUxrRlpjU2hxWkVGUUdVU1A1bHM3SVBodXdlT2pSVUFxZVJZOFQ4TnJNdkk5Y0I3NkxOSzNqeWllSnE4Rkx6M3JYbEZrbUtLODZYdzlDZGRPU0xGbG41VHBSOUZaTWZrWFVK?oc=5)
+
+`Thu, 03 Dec 2026 06:51:32 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNDFjZUhjQWV6cDVjTDBqdW95ZVRCb0lGTm9Ha1M5NHhJNkt3NW43cWFLNkx6SnptRGRfMktCS2s4b1Q3VnhRdFRJOUtILUtiRmFnVTlLX0lIREk2ZUh2WDJ0NWU5SkRoR3d5RVZBNUxrRlpjU2hxWkVGUUdVU1A1bHM3SVBodXdlT2pSVUFxZVJZOFQ4TnJNdkk5Y0I3NkxOSzNqeWllSnE4Rkx6M3JYbEZrbUtLODZYdzlDZGRPU0xGbG41VHBSOUZaTWZrWFVK?oc=5" target="_blank">Arrêts maladie : syndicats et patronat divisés sur un changement des règles du jeu</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Un risque de fragiliser la confiance entre police et population » : l'Europe épingle la France sur la gestion des émeutes - Les Echos](https://news.google.com/rss/articles/CBMigAJBVV95cUxPbEdla1ZPcVdSLWVkWmJER0dYNndVWkJibUlKQjg5YW0wUmNtbnZUY1lCeUtRUWhYQUVmd3pvSHNYWHlrU29tbjlQN3FmVXVyN1hHV3FmTE9VUHRIYjJjMElGVWV2dW5tWDlVYUZTOFFwQjBrSU9oVElUT3Z4TDVCaUlNMmoxN0NLX3I0MnNqbE5mclBLUUlleEpYenlpVS16TnJ0dE9tVnBYOGpZQ1U3RlBoMUdNUDJ2T1pZamFxVkVTRkgtdGVUUk9TNlJLR2JYYmdaZ1Q4MWNSYm9PeTQyRVhBdjk5N1N1cEVOUXJmYzB2a0tRZTVQazNaUlFReEox?oc=5)
+
+`Thu, 03 Dec 2026 09:52:19 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxPbEdla1ZPcVdSLWVkWmJER0dYNndVWkJibUlKQjg5YW0wUmNtbnZUY1lCeUtRUWhYQUVmd3pvSHNYWHlrU29tbjlQN3FmVXVyN1hHV3FmTE9VUHRIYjJjMElGVWV2dW5tWDlVYUZTOFFwQjBrSU9oVElUT3Z4TDVCaUlNMmoxN0NLX3I0MnNqbE5mclBLUUlleEpYenlpVS16TnJ0dE9tVnBYOGpZQ1U3RlBoMUdNUDJ2T1pZamFxVkVTRkgtdGVUUk9TNlJLR2JYYmdaZ1Q4MWNSYm9PeTQyRVhBdjk5N1N1cEVOUXJmYzB2a0tRZTVQazNaUlFReEox?oc=5" target="_blank">Un risque de fragiliser la confiance entre police et population » : l'Europe épingle la France sur la gestion des émeutes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
