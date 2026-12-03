@@ -1,7 +1,31 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 02 Dec 2026 14:12:34 +0000`
+> Derniere mise a jour : `Thu, 03 Dec 2026 05:41:23 +0000`
 > 109 articles (30 derniers jours)
+
+---
+
+### [Budget 2027 : toutes ces mesures qui tomberaient avec les ordonnances - Les Echos](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHZZTUVWa0RqWDZUM0Mwc25pMk5TeHc3eVZtdUpBVDNwTVJlLVVFcUN5MXZsb2M2cTF1OHo4WTBhNlhMeGRUUlRoeDIzR0d4cXN4bWxMbzFKMGlpOXpiNEl4Tk5KOHhFU3R4ODFNYTFSQXdFU211Q3B3ejYwS0x5U3l6bTE1bUVZd3Rtdkk0YmptVy1FdlpRZ01mYUFoX0Zlb2N5NWhtNWRBSFFpOTcwYkY2TWZCMlBFQUZVNFRJTkZNRHBQWi1OQW4tUzk?oc=5)
+
+`Wed, 02 Dec 2026 18:13:48 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHZZTUVWa0RqWDZUM0Mwc25pMk5TeHc3eVZtdUpBVDNwTVJlLVVFcUN5MXZsb2M2cTF1OHo4WTBhNlhMeGRUUlRoeDIzR0d4cXN4bWxMbzFKMGlpOXpiNEl4Tk5KOHhFU3R4ODFNYTFSQXdFU211Q3B3ejYwS0x5U3l6bTE1bUVZd3Rtdkk0YmptVy1FdlpRZ01mYUFoX0Zlb2N5NWhtNWRBSFFpOTcwYkY2TWZCMlBFQUZVNFRJTkZNRHBQWi1OQW4tUzk?oc=5" target="_blank">Budget 2027 : toutes ces mesures qui tomberaient avec les ordonnances</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [« J'ai hâte d'en faire davantage » : Emmanuel Macron ne dit pas non à une nouvelle candidature à l'Elysée - Les Echos](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN0xINnl0QTRERHJiSzRlQjNmVy1pYzQ4a3gyeVpRbzR2aGtBa0RQYWJRZTVLZGFEUzJTWXJIWWVmbVlTN0NKM19DRDIwVlJ3NkZzTW9JZzVMWHZNZGtnaWt5bTB2eVdRc3lFQ2hKX2twTzRjcXlFX25nM2l3SDB5blBpUlJlZkI3blJuQ2wxNUdqbFZtRkY4eHpkMUh0STJ1NTlEckV4ay1BSE5lYnBleFBLNGJhRExQSHByX0lCckNPSlpHcDdvVFlCSFdNdjJicXFDT3hRN0FBOHNjSnVjWlN1MWlHQzVRby12Tg?oc=5)
+
+`Wed, 02 Dec 2026 16:42:11 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN0xINnl0QTRERHJiSzRlQjNmVy1pYzQ4a3gyeVpRbzR2aGtBa0RQYWJRZTVLZGFEUzJTWXJIWWVmbVlTN0NKM19DRDIwVlJ3NkZzTW9JZzVMWHZNZGtnaWt5bTB2eVdRc3lFQ2hKX2twTzRjcXlFX25nM2l3SDB5blBpUlJlZkI3blJuQ2wxNUdqbFZtRkY4eHpkMUh0STJ1NTlEckV4ay1BSE5lYnBleFBLNGJhRExQSHByX0lCckNPSlpHcDdvVFlCSFdNdjJicXFDT3hRN0FBOHNjSnVjWlN1MWlHQzVRby12Tg?oc=5" target="_blank">« J'ai hâte d'en faire davantage » : Emmanuel Macron ne dit pas non à une nouvelle candidature à l'Elysée</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Cinq fois plus nombreux, épanouis, attirés par l'IA : la patronne de l'Apec affiche un optimisme iconoclaste pour les cadres - Les Echos](https://news.google.com/rss/articles/CBMigwJBVV95cUxOY1dCOWl1Z19BdFhtUkdXZE5aNThKZi13V3JwT1hhX2NVN0xla2hENUx6MklmcU1EQ2pINGdUaG9EdldIcnhZLW5RNERydWRlRm5uT0s1aGJzX2JYdlljYWlMRHJGYmZZMHdrMGE5R2pvalQ4WHV3elFCeGF4ejJWcjBkdHZYdFhJOVBmTVM1b3NkY2FEWXZfYV9qUFE5ck5BVWVqMUxONkI0U3VhN3JyZ1h3RWg3Uk83T096MDdzdVNhakQ2QmdoU0pvZldNV2l1b1BXU0FEdEtiZVBhMWN1S0lZSWJudFVMajBYaTU5amhCMER3b0JfVW5FMmtGdjZYS2FZ?oc=5)
+
+`Wed, 02 Dec 2026 16:49:04 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMigwJBVV95cUxOY1dCOWl1Z19BdFhtUkdXZE5aNThKZi13V3JwT1hhX2NVN0xla2hENUx6MklmcU1EQ2pINGdUaG9EdldIcnhZLW5RNERydWRlRm5uT0s1aGJzX2JYdlljYWlMRHJGYmZZMHdrMGE5R2pvalQ4WHV3elFCeGF4ejJWcjBkdHZYdFhJOVBmTVM1b3NkY2FEWXZfYV9qUFE5ck5BVWVqMUxONkI0U3VhN3JyZ1h3RWg3Uk83T096MDdzdVNhakQ2QmdoU0pvZldNV2l1b1BXU0FEdEtiZVBhMWN1S0lZSWJudFVMajBYaTU5amhCMER3b0JfVW5FMmtGdjZYS2FZ?oc=5" target="_blank">Cinq fois plus nombreux, épanouis, attirés par l'IA : la patronne de l'Apec affiche un optimisme iconoclaste pour les cadres</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -850,29 +874,5 @@
 `Tue, 03 Nov 2026 16:07:28 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2Z2a0pJY05FWnROZWoxbE4xYktRVGI2cHhqcGlaZG1nZUVxYWVDbzlyQUFaZGxjNF9JNzlfcXFxTmRValJpLVFuTU1IRnR3TDdvUjYxeC1nd3QwN2I3MEpjRjVIWHNzcVRZdWpNcEZpM0NzaWNyT2hVZUN1cjRESTRjM0JEMTdvZlg5MVBpQXE0QkZqT29VbTNnVEhpYzBqSGtBbUVpa3hNYUlQbUc4?oc=5" target="_blank">Les partenaires sociaux au chevet de l'emploi des jeunes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget : la botte secrète qui permettrait au gouvernement d'ajuster sa copie - Les Echos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXk3ZElDcFNDRzR2M3RvYnBiWHBSNFVnTTY4Vk5fVjRTcm5uT1dEM0VWS212aUY1SzBZNVh0TUFmZnV4TzU3bXpIX2VnU1NyM05aWlFwSTFqM014cS1TZGxWNHpoSGFJckFkZzIwemlvXzd4Q0NIN1hMVjlnNUhBZnJna2FVX1EyNmFyaHZ2Q0tVN3c4VzhEdE5DRWFCYlE2dTdienFaNjFUdm5RM2Z3NWdsSjNzUjhJalh5ZU0tS0syV3NXUDl2bnBwREwzcnpsUkdZNg?oc=5)
-
-`Tue, 03 Nov 2026 05:05:11 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXk3ZElDcFNDRzR2M3RvYnBiWHBSNFVnTTY4Vk5fVjRTcm5uT1dEM0VWS212aUY1SzBZNVh0TUFmZnV4TzU3bXpIX2VnU1NyM05aWlFwSTFqM014cS1TZGxWNHpoSGFJckFkZzIwemlvXzd4Q0NIN1hMVjlnNUhBZnJna2FVX1EyNmFyaHZ2Q0tVN3c4VzhEdE5DRWFCYlE2dTdienFaNjFUdm5RM2Z3NWdsSjNzUjhJalh5ZU0tS0syV3NXUDl2bnBwREwzcnpsUkdZNg?oc=5" target="_blank">Budget : la botte secrète qui permettrait au gouvernement d'ajuster sa copie</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Les Français consomment de moins en moins de made in France - Les Echos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWZCUC1MSkE2NVpuWk5yeXBjd3ktekFUZFV3eVJWS0t1UTEzcjZiZy1XazJDNEVEbEJtcldNcE5rOWNGc19GdWxEb1VyTkMyTXdzSng1OTJRMGxmSkFGMDBoV1NHNThmS2dIeWZQV2x0SV9rUW1FSU1GZll0MjNGUnBITG9qazRhZ01uR1JYak56Mi1XaVV0dXE2dTJkOHItM0MyU1pjOWhSVjcxcTBxakJvdmtZbEZiMGl3?oc=5)
-
-`Mon, 02 Nov 2026 17:00:29 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWZCUC1MSkE2NVpuWk5yeXBjd3ktekFUZFV3eVJWS0t1UTEzcjZiZy1XazJDNEVEbEJtcldNcE5rOWNGc19GdWxEb1VyTkMyTXdzSng1OTJRMGxmSkFGMDBoV1NHNThmS2dIeWZQV2x0SV9rUW1FSU1GZll0MjNGUnBITG9qazRhZ01uR1JYak56Mi1XaVV0dXE2dTJkOHItM0MyU1pjOWhSVjcxcTBxakJvdmtZbEZiMGl3?oc=5" target="_blank">Les Français consomment de moins en moins de made in France</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Les « docteurs juniors », ce pari du gouvernement pour lutter contre les déserts médicaux - Les Echos](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeC1tdGJpQXpZU2xPWUttRXlMYWtGRjFQbXJLeXh6WnRraWNFNmhxbm9BOWo3ai1RZnpiY0o0cjJEemxNOERvZmpVcWRaRHhwaHl3RFhPWHhsMk1COVRKV2MxbzlnSXBUQjhfclpYZWFNbkFtU0RyUGNmZUk0LVlMS0Nya2xyZkh1UGZON0VJWU9lSWc0ejVpZUQ4SFdJc3RTdHI0TmxJQzMtYUNQdjNuQTRFSHdLNDFzS2FnVVBBaUYtODZCRE1GZmZEdXd6WWhkTlBsQk5B?oc=5)
-
-`Mon, 02 Nov 2026 15:52:23 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeC1tdGJpQXpZU2xPWUttRXlMYWtGRjFQbXJLeXh6WnRraWNFNmhxbm9BOWo3ai1RZnpiY0o0cjJEemxNOERvZmpVcWRaRHhwaHl3RFhPWHhsMk1COVRKV2MxbzlnSXBUQjhfclpYZWFNbkFtU0RyUGNmZUk0LVlMS0Nya2xyZkh1UGZON0VJWU9lSWc0ejVpZUQ4SFdJc3RTdHI0TmxJQzMtYUNQdjNuQTRFSHdLNDFzS2FnVVBBaUYtODZCRE1GZmZEdXd6WWhkTlBsQk5B?oc=5" target="_blank">Les « docteurs juniors », ce pari du gouvernement pour lutter contre les déserts médicaux</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
