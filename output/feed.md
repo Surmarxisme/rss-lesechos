@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Fri, 04 Dec 2026 06:24:39 +0000`
-> 108 articles (30 derniers jours)
+> Derniere mise a jour : `Fri, 04 Dec 2026 17:49:48 +0000`
+> 104 articles (30 derniers jours)
+
+---
+
+### [Croissance : rebond surprise de l'industrie française, portée par l'aéronautique et le spatial - Les Echos](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMU1uek9SYjRjRTJ5OG8xZW9wTlY0X1NnVG9WU09rZTVhcDJuR1ZQUEV5VzdZRVNLTDMxMGdPQ2dkTjRHWWstSmt5OHdlZ3ZJV2ZxZUcyaVdRb0RFOE5oajBDdDRGS05SYl9jTDJQTlZMMWFwS2c4dU5Ic2x4aVFXY1hCRVp4RW9XaHZjY1RLVmt0dHRVbFU1VmhISVZfbnFmaE9pWk5kemFmRkpkUGlLLVpmMzh2a09zZ2h4NS1XRk1mTm1XQ29kbHllWWEyV0d1T1g0VjBrU3hKS29KNjNtRklhdw?oc=5)
+
+`Fri, 04 Dec 2026 11:11:02 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMU1uek9SYjRjRTJ5OG8xZW9wTlY0X1NnVG9WU09rZTVhcDJuR1ZQUEV5VzdZRVNLTDMxMGdPQ2dkTjRHWWstSmt5OHdlZ3ZJV2ZxZUcyaVdRb0RFOE5oajBDdDRGS05SYl9jTDJQTlZMMWFwS2c4dU5Ic2x4aVFXY1hCRVp4RW9XaHZjY1RLVmt0dHRVbFU1VmhISVZfbnFmaE9pWk5kemFmRkpkUGlLLVpmMzh2a09zZ2h4NS1XRk1mTm1XQ29kbHllWWEyV0d1T1g0VjBrU3hKS29KNjNtRklhdw?oc=5" target="_blank">Croissance : rebond surprise de l'industrie française, portée par l'aéronautique et le spatial</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : le Sénat somme le gouvernement de réviser sans délai la croissance - Les Echos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMC1wZ3hyX0tWUUo1NHhNd2QxN2EwX0FlcnB1NjRGVXJlRDVkci0zSmJ5eXlLbnhLZGx2WlBUazVsZFo5bWJ6c3dOUldkbDdEdnJLU0NGa09SY3h4b0h0TTdDZlhKX3hPTEx6cm5NeW90WjZqN0NfdWdjanFBZlo2OXptbDlUQnd3WFdMLUtLODRCMGhPNHpOTUNuV0s1cVcwbnBsd3QwV0JjS194TmF1TFpRT2IydnBaOHEyV1pMRUZHb3YyNk5uM0VNUlFsNkhCRnVKdjJHQ0g5cVE?oc=5)
+
+`Fri, 04 Dec 2026 15:33:10 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMC1wZ3hyX0tWUUo1NHhNd2QxN2EwX0FlcnB1NjRGVXJlRDVkci0zSmJ5eXlLbnhLZGx2WlBUazVsZFo5bWJ6c3dOUldkbDdEdnJLU0NGa09SY3h4b0h0TTdDZlhKX3hPTEx6cm5NeW90WjZqN0NfdWdjanFBZlo2OXptbDlUQnd3WFdMLUtLODRCMGhPNHpOTUNuV0s1cVcwbnBsd3QwV0JjS194TmF1TFpRT2IydnBaOHEyV1pMRUZHb3YyNk5uM0VNUlFsNkhCRnVKdjJHQ0g5cVE?oc=5" target="_blank">Budget 2027 : le Sénat somme le gouvernement de réviser sans délai la croissance</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -818,53 +834,5 @@
 `Thu, 05 Nov 2026 12:46:32 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbVZHU25MQlZEQkx3TTVUdnJfY0d3eGhSRkg3US15MlRxM1VBc0FUUUZacWtncnM4OUFjaXItcDNjODhRVHRUd0RxOUZSWjhXaDhxNS0yVjFSelk0SUo2UUhxSVQxaURvNWUyN0JWb1M2MU1WWW1YQURrRGs2NUpNbW9ueTVjX2JBTjNsTXBvUFQ5YXNRbm1MUFk0ZENhLUM5eE91QTlyanR1Tk8tM2J1SnlKTWJpUmQ1THVPbkxBbmNKbFNBYnVKam1TdjJLYW9TVXZhaks1SkNsWU96ekhJeHQzOVJXZw?oc=5" target="_blank">SMIC : le projet de décret du gouvernement pour forcer les entreprises à négocier sur les salaires</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Emploi des jeunes : patronat et syndicats veulent vraiment changer la donne - Les Echos](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTGl4Si1lQ0pORVgyd2ZMRHNIckp3UkNRTDloQ3VPNUM3MmpOU2o2Nkd2MFl1SnJaUFdhUUMzYzdvOUhHd2JTbkFjQUI2MFc5b09ZbjNMT3kyOGJXeXVCdklQeEY3SWFtUXpxYlhzLVVnM3JxelJ1VDl4UUh0eTVFRGRwOW5RSXZrU2pYUXdUYjNiOFJkTVFBZW9jcEVlXzFBaGFVT21vQXFXeXFvYzdxWFBQcFItaVMyUTdXMEgwb3I3cEtfWHFn?oc=5)
-
-`Wed, 04 Nov 2026 16:58:05 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQTGl4Si1lQ0pORVgyd2ZMRHNIckp3UkNRTDloQ3VPNUM3MmpOU2o2Nkd2MFl1SnJaUFdhUUMzYzdvOUhHd2JTbkFjQUI2MFc5b09ZbjNMT3kyOGJXeXVCdklQeEY3SWFtUXpxYlhzLVVnM3JxelJ1VDl4UUh0eTVFRGRwOW5RSXZrU2pYUXdUYjNiOFJkTVFBZW9jcEVlXzFBaGFVT21vQXFXeXFvYzdxWFBQcFItaVMyUTdXMEgwb3I3cEtfWHFn?oc=5" target="_blank">Emploi des jeunes : patronat et syndicats veulent vraiment changer la donne</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : les sénateurs préconisent de geler les retraites supérieures à 1.500 euros - Les Echos](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeG8waVZ6anpQQTJjNjBBOXFidkFWbEtuaHRkblNMVVcxc09sX1lOdzF1M3ZmVkYwbGJiQXNvdUUyY1NaSXpsWmNzSE1kNVQ0dGl2bTM2LUsxTFhSN0d4VzlvU0VpTDA1Rk9EQ0RrMUVYTzhvbVBDZF9wYTBnVXdZTkdueHI2OTR0WElwYnRxdU5LZHdwWWlmS19NU1g5SlhWcmNObVMzYnFNd2R6eDIyRC1iTkt1bHNTZFA4ZW1iTFU2REp0TjcxNWZINlhJNjVYNGg5N3VTQQ?oc=5)
-
-`Wed, 04 Nov 2026 15:50:10 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeG8waVZ6anpQQTJjNjBBOXFidkFWbEtuaHRkblNMVVcxc09sX1lOdzF1M3ZmVkYwbGJiQXNvdUUyY1NaSXpsWmNzSE1kNVQ0dGl2bTM2LUsxTFhSN0d4VzlvU0VpTDA1Rk9EQ0RrMUVYTzhvbVBDZF9wYTBnVXdZTkdueHI2OTR0WElwYnRxdU5LZHdwWWlmS19NU1g5SlhWcmNObVMzYnFNd2R6eDIyRC1iTkt1bHNTZFA4ZW1iTFU2REp0TjcxNWZINlhJNjVYNGg5N3VTQQ?oc=5" target="_blank">Budget 2027 : les sénateurs préconisent de geler les retraites supérieures à 1.500 euros</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget : Bercy maintient son objectif de déficit pour 2026 malgré la panne de croissance et des dépenses imprévues - Les Echos](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMG1JX1FvLUJkZGJESnR2Ync3bjJXY0p5eExoZkVlVWd1Vm42UXFqdXFwUUZrRWV5VWhPRWhwYW5MVUFxMjJZQVczQkJTYWwtNXQ4S2hnOHRGdU5NLVE1YmF6bVlueTZaNlZPT3JYVE40RnRYUVdjTUdtT0dtYktYeXNOOWNfTGc3LVVzX0tqdFVHN3lvVUk5UlVfbzJmSW01UzNIX1QyTTNvUVR3NjFORnE1elFNZjZ3RUtOejNmcGZycS1ZYm5pamN4cWt3WG5zSmxpVEJUMFFFYzFzQlhmS0F5cDNvdjBCQ0V6am9hOGlFcUI3OU5UaXN2NDliTmhrNC1BZFdoMFQ?oc=5)
-
-`Wed, 04 Nov 2026 14:58:03 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMG1JX1FvLUJkZGJESnR2Ync3bjJXY0p5eExoZkVlVWd1Vm42UXFqdXFwUUZrRWV5VWhPRWhwYW5MVUFxMjJZQVczQkJTYWwtNXQ4S2hnOHRGdU5NLVE1YmF6bVlueTZaNlZPT3JYVE40RnRYUVdjTUdtT0dtYktYeXNOOWNfTGc3LVVzX0tqdFVHN3lvVUk5UlVfbzJmSW01UzNIX1QyTTNvUVR3NjFORnE1elFNZjZ3RUtOejNmcGZycS1ZYm5pamN4cWt3WG5zSmxpVEJUMFFFYzFzQlhmS0F5cDNvdjBCQ0V6am9hOGlFcUI3OU5UaXN2NDliTmhrNC1BZFdoMFQ?oc=5" target="_blank">Budget : Bercy maintient son objectif de déficit pour 2026 malgré la panne de croissance et des dépenses imprévues</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Pouvoir d'achat : un Français sur deux se sent en fragilité économique - Les Echos](https://news.google.com/rss/articles/CBMivwFBVV95cUxPenZxWERMQV83QlZfc0draE83U1NoYk9PZkFNNzM0bWNJVmVtMG9DamlQWWJiM3pTTFJhUTlpR0V5UF9VSFMzVGhlaHc0YTA3WXAzaUdPcDNwTUFEVC1CSzZyZk10aEJtb1RxTWd2Wk5IOXkzVmlNOGthTzlvcE95MDJDcll5LXdrWGhnRnQwM0swbVgzMDAzeFRJUUFaU2tIV2FsaGpXS3FBZDJzdm96ckliTkdlNWFzTlg3UGhNUQ?oc=5)
-
-`Wed, 04 Nov 2026 16:48:30 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPenZxWERMQV83QlZfc0draE83U1NoYk9PZkFNNzM0bWNJVmVtMG9DamlQWWJiM3pTTFJhUTlpR0V5UF9VSFMzVGhlaHc0YTA3WXAzaUdPcDNwTUFEVC1CSzZyZk10aEJtb1RxTWd2Wk5IOXkzVmlNOGthTzlvcE95MDJDcll5LXdrWGhnRnQwM0swbVgzMDAzeFRJUUFaU2tIV2FsaGpXS3FBZDJzdm96ckliTkdlNWFzTlg3UGhNUQ?oc=5" target="_blank">Pouvoir d'achat : un Français sur deux se sent en fragilité économique</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [VTC, livraisons de repas, services à domicile… comment se dessine la très attendue loi sur les plateformes - Les Echos](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRE5WZE44UDFtYmFmREJWVXBZZXZfMThRNFIxYUFSeXlPdlhDTVJMbkFJUFpsUzk3MDd4LXF2Mnp2NXlBLWs3UjhWVFpxTXFwbVp3MjJXMFFnOFU3NXYwTUdfb194eGZoV3lDZF9jb0JrNmxqazNva0hEMnlaNWxsdmJsWEZNSUZ6VkJTZ0xxaHFWRVJrekFiUlNVRER5OHF6akJhUFZWR3kzeUVFUDc1cFRINlJSblc2UnVZVHZYOTlfTEkzZ2xRQVZtTGJ4ekh4UzZuUXlvT0NBZ3pibE0zbnoyQkJZWlZXeHg2ZU9nYw?oc=5)
-
-`Wed, 04 Nov 2026 10:56:49 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRE5WZE44UDFtYmFmREJWVXBZZXZfMThRNFIxYUFSeXlPdlhDTVJMbkFJUFpsUzk3MDd4LXF2Mnp2NXlBLWs3UjhWVFpxTXFwbVp3MjJXMFFnOFU3NXYwTUdfb194eGZoV3lDZF9jb0JrNmxqazNva0hEMnlaNWxsdmJsWEZNSUZ6VkJTZ0xxaHFWRVJrekFiUlNVRER5OHF6akJhUFZWR3kzeUVFUDc1cFRINlJSblc2UnVZVHZYOTlfTEkzZ2xRQVZtTGJ4ekh4UzZuUXlvT0NBZ3pibE0zbnoyQkJZWlZXeHg2ZU9nYw?oc=5" target="_blank">VTC, livraisons de repas, services à domicile… comment se dessine la très attendue loi sur les plateformes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« Le noeud coulant de la dette se resserre » : le rapport au vitriol du Sénat sur le budget 2027 - Les Echos](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQndxYkRNekwwckpYRV9mZ3F1UVppTDNZWWR5TDIxSkgybktQRmxWdVhDck0xYms2UXNQM292V2d4WHRxNFRSdV9HNUxpenRhNWpCVlRKeUZmSmhnMFZyQWV5N2tiNjlfTzg1ZXJaeHVsZ2drekZLVm9WejlIX2VzdUtiYVBIU1pETG0wb2Rqdi12SkI4TncxS1BsUXltVThxM1QzRkU3Y0VqRkpQQTVkN0JWZ2llazA2TllVVXJ6ajRwTjVsSzE4MEtza2FFRTN2c3pqVzhkeGJVMkNSYlQwRmtxUjJNMEtqYjc0?oc=5)
-
-`Wed, 04 Nov 2026 10:41:13 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQndxYkRNekwwckpYRV9mZ3F1UVppTDNZWWR5TDIxSkgybktQRmxWdVhDck0xYms2UXNQM292V2d4WHRxNFRSdV9HNUxpenRhNWpCVlRKeUZmSmhnMFZyQWV5N2tiNjlfTzg1ZXJaeHVsZ2drekZLVm9WejlIX2VzdUtiYVBIU1pETG0wb2Rqdi12SkI4TncxS1BsUXltVThxM1QzRkU3Y0VqRkpQQTVkN0JWZ2llazA2TllVVXJ6ajRwTjVsSzE4MEtza2FFRTN2c3pqVzhkeGJVMkNSYlQwRmtxUjJNMEtqYjc0?oc=5" target="_blank">« Le noeud coulant de la dette se resserre » : le rapport au vitriol du Sénat sur le budget 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
