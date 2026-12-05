@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Fri, 04 Dec 2026 23:35:00 +0000`
-> 104 articles (30 derniers jours)
+> Derniere mise a jour : `Sat, 05 Dec 2026 17:50:04 +0000`
+> 98 articles (30 derniers jours)
+
+---
+
+### [Comment a évolué l'impôt sur les sociétés en France ? - Les Echos](https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW5VWXdmelEySDRWOHprMzJpemRySDFlZlFlSGhBZm42RWlZRnJObXplRUFwaEdWMmp3aUtwSFNUT2Q0aENSRTJfYXlPbzBBNTV6dFhxU21lWnRUR3hEQ1k5bXJ2cUhaSUdFWFRtSFNGMW1pcjRabUoxWmRXWEQ3aHhFeE1UX0J4bUt2bEV5UG5VUVc4Y2tqT3JlVGFjS3FFNHdiQTJGTWc2a3dRdDVTRWxKSERyUQ?oc=5)
+
+`Sat, 05 Dec 2026 09:02:23 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW5VWXdmelEySDRWOHprMzJpemRySDFlZlFlSGhBZm42RWlZRnJObXplRUFwaEdWMmp3aUtwSFNUT2Q0aENSRTJfYXlPbzBBNTV6dFhxU21lWnRUR3hEQ1k5bXJ2cUhaSUdFWFRtSFNGMW1pcjRabUoxWmRXWEQ3aHhFeE1UX0J4bUt2bEV5UG5VUVc4Y2tqT3JlVGFjS3FFNHdiQTJGTWc2a3dRdDVTRWxKSERyUQ?oc=5" target="_blank">Comment a évolué l'impôt sur les sociétés en France ?</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Finances Publiques : actualités, analyses et vidéos - Les Echos | Page 1046 - Les Echos](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcFdITTFCUkZqY1NkRDlza2poRnVObGlXbDFqbUxPQmZmTE5fTTZlQzhlYWl2RVNJY3lPZWRRNUNUdDVERS1LN0phR0RGekFxdzhFMzZSbWM2UXhKLUhZSHVsc0NwQm0ta0txUmVLVXpTVXM2MV9tdjhXeFY5UER1RENETW0xN0syRzRQM0J3?oc=5)
+
+`Wed, 02 Dec 2026 22:42:13 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOcFdITTFCUkZqY1NkRDlza2poRnVObGlXbDFqbUxPQmZmTE5fTTZlQzhlYWl2RVNJY3lPZWRRNUNUdDVERS1LN0phR0RGekFxdzhFMzZSbWM2UXhKLUhZSHVsc0NwQm0ta0txUmVLVXpTVXM2MV9tdjhXeFY5UER1RENETW0xN0syRzRQM0J3?oc=5" target="_blank">Finances Publiques : actualités, analyses et vidéos - Les Echos | Page 1046</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -770,69 +786,5 @@
 `Thu, 05 Nov 2026 17:58:54 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxOeV9yaW04OFQwdUNOaFZ5enJXQmRubk5IMDY0NDl4bXpISFdiaTZIalZ5dXljWkgwR2M2eW9SMWJPc1psWFpQbExHM2ZtdnZNWEVRZW8wODg5Yl9pZmZYRF9LMDEzWjk5VDdHQnl1WWJMOGtqUmFvNlVCWWlfVFQ1SmhseldpRWRadzRJYUlyODFMNnV2SkZsbUdvMm44QlBZVWRpNGZEQ25DU054R09zSlJJV2JZb1p2OHUtZHFYdnZXM2FOQlRUYkJmQnZDdw?oc=5" target="_blank">Pouvoir d'achat : sous pression de la rue, Lecornu convoque une conférence sociale</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Âge, niveau de vie, type de crédit… quel est le profil des ménages endettés en France ? - Les Echos](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSjdNUUs3d0I5aU93bkxTZEM1OXlPVm1MYkdsMlRXRzR4YnVVZkVBdHprYmVOMlJMUVZEdjBiTEdPRlFaS09COFI1SFBpdFRMdXA4OUZCbXBZTXVQZzBJeUdYRlctNHA2QXlINUJ6RGE1c1RITkFETVhoSUtTSks4cFpnc2VEeklFekhBSEVwZk9hSGs5QXBuSnpIdFpCS2hlNV9oYy1vOTRxWjJvb0t6NWo1XzdPZGNIMnNjcVM2eHl6OWg3ejlZS09IVW96dnJmYThF?oc=5)
-
-`Thu, 05 Nov 2026 17:46:01 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSjdNUUs3d0I5aU93bkxTZEM1OXlPVm1MYkdsMlRXRzR4YnVVZkVBdHprYmVOMlJMUVZEdjBiTEdPRlFaS09COFI1SFBpdFRMdXA4OUZCbXBZTXVQZzBJeUdYRlctNHA2QXlINUJ6RGE1c1RITkFETVhoSUtTSks4cFpnc2VEeklFekhBSEVwZk9hSGs5QXBuSnpIdFpCS2hlNV9oYy1vOTRxWjJvb0t6NWo1XzdPZGNIMnNjcVM2eHl6OWg3ejlZS09IVW96dnJmYThF?oc=5" target="_blank">Âge, niveau de vie, type de crédit… quel est le profil des ménages endettés en France ?</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Les violences conjugales sont reparties à la hausse l'an dernier - Les Echos](https://news.google.com/rss/articles/CBMiugFBVV95cUxNcnAtRFVHbzZ1UjNtWkM5bnFzdDlpQS1CcHhLcHprd2ROZGdWU195MW84RGc1b2FvMTlGUkgweWg3cW9WeFU4R3htd2oxVzZ4WmhscWN2c3pfR01LYkc3RmxGX1hmMmRlT3ZSTmtyYnBRQlBSRE0ydC1ueHRfNnBodGcyajVRY29MX0RrcUM5aW5XZkFmeDhjanVRcTQwYzdXb0l4VzY1RFBkZUFlbkViZHFzR0l4Z2piNnc?oc=5)
-
-`Thu, 05 Nov 2026 13:33:36 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNcnAtRFVHbzZ1UjNtWkM5bnFzdDlpQS1CcHhLcHprd2ROZGdWU195MW84RGc1b2FvMTlGUkgweWg3cW9WeFU4R3htd2oxVzZ4WmhscWN2c3pfR01LYkc3RmxGX1hmMmRlT3ZSTmtyYnBRQlBSRE0ydC1ueHRfNnBodGcyajVRY29MX0RrcUM5aW5XZkFmeDhjanVRcTQwYzdXb0l4VzY1RFBkZUFlbkViZHFzR0l4Z2piNnc?oc=5" target="_blank">Les violences conjugales sont reparties à la hausse l'an dernier</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : les députés rejettent à l'unanimité la copie amendée, qui part au Sénat dans sa version initiale - Les Echos](https://news.google.com/rss/articles/CBMigAJBVV95cUxPdFFGX3lHVFNOVldVNVRIc3ZFajZWU2pNbnNVSkdvakdwUnNDT1ZOYXdhUEN1UFNEd2toQzlfU3ZFcHdCQ0VsRHhuN2VOUmptcTVhMnNOZGk0U0h2Y0VGRmFEN2Q3UFdvcjNZZWpKVTBJQWNzS3IzUG5CZGdOYU1DWW9lUHIwOVJaamtEOXlWQktqU2JYQmtaeGN1WlFnYjdXNnYzeDB2bzBON3RzbzF4QmtXT25WaEh1c0FYc3FBaVhRTHkyb2VyVVhlRndBeWVPTlFuSDNQeDN4LThFQmR6TjJmeXk5NW9KS3ZXVXVRNXpSdUx4ZS1GeEx6U0NPRnF2?oc=5)
-
-`Thu, 05 Nov 2026 05:00:30 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxPdFFGX3lHVFNOVldVNVRIc3ZFajZWU2pNbnNVSkdvakdwUnNDT1ZOYXdhUEN1UFNEd2toQzlfU3ZFcHdCQ0VsRHhuN2VOUmptcTVhMnNOZGk0U0h2Y0VGRmFEN2Q3UFdvcjNZZWpKVTBJQWNzS3IzUG5CZGdOYU1DWW9lUHIwOVJaamtEOXlWQktqU2JYQmtaeGN1WlFnYjdXNnYzeDB2bzBON3RzbzF4QmtXT25WaEh1c0FYc3FBaVhRTHkyb2VyVVhlRndBeWVPTlFuSDNQeDN4LThFQmR6TjJmeXk5NW9KS3ZXVXVRNXpSdUx4ZS1GeEx6U0NPRnF2?oc=5" target="_blank">Budget 2027 : les députés rejettent à l'unanimité la copie amendée, qui part au Sénat dans sa version initiale</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Pouvoir d'achat : ce 5 novembre, une mobilisation en forme de test pour les syndicats... et le gouvernement - Les Echos](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa3hvRUs0M1dFQ2U1bG5lRnhmNzcxVjlNMUliUGRSaWYyakFvQ2xmeDFlVW1sTl9DSElReFMxQ0V1UVZ4eU9aRm9JLVlzYngyeG1jeWY0UW9qdGNWY016bXE3elVPMG5RQXdRLUNkTTNlOHRVdHUxZDhPcWIwbXlob1FCMXJ0bFRzcmdJQ3M5NS14R1EzQkVHenFobFVpdTJyR0Y3ejhNVlhBNlZPNnZFZUNjTWVSeUVLUHJsOTBMTWJMUmtyc1JKSUJrSk84X1VXRjFIblBHLXZlNlo1TG9ZUWpnR1FLLUZmc2FZ?oc=5)
-
-`Thu, 05 Nov 2026 05:05:08 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa3hvRUs0M1dFQ2U1bG5lRnhmNzcxVjlNMUliUGRSaWYyakFvQ2xmeDFlVW1sTl9DSElReFMxQ0V1UVZ4eU9aRm9JLVlzYngyeG1jeWY0UW9qdGNWY016bXE3elVPMG5RQXdRLUNkTTNlOHRVdHUxZDhPcWIwbXlob1FCMXJ0bFRzcmdJQ3M5NS14R1EzQkVHenFobFVpdTJyR0Y3ejhNVlhBNlZPNnZFZUNjTWVSeUVLUHJsOTBMTWJMUmtyc1JKSUJrSk84X1VXRjFIblBHLXZlNlo1TG9ZUWpnR1FLLUZmc2FZ?oc=5" target="_blank">Pouvoir d'achat : ce 5 novembre, une mobilisation en forme de test pour les syndicats... et le gouvernement</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Pourquoi 2026 est une année noire pour les salaires des cadres - Les Echos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWkwtSEJRRmhDQkxLdEh0NVBOcll3UGJfbzVicklkNElObWpkaWQxN29udVVlOHZEVlZFYXJHTkhwUkQtdHJnWFdtblg4SVM0Q1FHZG55ZURIcXJGMk9TdkdaNVNzRnpiZTRXWm5XLUFRbldScXVONHNIYkNUTTV5MmJsVV91STIzOHo5SkxSelNjSTNGWnBzZS1OSDRNeXhjWUNvMzkzVHotd0Z1UE9INm8xUW5XcUdW?oc=5)
-
-`Thu, 05 Nov 2026 05:01:22 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWkwtSEJRRmhDQkxLdEh0NVBOcll3UGJfbzVicklkNElObWpkaWQxN29udVVlOHZEVlZFYXJHTkhwUkQtdHJnWFdtblg4SVM0Q1FHZG55ZURIcXJGMk9TdkdaNVNzRnpiZTRXWm5XLUFRbldScXVONHNIYkNUTTV5MmJsVV91STIzOHo5SkxSelNjSTNGWnBzZS1OSDRNeXhjWUNvMzkzVHotd0Z1UE9INm8xUW5XcUdW?oc=5" target="_blank">Pourquoi 2026 est une année noire pour les salaires des cadres</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget : les défaillances d'entreprises font flamber la facture des prêts garantis par l'Etat - Les Echos](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSW85T0V4VElrLVgxNko5QjZCM3g5LXZXenlqUmRkYWdJS2kzRDVuenh4Y01TVk1JUlRjM2FYWmQ0eXR6amFzU0dIZFNEbVI5U0xfQUlkNmhTbDVicmdvOHVBUVhWUUNySFNfVnVjUmdHcGgzOENaZ3lHUm02REg4eDlyOWJleVU2U3A0MWpzMFVqOGdRNjBXR0NuTWpHUnprNnllSGJaWngxbmo5ZjNkZkN0czhfamhqSEJDaGtoRXFLdlBMYms0SENNazlPcGJGNDhISXZWbG5SSy0wNTA3N2ZZVTZxak4za0E?oc=5)
-
-`Thu, 05 Nov 2026 05:50:08 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSW85T0V4VElrLVgxNko5QjZCM3g5LXZXenlqUmRkYWdJS2kzRDVuenh4Y01TVk1JUlRjM2FYWmQ0eXR6amFzU0dIZFNEbVI5U0xfQUlkNmhTbDVicmdvOHVBUVhWUUNySFNfVnVjUmdHcGgzOENaZ3lHUm02REg4eDlyOWJleVU2U3A0MWpzMFVqOGdRNjBXR0NuTWpHUnprNnllSGJaWngxbmo5ZjNkZkN0czhfamhqSEJDaGtoRXFLdlBMYms0SENNazlPcGJGNDhISXZWbG5SSy0wNTA3N2ZZVTZxak4za0E?oc=5" target="_blank">Budget : les défaillances d'entreprises font flamber la facture des prêts garantis par l'Etat</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [DIRECT - Mobilisation du 5 novembre : Matignon dénombre 81 lycées bloqués - Les Echos](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZEhoSDNEV2xNRzJ5em03dlRDYWVlUUc4RUN3QTB2V2FFWmpqaFFUbXUxVUZpMHhvWW90XzVTR3dsV3UtRmNYcXBxWUllU090Y0M0czNHWkZLbjAtNVVxcUU4MDV2WnBZenZ4R3E4MlNFV3JOcGFhZDhMYjlxLUZlRkF0TWt4X2hfdHFKYUhwWWw3VFprUDdla0wyM2R3TG1EZktWNEowa3V5bUxyMVE1emQ0MXlFZHF4MFREM0dQeTRzeEF0dTR0ZWM0ajJOcDNoN2tsVDZ1ZkNtU3Exd3EyZVln?oc=5)
-
-`Thu, 05 Nov 2026 09:09:11 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZEhoSDNEV2xNRzJ5em03dlRDYWVlUUc4RUN3QTB2V2FFWmpqaFFUbXUxVUZpMHhvWW90XzVTR3dsV3UtRmNYcXBxWUllU090Y0M0czNHWkZLbjAtNVVxcUU4MDV2WnBZenZ4R3E4MlNFV3JOcGFhZDhMYjlxLUZlRkF0TWt4X2hfdHFKYUhwWWw3VFprUDdla0wyM2R3TG1EZktWNEowa3V5bUxyMVE1emQ0MXlFZHF4MFREM0dQeTRzeEF0dTR0ZWM0ajJOcDNoN2tsVDZ1ZkNtU3Exd3EyZVln?oc=5" target="_blank">DIRECT - Mobilisation du 5 novembre : Matignon dénombre 81 lycées bloqués</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [SMIC : le projet de décret du gouvernement pour forcer les entreprises à négocier sur les salaires - Les Echos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbVZHU25MQlZEQkx3TTVUdnJfY0d3eGhSRkg3US15MlRxM1VBc0FUUUZacWtncnM4OUFjaXItcDNjODhRVHRUd0RxOUZSWjhXaDhxNS0yVjFSelk0SUo2UUhxSVQxaURvNWUyN0JWb1M2MU1WWW1YQURrRGs2NUpNbW9ueTVjX2JBTjNsTXBvUFQ5YXNRbm1MUFk0ZENhLUM5eE91QTlyanR1Tk8tM2J1SnlKTWJpUmQ1THVPbkxBbmNKbFNBYnVKam1TdjJLYW9TVXZhaks1SkNsWU96ekhJeHQzOVJXZw?oc=5)
-
-`Thu, 05 Nov 2026 12:46:32 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbVZHU25MQlZEQkx3TTVUdnJfY0d3eGhSRkg3US15MlRxM1VBc0FUUUZacWtncnM4OUFjaXItcDNjODhRVHRUd0RxOUZSWjhXaDhxNS0yVjFSelk0SUo2UUhxSVQxaURvNWUyN0JWb1M2MU1WWW1YQURrRGs2NUpNbW9ueTVjX2JBTjNsTXBvUFQ5YXNRbm1MUFk0ZENhLUM5eE91QTlyanR1Tk8tM2J1SnlKTWJpUmQ1THVPbkxBbmNKbFNBYnVKam1TdjJLYW9TVXZhaks1SkNsWU96ekhJeHQzOVJXZw?oc=5" target="_blank">SMIC : le projet de décret du gouvernement pour forcer les entreprises à négocier sur les salaires</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
