@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sat, 05 Dec 2026 17:50:04 +0000`
-> 98 articles (30 derniers jours)
+> Derniere mise a jour : `Sun, 06 Dec 2026 17:43:03 +0000`
+> 95 articles (30 derniers jours)
+
+---
+
+### [Budget 2027 : la piste d'un nouveau geste pour soutenir le pouvoir d'achat des fonctionnaires - Les Echos](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQVY1UTJ3SkdFdmEwN25CTmkzTDNrNFUwbTg5akl5OVZNQWhtZUZiek5vcGdEZHpzVEluV3BwLWNWcTZDM093X0Z2cDJXMl84bnk4a1RrQ19hd3p2NXMtVG0wdTN4R1RnX2poaTRZUk9lTWxESlk4MUZxWElTZ2d3UzBiX25wWlA3TjFjZjlUZDYzNXd3cmhtMEhXSXVqZTZKSk1sOTFjM0c0RTNnMTJvQUlrbmk2eE5acDVPQjNxeW15YWU0TDViV1B3VEp3VkgycGpUdHhvS1hCNVpQWHRHb1lWY29mZHhkMnc?oc=5)
+
+`Sun, 06 Dec 2026 14:15:11 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQVY1UTJ3SkdFdmEwN25CTmkzTDNrNFUwbTg5akl5OVZNQWhtZUZiek5vcGdEZHpzVEluV3BwLWNWcTZDM093X0Z2cDJXMl84bnk4a1RrQ19hd3p2NXMtVG0wdTN4R1RnX2poaTRZUk9lTWxESlk4MUZxWElTZ2d3UzBiX25wWlA3TjFjZjlUZDYzNXd3cmhtMEhXSXVqZTZKSk1sOTFjM0c0RTNnMTJvQUlrbmk2eE5acDVPQjNxeW15YWU0TDViV1B3VEp3VkgycGpUdHhvS1hCNVpQWHRHb1lWY29mZHhkMnc?oc=5" target="_blank">Budget 2027 : la piste d'un nouveau geste pour soutenir le pouvoir d'achat des fonctionnaires</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -754,37 +762,5 @@
 `Sat, 07 Nov 2026 12:00:58 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxOMkdJV1BscUhfSFM4QmdHSjgtSXVNNk56SDdGQ2hwVFRCUDliQVNaeXVpOHh5dDFFSjladUlJaEI2dnlYNVZWdXVxZmNCQW03MWlBX0xKdTlHMWQ2bUpYTmVmVER5NTZmN0pnM2JRbklMX2dHMk1uckxOaUNnUE9wNHlvVXh3Rjl5S3RwcEt4M1NFa2U1UU9RVVNMdEt4WWJOdk9QM0NTcEhjNVFmdGN0RXJxVVZsM3dLT3Zyem5tXzRObFdidjJoSzdYVThLVFRfdDZ6eW9scjNISFBrN0xtUHFqejkwU1N4bXZYTzBnczN1V3pnUHQ2UkYzYmRvbE5kZkE?oc=5" target="_blank">DIRECT - Mobilisations du 7 novembre : un appel à manifester et à la grève mardi dans l'Education nationale</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [SMIC, coût du travail… le patronat et le gouvernement en plein bras de fer avant la conférence sociale - Les Echos](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdzRsQjRsR0RCM3FXS3Y0MnVyR3BQUGpxdU1BMlhUbXdmXzhNMlRBaHl3MkdwaVk4QUpZYzdfbW9kbmtIYVZxSVBjWFVRVVM3WTk2MjQwdE5PMHl4ajZad05hT2lpeGdxMENJa3p0WVc0Z2F5cXVyZVQ5SEpsSGR1RkZvSTV2R3FSd3QtaXVacG5uREU3Sll6QW5VTC1GbmVOeGRlRksxSzAwZGhaZmU1UEtFRUxZUm1QdVBHQlJBTTR6cE53Q2NkT0RSWFVYVThnelAxZUdoWEZOdDBDWHMzbnN1YjVuWWs?oc=5)
-
-`Fri, 06 Nov 2026 16:49:10 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdzRsQjRsR0RCM3FXS3Y0MnVyR3BQUGpxdU1BMlhUbXdmXzhNMlRBaHl3MkdwaVk4QUpZYzdfbW9kbmtIYVZxSVBjWFVRVVM3WTk2MjQwdE5PMHl4ajZad05hT2lpeGdxMENJa3p0WVc0Z2F5cXVyZVQ5SEpsSGR1RkZvSTV2R3FSd3QtaXVacG5uREU3Sll6QW5VTC1GbmVOeGRlRksxSzAwZGhaZmU1UEtFRUxZUm1QdVBHQlJBTTR6cE53Q2NkT0RSWFVYVThnelAxZUdoWEZOdDBDWHMzbnN1YjVuWWs?oc=5" target="_blank">SMIC, coût du travail… le patronat et le gouvernement en plein bras de fer avant la conférence sociale</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [La baisse du pouvoir d'achat des salariés du privé s'accélère - Les Echos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3NneHZUSmVvMWVDZHd0M2U3dXN0Rl9lR0NRc2VXWUs2cTRQRTNRdjVNTVplanZPLVNaY2U0dEpqbjdiVUxRVEhlTEdXRk1BWFdMSS0yLTJVYWFDYlVVQUdJc3pvMHVFMUJfak5kQ3Vteng1WWZFWjhsdmtNMUtNdVJHX2taVlZVZ1hCd0paTTY4MmdqTENnZGFGOHBNSzdxbHRWS05CLUE1bDRxdVFVYWxDV0J5VTZhTmpJ?oc=5)
-
-`Fri, 06 Nov 2026 15:02:34 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3NneHZUSmVvMWVDZHd0M2U3dXN0Rl9lR0NRc2VXWUs2cTRQRTNRdjVNTVplanZPLVNaY2U0dEpqbjdiVUxRVEhlTEdXRk1BWFdMSS0yLTJVYWFDYlVVQUdJc3pvMHVFMUJfak5kQ3Vteng1WWZFWjhsdmtNMUtNdVJHX2taVlZVZ1hCd0paTTY4MmdqTENnZGFGOHBNSzdxbHRWS05CLUE1bDRxdVFVYWxDV0J5VTZhTmpJ?oc=5" target="_blank">La baisse du pouvoir d'achat des salariés du privé s'accélère</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [SMIC : Jean-Pierre Farandou veut « franchir la barre » des 1.500 euros net, le patronat en embuscade à Matignon - Les Echos](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVHBoc0F4QWhZZW1abDZHRHVtdXBkWi1rZEd3dmdoXzZoLWtvRkdiNWhoc3NEZDJ6d0hiMTFjX2tYRnhDamRmN2hjX3JGMmVuemUzQUpLMGE2ZVVKa0drZlBSdVJ4TFdnYWFSWFFyNGFnQ2xMaFhLMmttZVpqV2tQWkttcGo0Z0l1OVljX3owLVNjS0hQanRJTE5RYzUwYWUyUWRhQUlSQzB4NEpQV0FrdXN5VXBndlRpZU5IVVUzSXZUaC1tMmNxZGRuWVdyaVVOY2dkSzRuNTZRSktBcGc?oc=5)
-
-`Fri, 06 Nov 2026 08:20:47 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVHBoc0F4QWhZZW1abDZHRHVtdXBkWi1rZEd3dmdoXzZoLWtvRkdiNWhoc3NEZDJ6d0hiMTFjX2tYRnhDamRmN2hjX3JGMmVuemUzQUpLMGE2ZVVKa0drZlBSdVJ4TFdnYWFSWFFyNGFnQ2xMaFhLMmttZVpqV2tQWkttcGo0Z0l1OVljX3owLVNjS0hQanRJTE5RYzUwYWUyUWRhQUlSQzB4NEpQV0FrdXN5VXBndlRpZU5IVVUzSXZUaC1tMmNxZGRuWVdyaVVOY2dkSzRuNTZRSktBcGc?oc=5" target="_blank">SMIC : Jean-Pierre Farandou veut « franchir la barre » des 1.500 euros net, le patronat en embuscade à Matignon</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Pouvoir d'achat : sous pression de la rue, Lecornu convoque une conférence sociale - Les Echos](https://news.google.com/rss/articles/CBMizgFBVV95cUxOeV9yaW04OFQwdUNOaFZ5enJXQmRubk5IMDY0NDl4bXpISFdiaTZIalZ5dXljWkgwR2M2eW9SMWJPc1psWFpQbExHM2ZtdnZNWEVRZW8wODg5Yl9pZmZYRF9LMDEzWjk5VDdHQnl1WWJMOGtqUmFvNlVCWWlfVFQ1SmhseldpRWRadzRJYUlyODFMNnV2SkZsbUdvMm44QlBZVWRpNGZEQ25DU054R09zSlJJV2JZb1p2OHUtZHFYdnZXM2FOQlRUYkJmQnZDdw?oc=5)
-
-`Thu, 05 Nov 2026 17:58:54 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxOeV9yaW04OFQwdUNOaFZ5enJXQmRubk5IMDY0NDl4bXpISFdiaTZIalZ5dXljWkgwR2M2eW9SMWJPc1psWFpQbExHM2ZtdnZNWEVRZW8wODg5Yl9pZmZYRF9LMDEzWjk5VDdHQnl1WWJMOGtqUmFvNlVCWWlfVFQ1SmhseldpRWRadzRJYUlyODFMNnV2SkZsbUdvMm44QlBZVWRpNGZEQ25DU054R09zSlJJV2JZb1p2OHUtZHFYdnZXM2FOQlRUYkJmQnZDdw?oc=5" target="_blank">Pouvoir d'achat : sous pression de la rue, Lecornu convoque une conférence sociale</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
