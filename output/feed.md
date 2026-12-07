@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sun, 06 Dec 2026 17:43:03 +0000`
-> 95 articles (30 derniers jours)
+> Derniere mise a jour : `Mon, 07 Dec 2026 17:38:04 +0000`
+> 96 articles (30 derniers jours)
+
+---
+
+### [« L'image de l'action publique décroche » : l'opinion des Français sur les services publics se dégrade - Les Echos](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzVzUldFTnd1aHo4WmRUa2twbXNVMk9laWRLZy1scm1lSGlROXo0LUpxeUZMVTdiWmhjanFOYnFyeXhVRE5SSF9lX1hmZ19nMGFqVVZlQU5mejFKZFVtemhDbF9oTlFFOGdmNXNZTVdkMHRlN1JaV0dqNF9kdnhUYXl6UEpLNFZreGxyN1FxOXpDSnViOS1iV2dQWkRQM05TZm1iRndOSzh0bEtZeXZlUHd2VnhoUzQxeXMtb3hsMDVXT09WZVVycHlsVTkwZnZmWVZ1elRZZjNfQnplQ3ZGeEhR?oc=5)
+
+`Mon, 07 Dec 2026 05:00:11 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZzVzUldFTnd1aHo4WmRUa2twbXNVMk9laWRLZy1scm1lSGlROXo0LUpxeUZMVTdiWmhjanFOYnFyeXhVRE5SSF9lX1hmZ19nMGFqVVZlQU5mejFKZFVtemhDbF9oTlFFOGdmNXNZTVdkMHRlN1JaV0dqNF9kdnhUYXl6UEpLNFZreGxyN1FxOXpDSnViOS1iV2dQWkRQM05TZm1iRndOSzh0bEtZeXZlUHd2VnhoUzQxeXMtb3hsMDVXT09WZVVycHlsVTkwZnZmWVZ1elRZZjNfQnplQ3ZGeEhR?oc=5" target="_blank">« L'image de l'action publique décroche » : l'opinion des Français sur les services publics se dégrade</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : au pied du mur pour trouver un compromis, le gouvernement est prêt à dégainer le 49.3 - Les Echos](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQ25obnBSMVhxZXJ0dEJpc3kxZnh2cnpkbVpsUzdtRzNYYkZRa28ydWZ1SjgyV1VwTFNCSXpCM3hYRWx1Z3E4TV81dnVocVVCNTJJY2ZWZFZmS21xN09DUEpqRlFway04YmFHWXVsb1haeVZCWG9DOGxmay1NRm5PVzVMTm80QUZRRGpiaFFDNFBCenJRVXd1bFNERzRoNm1USnZYbmxUZzJXdHdkQ3Y3eldKVDBCUnQtV3ljUTZlb0lmQ3dGa29OX1VFbFJVTGVnT0lrWHR1XzQxVnFLa1Fab1ZHVW10QmUwNnVDSjRWQ3Yxdw?oc=5)
+
+`Mon, 07 Dec 2026 05:25:11 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQ25obnBSMVhxZXJ0dEJpc3kxZnh2cnpkbVpsUzdtRzNYYkZRa28ydWZ1SjgyV1VwTFNCSXpCM3hYRWx1Z3E4TV81dnVocVVCNTJJY2ZWZFZmS21xN09DUEpqRlFway04YmFHWXVsb1haeVZCWG9DOGxmay1NRm5PVzVMTm80QUZRRGpiaFFDNFBCenJRVXd1bFNERzRoNm1USnZYbmxUZzJXdHdkQ3Y3eldKVDBCUnQtV3ljUTZlb0lmQ3dGa29OX1VFbFJVTGVnT0lrWHR1XzQxVnFLa1Fab1ZHVW10QmUwNnVDSjRWQ3Yxdw?oc=5" target="_blank">Budget 2027 : au pied du mur pour trouver un compromis, le gouvernement est prêt à dégainer le 49.3</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -754,13 +770,5 @@
 `Sun, 08 Nov 2026 10:30:49 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNZjJBS29SRHlRZ0YyLW8zbkkyME5BTU5fSDRjYXZVVVloS1lJQ2pmaFVDNGMybVl2Rzl6V1RhcU11X3E1eEN6azkxMGs1YTRLaHkyYlhjUDRuMkk4R01YYUpLQWcycUpTTEJlV1lFV3NUYlNOZWU2RUpiRy1OdHYwSzNrSXJGTmVOMWVFOUxmaW1DMnVzRVV1cl9XV2VYY2RiQlFTWlg5NERBeF9BRHl3VEdLYjJkQjV4cGc?oc=5" target="_blank">Conférence sociale : ce que l'on peut attendre d'une hausse du SMIC</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [DIRECT - Mobilisations du 7 novembre : un appel à manifester et à la grève mardi dans l'Education nationale - Les Echos](https://news.google.com/rss/articles/CBMiggJBVV95cUxOMkdJV1BscUhfSFM4QmdHSjgtSXVNNk56SDdGQ2hwVFRCUDliQVNaeXVpOHh5dDFFSjladUlJaEI2dnlYNVZWdXVxZmNCQW03MWlBX0xKdTlHMWQ2bUpYTmVmVER5NTZmN0pnM2JRbklMX2dHMk1uckxOaUNnUE9wNHlvVXh3Rjl5S3RwcEt4M1NFa2U1UU9RVVNMdEt4WWJOdk9QM0NTcEhjNVFmdGN0RXJxVVZsM3dLT3Zyem5tXzRObFdidjJoSzdYVThLVFRfdDZ6eW9scjNISFBrN0xtUHFqejkwU1N4bXZYTzBnczN1V3pnUHQ2UkYzYmRvbE5kZkE?oc=5)
-
-`Sat, 07 Nov 2026 12:00:58 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxOMkdJV1BscUhfSFM4QmdHSjgtSXVNNk56SDdGQ2hwVFRCUDliQVNaeXVpOHh5dDFFSjladUlJaEI2dnlYNVZWdXVxZmNCQW03MWlBX0xKdTlHMWQ2bUpYTmVmVER5NTZmN0pnM2JRbklMX2dHMk1uckxOaUNnUE9wNHlvVXh3Rjl5S3RwcEt4M1NFa2U1UU9RVVNMdEt4WWJOdk9QM0NTcEhjNVFmdGN0RXJxVVZsM3dLT3Zyem5tXzRObFdidjJoSzdYVThLVFRfdDZ6eW9scjNISFBrN0xtUHFqejkwU1N4bXZYTzBnczN1V3pnUHQ2UkYzYmRvbE5kZkE?oc=5" target="_blank">DIRECT - Mobilisations du 7 novembre : un appel à manifester et à la grève mardi dans l'Education nationale</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
