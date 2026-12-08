@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 08 Dec 2026 01:00:10 +0000`
-> 96 articles (30 derniers jours)
+> Derniere mise a jour : `Tue, 08 Dec 2026 05:28:52 +0000`
+> 97 articles (30 derniers jours)
+
+---
+
+### [Pour contrer la chute des naissances, priorité à l'accueil des jeunes enfants - Les Echos](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3FCdVo4QjYtaUpCNzBINEJZRV92b2Z4SmN3RG12OHVQRWVZOEFUSjgyRV8zQm5JSS1rSWNVU190azZobEhqS1g2ckIzek1uZFc4U0xMenBxZ3dFeURtYnlNTXlpRk14U0NNbnF3MHg3ZlAyZmIwa2VYbkFfR3BpdWZlVU5UdGlLSzBQQnBzcmNtbkhXSDh0WGJmdWJfMkw2c2pEVlVaMVFsQ3ppQURQUmRZa3lXSjROM0pudkJsa3AzenBOendDNmln?oc=5)
+
+`Tue, 08 Dec 2026 05:00:08 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3FCdVo4QjYtaUpCNzBINEJZRV92b2Z4SmN3RG12OHVQRWVZOEFUSjgyRV8zQm5JSS1rSWNVU190azZobEhqS1g2ckIzek1uZFc4U0xMenBxZ3dFeURtYnlNTXlpRk14U0NNbnF3MHg3ZlAyZmIwa2VYbkFfR3BpdWZlVU5UdGlLSzBQQnBzcmNtbkhXSDh0WGJmdWJfMkw2c2pEVlVaMVFsQ3ppQURQUmRZa3lXSjROM0pudkJsa3AzenBOendDNmln?oc=5" target="_blank">Pour contrer la chute des naissances, priorité à l'accueil des jeunes enfants</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
