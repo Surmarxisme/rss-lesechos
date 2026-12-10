@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 10 Dec 2026 02:00:11 +0000`
+> Derniere mise a jour : `Thu, 10 Dec 2026 06:28:50 +0000`
 > 100 articles (30 derniers jours)
+
+---
+
+### [Retraités : comprendre la hausse d'impôts qui met le feu aux poudres en quatre questions - Les Echos](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQkNhUkl3cERUVXRxaVpWSll0aGVLU25nZ2kxVkFWUWVHUDlqS3NzVzROck9KSHNzQ1I1SGVvNXp4ZXFKaGZyR3ExX0dnOFg4aU40OUEzN2tpU2RoUTl6YTRPUnBsZk9WTHZJRUdSdDY3dVRuNVptT3VFd3BpdzYybVlQalR2dVRINEFucnNCM2RCV3hXalNXMENLTWZDSktIa2ppVmlhdnZyWjE5VGI2NXJ2cjNnU2NHTmkwUUFLbTVVQ21veHZ1YjRvRWJrS0JFNVhEY0FGSEpvdTBKYVBQVkdVNWs?oc=5)
+
+`Thu, 10 Dec 2026 05:15:13 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQkNhUkl3cERUVXRxaVpWSll0aGVLU25nZ2kxVkFWUWVHUDlqS3NzVzROck9KSHNzQ1I1SGVvNXp4ZXFKaGZyR3ExX0dnOFg4aU40OUEzN2tpU2RoUTl6YTRPUnBsZk9WTHZJRUdSdDY3dVRuNVptT3VFd3BpdzYybVlQalR2dVRINEFucnNCM2RCV3hXalNXMENLTWZDSktIa2ppVmlhdnZyWjE5VGI2NXJ2cjNnU2NHTmkwUUFLbTVVQ21veHZ1YjRvRWJrS0JFNVhEY0FGSEpvdTBKYVBQVkdVNWs?oc=5" target="_blank">Retraités : comprendre la hausse d'impôts qui met le feu aux poudres en quatre questions</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -786,14 +794,6 @@
 `Tue, 10 Nov 2026 16:41:16 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUZCNHctVEs1QVl5QmRQOFB0bU1iX2lET1pSNm1NbmhudUplQkd2MWU0SGhCS0ZjWERKdm1XdjZ2MW8wZVF2SmFSdm9YNnBBNmpkQUNrVTBzamQ3UUtobGRJUDNDaHlXY3RsblhEbTNVX0tWdER2UHFxdjlpNGVyRUV4Z1FuV0xMNTJVbVc1T29rMjFzNUw0QWpqdVY5cGxaWHdIVWhOY3RsV2dYWVNsNnE5amtDYmkwNXRUVA?oc=5" target="_blank">Impôt sur le revenu : ce que paient vraiment les Français</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« Avec ce coup de pouce, beaucoup de salariés seront rattrapés par le SMIC sans résoudre leur problème de pouvoir d'achat » - Les Echos](https://news.google.com/rss/articles/CBMiggJBVV95cUxQWkRORUt4WHNWVkk2ZGZMQ1ZyYVBJbkxmOHp0akI4SE1XUVdxZmN4TnF1OGhPejFhQ1FFNk5WMHNKbjFZVGY0cTRXVFdnWDVlTGdDSVJhNXRzVEc3aFE5S0xxNXNjcDEteTd3eDRPRDc2WWhHNkJqNjg1b0ktRGxXRzE2bm5uOFNtN0FELVdDbjBGUllWcDNIc0FTSTR2dTZySHhrOE5vWHVNeUkwQVZPNU9nM2pSQ1B0U041N2tTajZxUXE0Y0pZdnBUdFBDczBsd0lrcGVnaHpZc2k1clBSTDNSZFpNZFdGc3poalFvMzdZWTEtaGNzdjIzN0xaYlk5NWc?oc=5)
-
-`Tue, 10 Nov 2026 05:15:09 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxQWkRORUt4WHNWVkk2ZGZMQ1ZyYVBJbkxmOHp0akI4SE1XUVdxZmN4TnF1OGhPejFhQ1FFNk5WMHNKbjFZVGY0cTRXVFdnWDVlTGdDSVJhNXRzVEc3aFE5S0xxNXNjcDEteTd3eDRPRDc2WWhHNkJqNjg1b0ktRGxXRzE2bm5uOFNtN0FELVdDbjBGUllWcDNIc0FTSTR2dTZySHhrOE5vWHVNeUkwQVZPNU9nM2pSQ1B0U041N2tTajZxUXE0Y0pZdnBUdFBDczBsd0lrcGVnaHpZc2k1clBSTDNSZFpNZFdGc3poalFvMzdZWTEtaGNzdjIzN0xaYlk5NWc?oc=5" target="_blank">« Avec ce coup de pouce, beaucoup de salariés seront rattrapés par le SMIC sans résoudre leur problème de pouvoir d'achat »</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
