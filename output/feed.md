@@ -1,7 +1,31 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 10 Dec 2026 06:28:50 +0000`
-> 100 articles (30 derniers jours)
+> Derniere mise a jour : `Thu, 10 Dec 2026 21:27:23 +0000`
+> 99 articles (30 derniers jours)
+
+---
+
+### [EXCLUSIF - Retraites, déficit, surtaxe sur les bénéfices : les derniers arbitrages de Sébastien Lecornu sur le budget 2027 - Les Echos](https://news.google.com/rss/articles/CBMijgJBVV95cUxQRFRLZHU1Rk9hQUR0TWdobnprcVBDRWNfTXFBdnoza1lxcTN4ZWxERTl5WENJT3gxTmMxNUFkNXpqUmpac1BJRjZUUFFxSnRuV2dsWTQ4VGJnaDV5QWNyb3hUeF9Md245OTZvQ3U2M3F3Z3NBc2ZMa3Z1V0VoaFBIZnhuTWd0d1pPVmFEWHh1cEhwMW92MGowWVNDckJISEhITmZlYzNwbFhQQWhjMGttek55RmtlWkxmOTBJWGRXN19JOV9ZY3hVeW1vUlRFcHYyRC1FUlAwbDBFazlVdmoxU2w2dDBFWFg3NU9GMVZBMDEtS2JBYU5BVXUzbjJzU2VjN2RvREt6QzhxME1iZ2c?oc=5)
+
+`Thu, 10 Dec 2026 17:18:16 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxQRFRLZHU1Rk9hQUR0TWdobnprcVBDRWNfTXFBdnoza1lxcTN4ZWxERTl5WENJT3gxTmMxNUFkNXpqUmpac1BJRjZUUFFxSnRuV2dsWTQ4VGJnaDV5QWNyb3hUeF9Md245OTZvQ3U2M3F3Z3NBc2ZMa3Z1V0VoaFBIZnhuTWd0d1pPVmFEWHh1cEhwMW92MGowWVNDckJISEhITmZlYzNwbFhQQWhjMGttek55RmtlWkxmOTBJWGRXN19JOV9ZY3hVeW1vUlRFcHYyRC1FUlAwbDBFazlVdmoxU2w2dDBFWFg3NU9GMVZBMDEtS2JBYU5BVXUzbjJzU2VjN2RvREt6QzhxME1iZ2c?oc=5" target="_blank">EXCLUSIF - Retraites, déficit, surtaxe sur les bénéfices : les derniers arbitrages de Sébastien Lecornu sur le budget 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : cible du patronat, la réforme de l'apport-cession a du plomb dans l'aile - Les Echos](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN2xXREtWSllNU2NOOE42aDVJNHVkWFNyWUtoZnRpNWFQaWxxNERyRXdVQ3NlYUc2SEdxeGdiQlhRbElLbUpRTk9kVUZwWlNfTTFMQ3BYYU5XRlBnOW5IdWxHaFFrU24zU2RHRHRZbGFzYktNYWVjMzZDZDdhYTQtS0twaDNOVjdiUEUxWTBFSVU2ZFkxZFZNSm1sU1JmWGh6dmV5ajFvUHB5Rl8xc182eUZxWEpJX2MxX2Qzc0JpbEJfTm85d3IyUVFvZXE4N3hjdElwc3V2RXJseWJsbDdB?oc=5)
+
+`Thu, 10 Dec 2026 16:37:45 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN2xXREtWSllNU2NOOE42aDVJNHVkWFNyWUtoZnRpNWFQaWxxNERyRXdVQ3NlYUc2SEdxeGdiQlhRbElLbUpRTk9kVUZwWlNfTTFMQ3BYYU5XRlBnOW5IdWxHaFFrU24zU2RHRHRZbGFzYktNYWVjMzZDZDdhYTQtS0twaDNOVjdiUEUxWTBFSVU2ZFkxZFZNSm1sU1JmWGh6dmV5ajFvUHB5Rl8xc182eUZxWEpJX2MxX2Qzc0JpbEJfTm85d3IyUVFvZXE4N3hjdElwc3V2RXJseWJsbDdB?oc=5" target="_blank">Budget 2027 : cible du patronat, la réforme de l'apport-cession a du plomb dans l'aile</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Explosion du nombre de sans domicile en France : l'étude alarmante de l'Insee sur la grande pauvreté - Les Echos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNUFEdFJpZmNKZVZxc0FVVXV1TWFmT1JMMkhsSC1Kc2R5NWdRZmZ1dk45Z0Q5X1F6MmFyczI1dUgxOTJOWkFSb1RMVnh3a2xRSTlkemJOMEpNVmFkQkVYdzNtc1YyOE5iby14LXJ3bktHWlZMajlFOHBNVzRtZkozZi1NQURfREJGT2h1dzUxcEk1TndEandxSjJvbU1oNjZGSFBwVUItdmdoVFU0aEhCSVoxVUNEa2JPYy1lOFdRX1hfT05rNE54a0FhSDkyaDNINWJCLWdIVlF0bWd1SUNSMDJldHRYZw?oc=5)
+
+`Thu, 10 Dec 2026 16:26:28 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNUFEdFJpZmNKZVZxc0FVVXV1TWFmT1JMMkhsSC1Kc2R5NWdRZmZ1dk45Z0Q5X1F6MmFyczI1dUgxOTJOWkFSb1RMVnh3a2xRSTlkemJOMEpNVmFkQkVYdzNtc1YyOE5iby14LXJ3bktHWlZMajlFOHBNVzRtZkozZi1NQURfREJGT2h1dzUxcEk1TndEandxSjJvbU1oNjZGSFBwVUItdmdoVFU0aEhCSVoxVUNEa2JPYy1lOFdRX1hfT05rNE54a0FhSDkyaDNINWJCLWdIVlF0bWd1SUNSMDJldHRYZw?oc=5" target="_blank">Explosion du nombre de sans domicile en France : l'étude alarmante de l'Insee sur la grande pauvreté</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -770,37 +794,5 @@
 `Tue, 10 Nov 2026 22:05:53 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOTU9kOXVfX0RpYVAxWEV3blZ4ZVZNQzRMeGRqYnJJdV8xUGlWWTZ5eFgwN0ZTSExwMUVRS3hYVC02cm9qSEs4cW9vWUlWN3FIbkVsMDB4Z2NvTlc3SGVuSFFUTnRfVHdscEw1aTByNVVOd095Q3cyMUZuZDhzVVAtWFc5ZTFwQllEdkZ4NjFB?oc=5" target="_blank">Finances Publiques : actualités, analyses et vidéos - Les Echos | Page 1042</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [SMIC : cinq questions sur le décret qui veut forcer les branches professionnelles à augmenter les salaires - Les Echos](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY3E2djQxbThhY2tRTl93clJHNGNReXdLV1lER3lSWS0wWVROWGxmSWZPZlJSSi1wanZib09OQ2xzcUhfZThpay0yamtLaFdtSzRQUFRzMndWQ1J6OFZUdGl5Yk43bk5LU2RHczBxcVh0N0Y3TkVhcVFNOTFGeVFKWnhOanpxN0hrU2FTNzlaNVFkdk1kU3hzbUhJVTJLbkZTTGVSMVlBRHVvLUJPQWl5UGkzTE95bGluT0Fab01SVktfVTljT21BVzhmbm5xcTdCNi1uZDlTQzRYTGhKRVRRMlZFdklsRUZDVzBfdl9IT08?oc=5)
-
-`Tue, 10 Nov 2026 16:01:53 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY3E2djQxbThhY2tRTl93clJHNGNReXdLV1lER3lSWS0wWVROWGxmSWZPZlJSSi1wanZib09OQ2xzcUhfZThpay0yamtLaFdtSzRQUFRzMndWQ1J6OFZUdGl5Yk43bk5LU2RHczBxcVh0N0Y3TkVhcVFNOTFGeVFKWnhOanpxN0hrU2FTNzlaNVFkdk1kU3hzbUhJVTJLbkZTTGVSMVlBRHVvLUJPQWl5UGkzTE95bGluT0Fab01SVktfVTljT21BVzhmbm5xcTdCNi1uZDlTQzRYTGhKRVRRMlZFdklsRUZDVzBfdl9IT08?oc=5" target="_blank">SMIC : cinq questions sur le décret qui veut forcer les branches professionnelles à augmenter les salaires</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Prix du diesel : fort du succès de l'opération, le gouvernement prêt à puiser une nouvelle fois dans les stocks stratégiques - Les Echos](https://news.google.com/rss/articles/CBMijAJBVV95cUxQVXBKd0JQemd5cFFiM0ExNXZyaXFXRFE4S3RZT2JtX0lwZGd1NWNORThZSEU2NlJqYmlkRHBOcXRyeVh0U2U3bXY1eVlQUWtraFJ0cHdTMzV6XzVnTlZ6SjloaVZHbURZTmtsVVZBMzlWcEwwLWJVbE9rWWVCVWd0Q0cyQ3dMMDFHQjZwMll1WFptOFBYYnJfWHE0Y1AtYXFqUHN0c2lUVFdNdmc3ck1CNVhCTG5GUkZZV1RMSi1raGhsSkJQT1FsajNDYXNkZTQyVlhJbVo0QVVNR3VZb1FqbUlxdnRKczZtSWQwWUE2OFo5U1JhcDhoeXhVNEk5LUJfOG9yMzQ4d3pEYnlQ?oc=5)
-
-`Tue, 10 Nov 2026 15:22:19 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMijAJBVV95cUxQVXBKd0JQemd5cFFiM0ExNXZyaXFXRFE4S3RZT2JtX0lwZGd1NWNORThZSEU2NlJqYmlkRHBOcXRyeVh0U2U3bXY1eVlQUWtraFJ0cHdTMzV6XzVnTlZ6SjloaVZHbURZTmtsVVZBMzlWcEwwLWJVbE9rWWVCVWd0Q0cyQ3dMMDFHQjZwMll1WFptOFBYYnJfWHE0Y1AtYXFqUHN0c2lUVFdNdmc3ck1CNVhCTG5GUkZZV1RMSi1raGhsSkJQT1FsajNDYXNkZTQyVlhJbVo0QVVNR3VZb1FqbUlxdnRKczZtSWQwWUE2OFo5U1JhcDhoeXhVNEk5LUJfOG9yMzQ4d3pEYnlQ?oc=5" target="_blank">Prix du diesel : fort du succès de l'opération, le gouvernement prêt à puiser une nouvelle fois dans les stocks stratégiques</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Impôt sur le revenu : ce que paient vraiment les Français - Les Echos](https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUZCNHctVEs1QVl5QmRQOFB0bU1iX2lET1pSNm1NbmhudUplQkd2MWU0SGhCS0ZjWERKdm1XdjZ2MW8wZVF2SmFSdm9YNnBBNmpkQUNrVTBzamQ3UUtobGRJUDNDaHlXY3RsblhEbTNVX0tWdER2UHFxdjlpNGVyRUV4Z1FuV0xMNTJVbVc1T29rMjFzNUw0QWpqdVY5cGxaWHdIVWhOY3RsV2dYWVNsNnE5amtDYmkwNXRUVA?oc=5)
-
-`Tue, 10 Nov 2026 16:41:16 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUZCNHctVEs1QVl5QmRQOFB0bU1iX2lET1pSNm1NbmhudUplQkd2MWU0SGhCS0ZjWERKdm1XdjZ2MW8wZVF2SmFSdm9YNnBBNmpkQUNrVTBzamQ3UUtobGRJUDNDaHlXY3RsblhEbTNVX0tWdER2UHFxdjlpNGVyRUV4Z1FuV0xMNTJVbVc1T29rMjFzNUw0QWpqdVY5cGxaWHdIVWhOY3RsV2dYWVNsNnE5amtDYmkwNXRUVA?oc=5" target="_blank">Impôt sur le revenu : ce que paient vraiment les Français</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Stabilisation surprise du taux de chômage au troisième trimestre - Les Echos](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkZ5RmN5b1RjZUF2dkFhUHRpVUw2a1FvVlNzeEl0dlZxOEp5bUIydHRXZVJxVnNWSE1oc3BCUXEwbVNHbXFmcEs4a3RTWGdxU2F3ODF4b3FqZFotZGc0NDJnUGhLa3M2NUxSODRIQVlPQXg1UzA0ZVVtb2dSeHlsVk1IZXJFZEhEY01WQWt0Y1pBclBldXhMek1TR2tWb2JMenkzWFBTM0JoUzVRZk1ZSXpaYUVsS2xzRFhMUU5XU092QQ?oc=5)
-
-`Tue, 10 Nov 2026 07:01:27 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkZ5RmN5b1RjZUF2dkFhUHRpVUw2a1FvVlNzeEl0dlZxOEp5bUIydHRXZVJxVnNWSE1oc3BCUXEwbVNHbXFmcEs4a3RTWGdxU2F3ODF4b3FqZFotZGc0NDJnUGhLa3M2NUxSODRIQVlPQXg1UzA0ZVVtb2dSeHlsVk1IZXJFZEhEY01WQWt0Y1pBclBldXhMek1TR2tWb2JMenkzWFBTM0JoUzVRZk1ZSXpaYUVsS2xzRFhMUU5XU092QQ?oc=5" target="_blank">Stabilisation surprise du taux de chômage au troisième trimestre</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
