@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Fri, 11 Dec 2026 08:15:34 +0000`
-> 101 articles (30 derniers jours)
+> Derniere mise a jour : `Fri, 11 Dec 2026 22:29:11 +0000`
+> 103 articles (30 derniers jours)
+
+---
+
+### [Pouvoir d'achat : l'ampleur du coup de pouce sur le SMIC bien plus forte que prévu - Les Echos](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbWpNbmpOSmRuOEpKSWgtdk1kU0hVZTlKQnZOWXJXNHd1N1JvdkNuSzd4X3Rma1h6NGFyQ2FZMXlJSGVoeHVUTnpObjJLZUd6MC1xc3UzS1dnanB4clpPa2s1ZnlSUURMNy1DOUM4ZlRtTzdVZXE3OTUyTVJkN09GTnFCNHY3Tl9qNk9saDdKUUstcHhuQU5nY3k2QUdfNkdkSXYtRWdwR1JOMWRWaXhzN05xNDA3Q2R2SjNhV3hSaktmRXRxV19nSjF6SnJ2QQ?oc=5)
+
+`Fri, 11 Dec 2026 09:41:17 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQbWpNbmpOSmRuOEpKSWgtdk1kU0hVZTlKQnZOWXJXNHd1N1JvdkNuSzd4X3Rma1h6NGFyQ2FZMXlJSGVoeHVUTnpObjJLZUd6MC1xc3UzS1dnanB4clpPa2s1ZnlSUURMNy1DOUM4ZlRtTzdVZXE3OTUyTVJkN09GTnFCNHY3Tl9qNk9saDdKUUstcHhuQU5nY3k2QUdfNkdkSXYtRWdwR1JOMWRWaXhzN05xNDA3Q2R2SjNhV3hSaktmRXRxV19nSjF6SnJ2QQ?oc=5" target="_blank">Pouvoir d'achat : l'ampleur du coup de pouce sur le SMIC bien plus forte que prévu</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : dans la copie finale, les bonnes et mauvaises surprises fiscales pour les ménages et les entreprises - Les Echos](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWEE2YTIzb0RXYW9SbDN5ZlRNX1NPRjc2dkxGS0thbnlDUFdTYWljNktHWkxDa1V6Y2hzUkUxQjNMYTZPZnlVR1k5Mjc4N2NLY19rTERfQ2pqS2l5TEJfUHlVVFJvMzdTamdWSG9NeVgxMXpDcDh5SGJXY3k2WGtILVJBaHVmU2xDRy1SRWQ5SXI0VDJlUXVCTEdMVTNEX2lRbXgyQXBPT2NoS2FGeGpueXNOWWk0N2E1dzBWRjJ5dFZ2X2x1NXlidVktOEFzTXJobGNWMmxUVl94RE4yQnBQSml0dUtyUzRTYnJHSjlXS3JaQ055V19FcExMTQ?oc=5)
+
+`Fri, 11 Dec 2026 16:59:53 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWEE2YTIzb0RXYW9SbDN5ZlRNX1NPRjc2dkxGS0thbnlDUFdTYWljNktHWkxDa1V6Y2hzUkUxQjNMYTZPZnlVR1k5Mjc4N2NLY19rTERfQ2pqS2l5TEJfUHlVVFJvMzdTamdWSG9NeVgxMXpDcDh5SGJXY3k2WGtILVJBaHVmU2xDRy1SRWQ5SXI0VDJlUXVCTEdMVTNEX2lRbXgyQXBPT2NoS2FGeGpueXNOWWk0N2E1dzBWRjJ5dFZ2X2x1NXlidVktOEFzTXJobGNWMmxUVl94RE4yQnBQSml0dUtyUzRTYnJHSjlXS3JaQ055V19FcExMTQ?oc=5" target="_blank">Budget 2027 : dans la copie finale, les bonnes et mauvaises surprises fiscales pour les ménages et les entreprises</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
