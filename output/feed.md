@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sat, 12 Dec 2026 04:52:42 +0000`
+> Derniere mise a jour : `Sat, 12 Dec 2026 08:29:41 +0000`
 > 103 articles (30 derniers jours)
+
+---
+
+### [Budget 2027 : les impôts au plus haut depuis 2022 - Les Echos](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGZMUXF4bTVtWGxsZkt1eHJ3amRxb0VUc055M3ZvdDl5ZDM4QVY2VnNyMmNyYkhMYzd4Yjgxb0tZSkFlTVY5T2lqdlA0VXNma2lTbW9UR0phNENUald0dUFFOVNNRGhxcmVxbXJUWTVJTjBORlE5OWdQcnNlOXQwQzVQWkM5TGpnMFNveE5tRHEyMHFuUmlNNHIxUGgybHlHMnBhMTZ1ZUw0VGVTNG9NLXR3?oc=5)
+
+`Sat, 12 Dec 2026 07:30:12 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGZMUXF4bTVtWGxsZkt1eHJ3amRxb0VUc055M3ZvdDl5ZDM4QVY2VnNyMmNyYkhMYzd4Yjgxb0tZSkFlTVY5T2lqdlA0VXNma2lTbW9UR0phNENUald0dUFFOVNNRGhxcmVxbXJUWTVJTjBORlE5OWdQcnNlOXQwQzVQWkM5TGpnMFNveE5tRHEyMHFuUmlNNHIxUGgybHlHMnBhMTZ1ZUw0VGVTNG9NLXR3?oc=5" target="_blank">Budget 2027 : les impôts au plus haut depuis 2022</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -818,13 +826,5 @@
 `Thu, 12 Nov 2026 17:19:45 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWNmRGxHb2FmNGNWcDdsTWxEbXpVZGZpMTJRUDdmUFpxNm5vY1dISUxWV3N1b2VKNC1uamxqQ3QtYkZCaGFrNGxMZjlTNHQyUm9mYjBGWU5ETTJnLUUwMG1FZjMzc0loX2w2RGE3NGhZdmZza21QNVBCTkVvd1NDa25YTTZhUmEzTWdwVjNPYWFQUm8zck9ObjVwVUM3Nzc2cDZ6WXpyemtzOTJwa0lodW5CMDVLNV9za2Uyb3FqOVFINDRMWVVFWGtn?oc=5" target="_blank">Budget 2027 : comment le Sénat veut durcir la copie du gouvernement</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Hausse du SMIC : un nombre record de branches pourraient avoir des minima inférieurs, calcule la CGT - Les Echos](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ0g5eWxveTF3RFZRSEk0RmVzVGFZd0lqak1PVEJyczNsUlNTNnQxazNBVXk3MTVTNzVfeHF2SU9jSFR1OXJ5Wm9BSGNndWM2dzcyU19KZFBxM0o5UGZJZlFjdFQ1OXZKUVVnYXZLRmVCN3I2ME4tR3N0eVVNWF9WQ0xjXzF1amtBTkU2ZlI1dVlxS2NSLU5XSFgzZmYwZXZrRDlPMnNZampsZHc3SzUtVjdQQW1IZFlRcGo5UGplcDZkWTI5MnRnSGV3dFZtNWQ0UDNhaTV0X3drZDRrNXhsTUF2dXFmS3c?oc=5)
-
-`Thu, 12 Nov 2026 06:56:20 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ0g5eWxveTF3RFZRSEk0RmVzVGFZd0lqak1PVEJyczNsUlNTNnQxazNBVXk3MTVTNzVfeHF2SU9jSFR1OXJ5Wm9BSGNndWM2dzcyU19KZFBxM0o5UGZJZlFjdFQ1OXZKUVVnYXZLRmVCN3I2ME4tR3N0eVVNWF9WQ0xjXzF1amtBTkU2ZlI1dVlxS2NSLU5XSFgzZmYwZXZrRDlPMnNZampsZHc3SzUtVjdQQW1IZFlRcGo5UGplcDZkWTI5MnRnSGV3dFZtNWQ0UDNhaTV0X3drZDRrNXhsTUF2dXFmS3c?oc=5" target="_blank">Hausse du SMIC : un nombre record de branches pourraient avoir des minima inférieurs, calcule la CGT</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
