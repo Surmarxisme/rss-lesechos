@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sat, 12 Dec 2026 08:29:41 +0000`
-> 103 articles (30 derniers jours)
+> Derniere mise a jour : `Sun, 13 Dec 2026 00:59:04 +0000`
+> 102 articles (30 derniers jours)
+
+---
+
+### [Bercy de nouveau touché par une cyberattaque - Les Echos](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYVgxNnR2bUpwUk9JTHFSQm5hdEdtc043amVERlJ1bTdaUmFPaGdNLWtsbE5Tc25LRjdYcW0zbnBIUXEwQl93cFFRQnhVVVkyaVlBbHFkRzRHM1F4RHlKdEZkd3pfenFpYW1IN21kV0VRQjBWWi1vemNHeFpCa3M1VzRlNFBpOTI3a3YyT05qemJpNlpCNVZkUXBHRW1yNE85LVBwbTJuaC1KbG9CbGc?oc=5)
+
+`Sat, 12 Dec 2026 19:14:10 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQYVgxNnR2bUpwUk9JTHFSQm5hdEdtc043amVERlJ1bTdaUmFPaGdNLWtsbE5Tc25LRjdYcW0zbnBIUXEwQl93cFFRQnhVVVkyaVlBbHFkRzRHM1F4RHlKdEZkd3pfenFpYW1IN21kV0VRQjBWWi1vemNHeFpCa3M1VzRlNFBpOTI3a3YyT05qemJpNlpCNVZkUXBHRW1yNE85LVBwbTJuaC1KbG9CbGc?oc=5" target="_blank">Bercy de nouveau touché par une cyberattaque</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [« Un matraquage fiscal » : sénateurs et élus locaux égratignent les premiers arbitrages du budget 2027 - Les Echos](https://news.google.com/rss/articles/CBMigwJBVV95cUxNd0t0UURXVmJuazk3M1JKRnEteEFOaE1jaEs4eUk5WWhaZVcyN2d5MzlHdUFPUGJqclc4bjdKTE5iQ21YWTU5aFkwSVBzXzhKQ3lyMHk2TDRKQmppYlBhR1ItSzQwdjQxMjg3em9acFZCTGc4eWg0dTVnOTNlUGM3S3J3ODl4YXlvcklWdkQ2Z1FuV1Fra2IydDd4dFVpQkF3QUZjWnB3WnhwWThQa1hrMHVMV3lleEdPOXpybVQ0VGk3YnM1aWtFY0U5N2gwcWptUDYyXzJsd2pETEh1RnlFUzd4aDNEN0FUbTlZcTBtSHFFNDNjWjhzZkhlX3VVdVJrWEdj?oc=5)
+
+`Sat, 12 Dec 2026 15:20:19 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMigwJBVV95cUxNd0t0UURXVmJuazk3M1JKRnEteEFOaE1jaEs4eUk5WWhaZVcyN2d5MzlHdUFPUGJqclc4bjdKTE5iQ21YWTU5aFkwSVBzXzhKQ3lyMHk2TDRKQmppYlBhR1ItSzQwdjQxMjg3em9acFZCTGc4eWg0dTVnOTNlUGM3S3J3ODl4YXlvcklWdkQ2Z1FuV1Fra2IydDd4dFVpQkF3QUZjWnB3WnhwWThQa1hrMHVMV3lleEdPOXpybVQ0VGk3YnM1aWtFY0U5N2gwcWptUDYyXzJsd2pETEh1RnlFUzd4aDNEN0FUbTlZcTBtSHFFNDNjWjhzZkhlX3VVdVJrWEdj?oc=5" target="_blank">« Un matraquage fiscal » : sénateurs et élus locaux égratignent les premiers arbitrages du budget 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -802,29 +818,5 @@
 `Fri, 13 Nov 2026 06:00:09 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLUU3Rkxpd0ZxU2k2QklNOWdWbFRTNnEwZDR6c19rekdkdWhoRk1RZmljdVRVa2pDckoxS3MwM25xZ1BFaE5GUXE3cWRVR3p4YXduTnEyLTVTZDI3Vk5wMVU3dGZib1N4QTV5emlaNEpOWFJfOXU2MTVsQTdETXgzMElBUTJlNlByenowdlJuTGk2ZzBMWm90OF9yQmdhNkJ2Yk5sSGtRbGpTQVJWUDctcUFlNWJOb3VLX1ZManVvSGVFRm9GdFJfeUJEbWJvZ2JfOFprd1EzQmcwR0dxdkhFYW4xNG5mNGwwX0I2X3BONTk?oc=5" target="_blank">Christian Noyer : « La France a la capacité de rétablir la confiance assez rapidement sur sa dette</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Coût du travail : comment le gouvernement pourrait rebattre les cartes - Les Echos](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkxRLWlZNEJWNll0dkhFeXRwcWtqcHU5NzlTVFdjdGFkMHJhQnpCVzR2Q0ZQVHR1YUFkZzdwbjlXZDRyeWJiMllVNG9GMkl4Wm5wcV84VWhrX1hFcy1pOXlwUmhpUDNxQlVSNTJDd2VZdlNkMXJKY1lPWTV2eEUxbi1aekx3TWhPLVIwSGpvNEc5cTU3U3laX2VHRGlEWkM3Y1d2dlhHMmRpWkM1ZEM5WWw3amhnOGF1Z1NKRVVETWU?oc=5)
-
-`Thu, 12 Nov 2026 17:54:23 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkxRLWlZNEJWNll0dkhFeXRwcWtqcHU5NzlTVFdjdGFkMHJhQnpCVzR2Q0ZQVHR1YUFkZzdwbjlXZDRyeWJiMllVNG9GMkl4Wm5wcV84VWhrX1hFcy1pOXlwUmhpUDNxQlVSNTJDd2VZdlNkMXJKY1lPWTV2eEUxbi1aekx3TWhPLVIwSGpvNEc5cTU3U3laX2VHRGlEWkM3Y1d2dlhHMmRpWkM1ZEM5WWw3amhnOGF1Z1NKRVVETWU?oc=5" target="_blank">Coût du travail : comment le gouvernement pourrait rebattre les cartes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Immobilier, produits financiers : comment évolue le patrimoine des ménages français - Les Echos](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0JLMWNJLVlqY3dzaFgyRHktTnlmTk9fZU5rOTh3cmF6UDA3MzY0ZmE0NVpRZkE1NDY4UnAza0JlMldaMXc5NUdZc21JNU45Y2dhLXJNZVZOZVhHSXBYUENCTHVTVThOc1oybVJWblc5blp3WC1vWWU2MTN1MlAzSV9vR0RLQ0F4Z0RPNFZrdVlpNzluNWs3Ui1Sdl9wekRpcVJwbklMV2pfaV80UjVLamxFZGFuVzZFWVpteDd0RGROb3N1dGZjTlplS084czA5VTZmMlhCOA?oc=5)
-
-`Thu, 12 Nov 2026 16:14:40 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0JLMWNJLVlqY3dzaFgyRHktTnlmTk9fZU5rOTh3cmF6UDA3MzY0ZmE0NVpRZkE1NDY4UnAza0JlMldaMXc5NUdZc21JNU45Y2dhLXJNZVZOZVhHSXBYUENCTHVTVThOc1oybVJWblc5blp3WC1vWWU2MTN1MlAzSV9vR0RLQ0F4Z0RPNFZrdVlpNzluNWs3Ui1Sdl9wekRpcVJwbklMV2pfaV80UjVLamxFZGFuVzZFWVpteDd0RGROb3N1dGZjTlplS084czA5VTZmMlhCOA?oc=5" target="_blank">Immobilier, produits financiers : comment évolue le patrimoine des ménages français</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : comment le Sénat veut durcir la copie du gouvernement - Les Echos](https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWNmRGxHb2FmNGNWcDdsTWxEbXpVZGZpMTJRUDdmUFpxNm5vY1dISUxWV3N1b2VKNC1uamxqQ3QtYkZCaGFrNGxMZjlTNHQyUm9mYjBGWU5ETTJnLUUwMG1FZjMzc0loX2w2RGE3NGhZdmZza21QNVBCTkVvd1NDa25YTTZhUmEzTWdwVjNPYWFQUm8zck9ObjVwVUM3Nzc2cDZ6WXpyemtzOTJwa0lodW5CMDVLNV9za2Uyb3FqOVFINDRMWVVFWGtn?oc=5)
-
-`Thu, 12 Nov 2026 17:19:45 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWNmRGxHb2FmNGNWcDdsTWxEbXpVZGZpMTJRUDdmUFpxNm5vY1dISUxWV3N1b2VKNC1uamxqQ3QtYkZCaGFrNGxMZjlTNHQyUm9mYjBGWU5ETTJnLUUwMG1FZjMzc0loX2w2RGE3NGhZdmZza21QNVBCTkVvd1NDa25YTTZhUmEzTWdwVjNPYWFQUm8zck9ObjVwVUM3Nzc2cDZ6WXpyemtzOTJwa0lodW5CMDVLNV9za2Uyb3FqOVFINDRMWVVFWGtn?oc=5" target="_blank">Budget 2027 : comment le Sénat veut durcir la copie du gouvernement</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
