@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sun, 13 Dec 2026 00:59:04 +0000`
-> 102 articles (30 derniers jours)
+> Derniere mise a jour : `Mon, 14 Dec 2026 00:39:57 +0000`
+> 99 articles (30 derniers jours)
 
 ---
 
@@ -794,29 +794,5 @@
 `Sat, 14 Nov 2026 09:00:08 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVFid1RMRHFFSTJoRVY1Z1QzOUk5alVzRzBSWTlYeHZZTW1YZmxUR0tQLVJxQVp4NG1PY0VFY0dNQlZRZmRwTGtsVk9xalpaQXVfU0VtamNoQXExRlI2RjByQUdTQVFrQVhEb0czcVRrM2xXOElqRXRDMjRSQ3Y2NDZyZ0JfWUtXVEFPenhPN3dTRVk?oc=5" target="_blank">C'est quoi la TVA sociale ?</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Pouvoir d'achat : malgré le geste de Lecornu, les syndicats de fonctionnaires maintiennent la pression - Les Echos](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa0EzbURMSVhLR1c2eFl3ZVVPWTFQRWtZWXF3dk9NaXpVcS10bVpIcW9JeUlEekFOZVlnUGpzeUx5c0UtOFNwSTVkUjc1MXlYM2drQ1RXT2RPN2ttWXg2RGVoVFMwNlNsSG1GRFNJaXdNWjY1aGhfTmF3X2JLdWJLcjhLTDQ0TWJXWWZ2NVdZTFBjay1VYzh6T2xiX3MxMjFrX294ek5ReVp4VldsalAyVmdZM1VyZ0lDb2syMExhcXptamhzQnFEbS1adGxRVWlGRXdnTkk4QU9RLXBvb2lKR2F3bGJQQ2xm?oc=5)
-
-`Fri, 13 Nov 2026 17:06:24 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa0EzbURMSVhLR1c2eFl3ZVVPWTFQRWtZWXF3dk9NaXpVcS10bVpIcW9JeUlEekFOZVlnUGpzeUx5c0UtOFNwSTVkUjc1MXlYM2drQ1RXT2RPN2ttWXg2RGVoVFMwNlNsSG1GRFNJaXdNWjY1aGhfTmF3X2JLdWJLcjhLTDQ0TWJXWWZ2NVdZTFBjay1VYzh6T2xiX3MxMjFrX294ek5ReVp4VldsalAyVmdZM1VyZ0lDb2syMExhcXptamhzQnFEbS1adGxRVWlGRXdnTkk4QU9RLXBvb2lKR2F3bGJQQ2xm?oc=5" target="_blank">Pouvoir d'achat : malgré le geste de Lecornu, les syndicats de fonctionnaires maintiennent la pression</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« J'essaie d'économiser » : la flambée des prix fait subir un plongeon historique à la consommation de fioul domestique - Les Echos](https://news.google.com/rss/articles/CBMigAJBVV95cUxPZWRkc0VhcS01VXNsYmkwMHhWaTRzNzlFX09peUxUeHRMVHBua3BfTHdOWHdGUm5HbGktUk1wdEdzX1J6bkN4NHhFYXJ5TWpYRjNUTEJpR01uOFY0Sllka1VZNkpaN3VBZDNfSFp5c0RIYUU2NC1WTk53QlZsQzdnaEIzWlB1Z2F3eWEtZ1dGZkNpVlVxVGhWUDk5ZXlZbG51MzFZVWp0ZEZFTGdzZURDVFdhMkRDdXhxc3NsaW40cUVKOGZDN2tIN3MxRUh2bnhBVmJtbUZPZjJ4R0daOHdmSTV3QWlCTkVEZ0x6TUJHV29lejFaZ254MVNhWUNBTUFY?oc=5)
-
-`Fri, 13 Nov 2026 16:39:48 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxPZWRkc0VhcS01VXNsYmkwMHhWaTRzNzlFX09peUxUeHRMVHBua3BfTHdOWHdGUm5HbGktUk1wdEdzX1J6bkN4NHhFYXJ5TWpYRjNUTEJpR01uOFY0Sllka1VZNkpaN3VBZDNfSFp5c0RIYUU2NC1WTk53QlZsQzdnaEIzWlB1Z2F3eWEtZ1dGZkNpVlVxVGhWUDk5ZXlZbG51MzFZVWp0ZEZFTGdzZURDVFdhMkRDdXhxc3NsaW40cUVKOGZDN2tIN3MxRUh2bnhBVmJtbUZPZjJ4R0daOHdmSTV3QWlCTkVEZ0x6TUJHV29lejFaZ254MVNhWUNBTUFY?oc=5" target="_blank">« J'essaie d'économiser » : la flambée des prix fait subir un plongeon historique à la consommation de fioul domestique</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Christian Noyer : « La France a la capacité de rétablir la confiance assez rapidement sur sa dette - Les Echos](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLUU3Rkxpd0ZxU2k2QklNOWdWbFRTNnEwZDR6c19rekdkdWhoRk1RZmljdVRVa2pDckoxS3MwM25xZ1BFaE5GUXE3cWRVR3p4YXduTnEyLTVTZDI3Vk5wMVU3dGZib1N4QTV5emlaNEpOWFJfOXU2MTVsQTdETXgzMElBUTJlNlByenowdlJuTGk2ZzBMWm90OF9yQmdhNkJ2Yk5sSGtRbGpTQVJWUDctcUFlNWJOb3VLX1ZManVvSGVFRm9GdFJfeUJEbWJvZ2JfOFprd1EzQmcwR0dxdkhFYW4xNG5mNGwwX0I2X3BONTk?oc=5)
-
-`Fri, 13 Nov 2026 06:00:09 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLUU3Rkxpd0ZxU2k2QklNOWdWbFRTNnEwZDR6c19rekdkdWhoRk1RZmljdVRVa2pDckoxS3MwM25xZ1BFaE5GUXE3cWRVR3p4YXduTnEyLTVTZDI3Vk5wMVU3dGZib1N4QTV5emlaNEpOWFJfOXU2MTVsQTdETXgzMElBUTJlNlByenowdlJuTGk2ZzBMWm90OF9yQmdhNkJ2Yk5sSGtRbGpTQVJWUDctcUFlNWJOb3VLX1ZManVvSGVFRm9GdFJfeUJEbWJvZ2JfOFprd1EzQmcwR0dxdkhFYW4xNG5mNGwwX0I2X3BONTk?oc=5" target="_blank">Christian Noyer : « La France a la capacité de rétablir la confiance assez rapidement sur sa dette</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
