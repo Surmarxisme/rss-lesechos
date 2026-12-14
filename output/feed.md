@@ -1,7 +1,47 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Mon, 14 Dec 2026 00:39:57 +0000`
-> 99 articles (30 derniers jours)
+> Derniere mise a jour : `Mon, 14 Dec 2026 23:35:51 +0000`
+> 102 articles (30 derniers jours)
+
+---
+
+### [Le prix du litre de diesel repasse sous le seuil symbolique des 2 euros - Les Echos](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFaUHBwdUxoLWx1OXh2a0dUVUhOa3ZTRjZ0dFA2TWdDR3V1cVpJNmd2TnoyYUhoVFY1eXhMSWhSV2VJa2xWOGpuT3BIb3J0V2hUT1NmeFFTNi1TWXFfR3g1OUk1UGdmY1BCbV85OWFoaktLSnpMOGl2N0tta2d4Z3EzVHd0U0IyczJFQ1lfQnJJUEwxZGdpUWY1ZDRVTXVjWHFsWUpwUVZnRWZlZ2ZXSWxRanVvRlVRUGcxMVB6SFAyZ1VJb3Z2ZGpuZw?oc=5)
+
+`Mon, 14 Dec 2026 19:05:19 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFaUHBwdUxoLWx1OXh2a0dUVUhOa3ZTRjZ0dFA2TWdDR3V1cVpJNmd2TnoyYUhoVFY1eXhMSWhSV2VJa2xWOGpuT3BIb3J0V2hUT1NmeFFTNi1TWXFfR3g1OUk1UGdmY1BCbV85OWFoaktLSnpMOGl2N0tta2d4Z3EzVHd0U0IyczJFQ1lfQnJJUEwxZGdpUWY1ZDRVTXVjWHFsWUpwUVZnRWZlZ2ZXSWxRanVvRlVRUGcxMVB6SFAyZ1VJb3Z2ZGpuZw?oc=5" target="_blank">Le prix du litre de diesel repasse sous le seuil symbolique des 2 euros</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Vieillir et profiter de sa retraite en bonne santé : ce que disent les chiffres - Les Echos](https://news.google.com/rss/articles/CBMizAFBVV95cUxPVEItbDZBUWNOVHpYVS0xSGxnZG1BdTV6V25sVDAxXzR3VTloemNvRWxDaGl4WndkX3pLZHJWd3hCNm5oMHdHRGd3UWl4RnZTQUlNamRvTXk2MjBFa1R0UUFva0JPTVFvemhTS2tTY2NfTndVbUZKOUJQY1Y2LUZ4bE5MbWtHOGd2eWdnX0k0WUxKMzlZUmlIN3ZtOFdkbFJJbGZ5QzhmOFdkajM1eUNTRGdKQ0dmTGY2Zllhc3p1cFlYSjdDUzI2Z0tPSHk?oc=5)
+
+`Mon, 14 Dec 2026 16:00:29 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPVEItbDZBUWNOVHpYVS0xSGxnZG1BdTV6V25sVDAxXzR3VTloemNvRWxDaGl4WndkX3pLZHJWd3hCNm5oMHdHRGd3UWl4RnZTQUlNamRvTXk2MjBFa1R0UUFva0JPTVFvemhTS2tTY2NfTndVbUZKOUJQY1Y2LUZ4bE5MbWtHOGd2eWdnX0k0WUxKMzlZUmlIN3ZtOFdkbFJJbGZ5QzhmOFdkajM1eUNTRGdKQ0dmTGY2Zllhc3p1cFlYSjdDUzI2Z0tPSHk?oc=5" target="_blank">Vieillir et profiter de sa retraite en bonne santé : ce que disent les chiffres</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Péages : cinq questions pour comprendre le bras de fer entre l'Etat et Vinci Autoroutes - Les Echos](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdFJsR1VsX0RBWUN1dGs4aFl0NWdTWjI4QnB0VVRXNldVWEt0RnVlaWxWZFJJMnlMaHRRSmgyQXpidmppQ2wwckZEZlFJX0xTRkw3QWx6TVRmRlh0bGhobWtYODd1d2hwUnMwLVBPSjN5N2tDX2JnTXpIZC1yUlNYNFA2UEVadHhYZDQ3c0JjRjdjOG5hd0xaWEN5V0NOYlRtT2NEVTFYeHExWGE0N0tXZ1VUeTF3d2dTMm05dmkzblZhMWVGcDFvbFNrN1MzR3NxN00zWnRhMWFxa1FqQTdsWTN4Zw?oc=5)
+
+`Mon, 14 Dec 2026 16:38:50 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdFJsR1VsX0RBWUN1dGs4aFl0NWdTWjI4QnB0VVRXNldVWEt0RnVlaWxWZFJJMnlMaHRRSmgyQXpidmppQ2wwckZEZlFJX0xTRkw3QWx6TVRmRlh0bGhobWtYODd1d2hwUnMwLVBPSjN5N2tDX2JnTXpIZC1yUlNYNFA2UEVadHhYZDQ3c0JjRjdjOG5hd0xaWEN5V0NOYlRtT2NEVTFYeHExWGE0N0tXZ1VUeTF3d2dTMm05dmkzblZhMWVGcDFvbFNrN1MzR3NxN00zWnRhMWFxa1FqQTdsWTN4Zw?oc=5" target="_blank">Péages : cinq questions pour comprendre le bras de fer entre l'Etat et Vinci Autoroutes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : ces coupes de dernière minute pour financer les promesses à la jeunesse et aux agriculteurs - Les Echos](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdDQ2WmlhY1k1ZTdwdUhSNUdBZ1NfYjNJV0VpdUxremM1cFRnVFdPd09VMlYxWHBvRG56UW5XRGh6NDdfMXU5OUhDS3duLVRfbDBuWFlyMUx0Mk9TRTFTdElBU0prcjhPaEdFSVowQUpUeFJwZUlpQ2VFNkVWVzhrNEZXcEcyXzNKaDhCR3lvR1ZtbDVTZUhvOVIyYnNPTkg1ZElMT2U3QVh6b1d1Mk42dVdUS01jaUhNZk8tQy14ajhUaWMzMmFSVklseUpYdFhsZU4xaTFMMXBVOEtZajlWejZkZFM3a2xUeVpET3ZkUjI3QkN4STlfNFNlVzE?oc=5)
+
+`Mon, 14 Dec 2026 17:00:22 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdDQ2WmlhY1k1ZTdwdUhSNUdBZ1NfYjNJV0VpdUxremM1cFRnVFdPd09VMlYxWHBvRG56UW5XRGh6NDdfMXU5OUhDS3duLVRfbDBuWFlyMUx0Mk9TRTFTdElBU0prcjhPaEdFSVowQUpUeFJwZUlpQ2VFNkVWVzhrNEZXcEcyXzNKaDhCR3lvR1ZtbDVTZUhvOVIyYnNPTkg1ZElMT2U3QVh6b1d1Mk42dVdUS01jaUhNZk8tQy14ajhUaWMzMmFSVklseUpYdFhsZU4xaTFMMXBVOEtZajlWejZkZFM3a2xUeVpET3ZkUjI3QkN4STlfNFNlVzE?oc=5" target="_blank">Budget 2027 : ces coupes de dernière minute pour financer les promesses à la jeunesse et aux agriculteurs</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : la réforme de la majoration de retraite pour les parents de familles nombreuses bel et bien abandonnée - Les Echos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLU8yeTF2bk9MQnd1WWRkRmdCV1E0WFhTYlZBYWl1TV9sVUloYVBPWkFzMVltN25KYlQ2Z3hJekZUS3R2b0xlRU16clVNVU14S3pLUVJoOGpYTGJmaGwtM2thZ0JRQldUWm8xdS1qNWhNUHhQekNnM2xsMXZpaFpiWWNsNGU4Y0M1ZnE1Z2JiT1JWSFh2UVg0bGxKQ3VSRnlRYm51X3JZX1JVcXF5VzZPSnZsMktvekR4TEtuZFVlNE83UUhOZWQ1WmREM09nUGZRMFJRNHhlMzcxaUFaNEtrUFJQSnI3VUh1ZV9HNlJGenhlSHR1aXNIbTVsWGJsUQ?oc=5)
+
+`Mon, 14 Dec 2026 17:08:01 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLU8yeTF2bk9MQnd1WWRkRmdCV1E0WFhTYlZBYWl1TV9sVUloYVBPWkFzMVltN25KYlQ2Z3hJekZUS3R2b0xlRU16clVNVU14S3pLUVJoOGpYTGJmaGwtM2thZ0JRQldUWm8xdS1qNWhNUHhQekNnM2xsMXZpaFpiWWNsNGU4Y0M1ZnE1Z2JiT1JWSFh2UVg0bGxKQ3VSRnlRYm51X3JZX1JVcXF5VzZPSnZsMktvekR4TEtuZFVlNE83UUhOZWQ1WmREM09nUGZRMFJRNHhlMzcxaUFaNEtrUFJQSnI3VUh1ZV9HNlJGenhlSHR1aXNIbTVsWGJsUQ?oc=5" target="_blank">Budget 2027 : la réforme de la majoration de retraite pour les parents de familles nombreuses bel et bien abandonnée</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -778,21 +818,5 @@
 `Sun, 15 Nov 2026 16:39:36 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS1NmSmhneHIxLUJyZTROUHl5YktQSy12RkN6UmsyaUNvcG5WVzRoS3Q4aDlIaDhQcVFRUWpnTjJUck5WRGU1UVIyT08yNzJ2aGQ4eXctcEZ6TFNfR1Q2cjdWR0VIdDFrYWRLamNIc3lGOTNvcENzWjhVRDc2ay1hcFFscTU4LUg2TUFPZWtNUDJpWFRTQUpzX1NHZnUtUU5vVHU3bnJEcUpBU05RMEpCTWJ6Q3RhUmJDT3NLckhFNEFoZ3N4WFREX2xhTVpyWmcyZXc?oc=5" target="_blank">« On n'est pas sereins » : les industriels veulent peser dans la campagne présidentielle</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Mobilisation du 14 novembre : 106.000 manifestants en France selon l'Intérieur, 200.000 d'après les organisateurs - Les Echos](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUzBYcy1NejhFUDVZTEdzYWFMRzdPVkVJb1FYMmNvd0dKbG1RdWVSZkdBRjZnSjdyRmhod2lHa2w4Tjh1elptYlhwbUIzTHBxZUIxTGhqcU1nd3owcDdXYTlJZnI2Q1dVT1Z0WHJkZVJJTFc0TnpfYkJqdW1sVkRBMGtCSEtjbFJhRmc1enhfaXZkLTgxM0VSOE9VUW1VdGl1VS1HVkstcmFIVVZ2b0NkSV8wUmUtZlBBNmxJSUR0ZG4yQ1FXTldBTURpa2dvUG9qTFhyRGNlY0hUSFpTRlNGQmhfbHFrekVCODc2SHdHZWxaWnM?oc=5)
-
-`Sat, 14 Nov 2026 17:15:19 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUzBYcy1NejhFUDVZTEdzYWFMRzdPVkVJb1FYMmNvd0dKbG1RdWVSZkdBRjZnSjdyRmhod2lHa2w4Tjh1elptYlhwbUIzTHBxZUIxTGhqcU1nd3owcDdXYTlJZnI2Q1dVT1Z0WHJkZVJJTFc0TnpfYkJqdW1sVkRBMGtCSEtjbFJhRmc1enhfaXZkLTgxM0VSOE9VUW1VdGl1VS1HVkstcmFIVVZ2b0NkSV8wUmUtZlBBNmxJSUR0ZG4yQ1FXTldBTURpa2dvUG9qTFhyRGNlY0hUSFpTRlNGQmhfbHFrekVCODc2SHdHZWxaWnM?oc=5" target="_blank">Mobilisation du 14 novembre : 106.000 manifestants en France selon l'Intérieur, 200.000 d'après les organisateurs</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [C'est quoi la TVA sociale ? - Les Echos](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVFid1RMRHFFSTJoRVY1Z1QzOUk5alVzRzBSWTlYeHZZTW1YZmxUR0tQLVJxQVp4NG1PY0VFY0dNQlZRZmRwTGtsVk9xalpaQXVfU0VtamNoQXExRlI2RjByQUdTQVFrQVhEb0czcVRrM2xXOElqRXRDMjRSQ3Y2NDZyZ0JfWUtXVEFPenhPN3dTRVk?oc=5)
-
-`Sat, 14 Nov 2026 09:00:08 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVFid1RMRHFFSTJoRVY1Z1QzOUk5alVzRzBSWTlYeHZZTW1YZmxUR0tQLVJxQVp4NG1PY0VFY0dNQlZRZmRwTGtsVk9xalpaQXVfU0VtamNoQXExRlI2RjByQUdTQVFrQVhEb0czcVRrM2xXOElqRXRDMjRSQ3Y2NDZyZ0JfWUtXVEFPenhPN3dTRVk?oc=5" target="_blank">C'est quoi la TVA sociale ?</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
