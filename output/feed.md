@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 15 Dec 2026 09:12:40 +0000`
-> 102 articles (30 derniers jours)
+> Derniere mise a jour : `Tue, 15 Dec 2026 13:04:53 +0000`
+> 103 articles (30 derniers jours)
+
+---
+
+### [Budget 2027 : accusé de « matraquage fiscal », Sébastien Lecornu renvoie sèchement les sénateurs à leurs responsabilités - Les Echos](https://news.google.com/rss/articles/CBMiigJBVV95cUxQUUR3eE84Y1c5R3hFSzhSa3NHMl9UOUtkTUVvazFmT1N4bWZiWG55R191V280SHZVcjRUbFJCVklUVXd3aERDSE9qTTcxNlZENnZWRFJUekRaalVEZU9fX19FaTUwdUtMdll1VTF6TTlaTkJzN2pvVWFDVXkxbG1YQTBDdFVDZDlrdlcyUXM2RC0wNmEwd1piTTJqYWx1YmdmTWwwU2dEQkYzQnYzTlZDdmJ2b2J0Wm9aQlpUSmhlYUNzakRKa01hRVFGeHlhRHFmbUE4Und3eDkyQ2lKN0RJYmxvYUxoNVZ1M185Ym9KcVVzVE9WbmZhdkVlQlNsRlVMdDBtNk1tUHF6UQ?oc=5)
+
+`Tue, 15 Dec 2026 11:48:32 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMiigJBVV95cUxQUUR3eE84Y1c5R3hFSzhSa3NHMl9UOUtkTUVvazFmT1N4bWZiWG55R191V280SHZVcjRUbFJCVklUVXd3aERDSE9qTTcxNlZENnZWRFJUekRaalVEZU9fX19FaTUwdUtMdll1VTF6TTlaTkJzN2pvVWFDVXkxbG1YQTBDdFVDZDlrdlcyUXM2RC0wNmEwd1piTTJqYWx1YmdmTWwwU2dEQkYzQnYzTlZDdmJ2b2J0Wm9aQlpUSmhlYUNzakRKa01hRVFGeHlhRHFmbUE4Und3eDkyQ2lKN0RJYmxvYUxoNVZ1M185Ym9KcVVzVE9WbmZhdkVlQlNsRlVMdDBtNk1tUHF6UQ?oc=5" target="_blank">Budget 2027 : accusé de « matraquage fiscal », Sébastien Lecornu renvoie sèchement les sénateurs à leurs responsabilités</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
