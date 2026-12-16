@@ -1,7 +1,55 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 15 Dec 2026 13:04:53 +0000`
-> 103 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 16 Dec 2026 01:38:15 +0000`
+> 108 articles (30 derniers jours)
+
+---
+
+### [Epargne salariale : les salariés pourront débloquer jusqu'à 7.500 euros en 2027 - Les Echos](https://news.google.com/rss/articles/CBMiygFBVV95cUxOY050NkJ1Q2hieng0dHN2WEFUU2xfZS1QUUE1Zi1KYWczRUdGRThzd2I1MFFkNHoyMnRSX3ZKdWdsSGNOUWxzaEFJSm9FTno2VTZoeERrN1ZxUl9XaERsWEdFUkI3a052MDEyTUFCaUNjZS1KRFoycWE0T2hJMmN4eDNuQUlRenQwSHFiSHE2SUJ2Qkh2czRCWnBOZXBxdjRBaDBOd2tQTWI0ZzFIeVF4Ny0xMEdNMzN4UEFicEZjZ2NkWnF0c1FmNFhR?oc=5)
+
+`Tue, 15 Dec 2026 20:18:02 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOY050NkJ1Q2hieng0dHN2WEFUU2xfZS1QUUE1Zi1KYWczRUdGRThzd2I1MFFkNHoyMnRSX3ZKdWdsSGNOUWxzaEFJSm9FTno2VTZoeERrN1ZxUl9XaERsWEdFUkI3a052MDEyTUFCaUNjZS1KRFoycWE0T2hJMmN4eDNuQUlRenQwSHFiSHE2SUJ2Qkh2czRCWnBOZXBxdjRBaDBOd2tQTWI0ZzFIeVF4Ny0xMEdNMzN4UEFicEZjZ2NkWnF0c1FmNFhR?oc=5" target="_blank">Epargne salariale : les salariés pourront débloquer jusqu'à 7.500 euros en 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : bataille juridique sur la taxation des indemnités de rupture du contrat de travail - Les Echos](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSjZaOVV6bEtpd2FfVjVSMW16b3ZYUmlGdzZmMk9nTUFYbzE2dGFVUzFPUlhyNHBBbEJUSzVhRldmaEdzNUNjM2txNE81c2NobHdsQURidmwzeGFLR196S2dDT1V4bFFWd2J5eXhMTGFoNUdubHlIOHJoUlJhVS1acGg4cUtMMTRTa1IxZTJWcTNqcmdrdDdLWkNvNVdRVXZIUXQwa29EdnZicm5CcjB0SnpPTXpkRVl0a0JSTlAydEpIY2NrbzVmb3pDWDJXazVfQTE5NTh5UjlzWDNScXZ6UTVDcWU5NG1sc1FzQ1N1Qmk?oc=5)
+
+`Tue, 15 Dec 2026 16:48:45 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSjZaOVV6bEtpd2FfVjVSMW16b3ZYUmlGdzZmMk9nTUFYbzE2dGFVUzFPUlhyNHBBbEJUSzVhRldmaEdzNUNjM2txNE81c2NobHdsQURidmwzeGFLR196S2dDT1V4bFFWd2J5eXhMTGFoNUdubHlIOHJoUlJhVS1acGg4cUtMMTRTa1IxZTJWcTNqcmdrdDdLWkNvNVdRVXZIUXQwa29EdnZicm5CcjB0SnpPTXpkRVl0a0JSTlAydEpIY2NrbzVmb3pDWDJXazVfQTE5NTh5UjlzWDNScXZ6UTVDcWU5NG1sc1FzQ1N1Qmk?oc=5" target="_blank">Budget 2027 : bataille juridique sur la taxation des indemnités de rupture du contrat de travail</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Discriminations au travail : un impact majeur sur les parcours professionnels - Les Echos](https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUs1RFBqTVJuU2lfbU1Tbm5NRWxVZmc0TVI1aFlJekpnZnlwQ05Pejl4OFU4RDZJMXNzSHlObkx2SkRqdGVPX3BBV3N1S25HUmRTdmxuMTZsQ1dmRGY3SVZLSlFhZnlOaGJXXzBfX3gycFRyWW02THhELVZKMFB0R21LVGR3M1AtZ0ZCYTNYWnh0azVSaXdVNlpYQlV0cmg3dlZRS2RzV1RKZVE3SnhpRkRoUGs4SjdzdW5GN3hubXkwVHVjdngwV1p3?oc=5)
+
+`Tue, 15 Dec 2026 14:56:50 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxPaUs1RFBqTVJuU2lfbU1Tbm5NRWxVZmc0TVI1aFlJekpnZnlwQ05Pejl4OFU4RDZJMXNzSHlObkx2SkRqdGVPX3BBV3N1S25HUmRTdmxuMTZsQ1dmRGY3SVZLSlFhZnlOaGJXXzBfX3gycFRyWW02THhELVZKMFB0R21LVGR3M1AtZ0ZCYTNYWnh0azVSaXdVNlpYQlV0cmg3dlZRS2RzV1RKZVE3SnhpRkRoUGs4SjdzdW5GN3hubXkwVHVjdngwV1p3?oc=5" target="_blank">Discriminations au travail : un impact majeur sur les parcours professionnels</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Prix des péages : pourquoi Vinci engage le bras de fer avec l'Etat - Les Echos](https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWFodG1IY2QyNnEzb01Va2YteGFFcUYtd1pjTUJ6RVdPSWRGWEZRX2RYY2pIVThTc0R3RWZuM0Z3SHRROWNJZ0ZSR2RiZks0UW9WQk1udHpQdF9qay1tUUE2bnZ5M3Vhc1ZVeGJFcUVZcU1LMllkRFZPd0xlY0J2RG5oaC16aDRqZjcxOGxvY091QnRWMkZuX0NGT1M5Y01YRjlUZDNQZUtVd0pIODlBTFRUel9TUXZ6dXJLYnFpVnpjemtVWkZz?oc=5)
+
+`Tue, 15 Dec 2026 13:42:31 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWFodG1IY2QyNnEzb01Va2YteGFFcUYtd1pjTUJ6RVdPSWRGWEZRX2RYY2pIVThTc0R3RWZuM0Z3SHRROWNJZ0ZSR2RiZks0UW9WQk1udHpQdF9qay1tUUE2bnZ5M3Vhc1ZVeGJFcUVZcU1LMllkRFZPd0xlY0J2RG5oaC16aDRqZjcxOGxvY091QnRWMkZuX0NGT1M5Y01YRjlUZDNQZUtVd0pIODlBTFRUel9TUXZ6dXJLYnFpVnpjemtVWkZz?oc=5" target="_blank">Prix des péages : pourquoi Vinci engage le bras de fer avec l'Etat</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Arrêts de travail : patronat et syndicat demandent plus de temps pour mener « une réforme structurelle - Les Echos](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeDhmZWVsb2Y2RGhIdUstQXV3bXlsbnZROUZOQThEejNsQmZTM21hRXl4cy1YNWVybU5GQVdwSkZqUmxRNWtaeDhQQzFsZEZIRUpvRWdCejlEdUp3aTlVMk00UnFiSUc5eHZBdGFkN3ZELTBoVmZKYmpFdGJvSTNLTklodjdkdVI1bUdlazBTVjRKcDlyUWdSOERldC1mY1pWUTU1VjVlLWtJNWZ6WC1SY2FxSjhwbWlBNG1tNGVQSXhTQi1TVWVxRTgxcURYSW1ZaFBSb0xMTzhHTlN4NFd6SVQ2NUJUdTkz?oc=5)
+
+`Tue, 15 Dec 2026 15:46:40 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeDhmZWVsb2Y2RGhIdUstQXV3bXlsbnZROUZOQThEejNsQmZTM21hRXl4cy1YNWVybU5GQVdwSkZqUmxRNWtaeDhQQzFsZEZIRUpvRWdCejlEdUp3aTlVMk00UnFiSUc5eHZBdGFkN3ZELTBoVmZKYmpFdGJvSTNLTklodjdkdVI1bUdlazBTVjRKcDlyUWdSOERldC1mY1pWUTU1VjVlLWtJNWZ6WC1SY2FxSjhwbWlBNG1tNGVQSXhTQi1TVWVxRTgxcURYSW1ZaFBSb0xMTzhHTlN4NFd6SVQ2NUJUdTkz?oc=5" target="_blank">Arrêts de travail : patronat et syndicat demandent plus de temps pour mener « une réforme structurelle</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [« On est peut-être à la fin d'un cycle de baisse » de la natalité : les leçons de 80 ans d'une transition démographique historique - Les Echos](https://news.google.com/rss/articles/CBMijwJBVV95cUxNbEhiekZyS2k2SGpqWEpkTmFUbHkyWnlFN2JQdmk5SjRuRHVBSTdnenZ1X1BZRWFoOHZ2clRqdXRMd0NmQjE3RTVvSk8yVF81b3BVUTVaME9XQTZ2R1VRejNMM0ZjWnNESFVWVWJfMFowV1pFSjZXaVRoOXhRQ202V3JBa2dtelJNWHo3cE1mTnNMWTVvMm5VUWx2NVNBRzYzN01PS0pZVWZZdmF6R1pST1lLSXVtcS1IQ0FDNHo1UGoxVjk5SjJLeEIyb3BpZ2ZUTzNjbVpGY2s5LTMzUTVrMkxNVWx0dW9jWHRjWExZaHlBM2Z4cVFDeWNkNVBPRHBmYkprbWJHZ0NuY19WUVV3?oc=5)
+
+`Tue, 15 Dec 2026 14:54:28 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMijwJBVV95cUxNbEhiekZyS2k2SGpqWEpkTmFUbHkyWnlFN2JQdmk5SjRuRHVBSTdnenZ1X1BZRWFoOHZ2clRqdXRMd0NmQjE3RTVvSk8yVF81b3BVUTVaME9XQTZ2R1VRejNMM0ZjWnNESFVWVWJfMFowV1pFSjZXaVRoOXhRQ202V3JBa2dtelJNWHo3cE1mTnNMWTVvMm5VUWx2NVNBRzYzN01PS0pZVWZZdmF6R1pST1lLSXVtcS1IQ0FDNHo1UGoxVjk5SjJLeEIyb3BpZ2ZUTzNjbVpGY2s5LTMzUTVrMkxNVWx0dW9jWHRjWExZaHlBM2Z4cVFDeWNkNVBPRHBmYkprbWJHZ0NuY19WUVV3?oc=5" target="_blank">« On est peut-être à la fin d'un cycle de baisse » de la natalité : les leçons de 80 ans d'une transition démographique historique</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -818,13 +866,5 @@
 `Mon, 16 Nov 2026 17:49:43 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUlpyNk9wUDRWVEhJTkVUaTNBNlF3TnZoaEFxWU9sWm9zZzV0R2lmR20tSXg5dk8yeGpZZFNzNmVPd3hMV0VyRVF2cWtnYWVsMG1EbzN1WWJJODN5WGtkSEtXaG8wU0FGaFZHUDRVUkl2LUxYZ2NXMmkwN3p0b2F1YVd2NkFkUzFldjJBYjVfdExQR1ZLMG5nMHJudTUzWWp1Rm1sUWtNUWpCWnVUdmJnSmdqN0FVWlFZWWhSb2U0NmxlQnd0NmZOdmZmSzJoN2MwREVBV1dzcGNPTlJzblJaRkdtT0ZjZHpJTFJ1MGtR?oc=5" target="_blank">Ecoles, transports, défilés… ce qu'il faut attendre de la nouvelle journée de grève mardi 17 novembre</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« On n'est pas sereins » : les industriels veulent peser dans la campagne présidentielle - Les Echos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS1NmSmhneHIxLUJyZTROUHl5YktQSy12RkN6UmsyaUNvcG5WVzRoS3Q4aDlIaDhQcVFRUWpnTjJUck5WRGU1UVIyT08yNzJ2aGQ4eXctcEZ6TFNfR1Q2cjdWR0VIdDFrYWRLamNIc3lGOTNvcENzWjhVRDc2ay1hcFFscTU4LUg2TUFPZWtNUDJpWFRTQUpzX1NHZnUtUU5vVHU3bnJEcUpBU05RMEpCTWJ6Q3RhUmJDT3NLckhFNEFoZ3N4WFREX2xhTVpyWmcyZXc?oc=5)
-
-`Sun, 15 Nov 2026 16:39:36 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS1NmSmhneHIxLUJyZTROUHl5YktQSy12RkN6UmsyaUNvcG5WVzRoS3Q4aDlIaDhQcVFRUWpnTjJUck5WRGU1UVIyT08yNzJ2aGQ4eXctcEZ6TFNfR1Q2cjdWR0VIdDFrYWRLamNIc3lGOTNvcENzWjhVRDc2ay1hcFFscTU4LUg2TUFPZWtNUDJpWFRTQUpzX1NHZnUtUU5vVHU3bnJEcUpBU05RMEpCTWJ6Q3RhUmJDT3NLckhFNEFoZ3N4WFREX2xhTVpyWmcyZXc?oc=5" target="_blank">« On n'est pas sereins » : les industriels veulent peser dans la campagne présidentielle</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
