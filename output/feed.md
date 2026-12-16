@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 16 Dec 2026 16:20:59 +0000`
-> 111 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 16 Dec 2026 19:22:37 +0000`
+> 109 articles (30 derniers jours)
+
+---
+
+### [Hausse du coût du travail : l'Insee anticipe une accélération des destructions d'emplois - Les Echos](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNy10WDR4OTNEcjdIZTU5djZXdXVkd1lxVDFRZldFM2VaejNHaENHQUx2VXVoUnRzSnhxV0hYazBBeU1UUE5VSkJZS2t2T1ZrMFhhT3Rfc05vQ3phMTJYXy1QbVp2d09IOHNPc2RRbGFXX3RNeFcwYUlIVGNkRlBYRm1sRmRaS3BkTGNUeHpyOWxaV29vUHN6Q1lGSENrVVlCQ1lBZUFvQzFmZ2pSOUlJcDVDWndGSEJFaUUzVkxtWXIyWXMzeG5ENS14WVI3bE1PUlJMV0pB?oc=5)
+
+`Wed, 16 Dec 2026 16:31:13 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNy10WDR4OTNEcjdIZTU5djZXdXVkd1lxVDFRZldFM2VaejNHaENHQUx2VXVoUnRzSnhxV0hYazBBeU1UUE5VSkJZS2t2T1ZrMFhhT3Rfc05vQ3phMTJYXy1QbVp2d09IOHNPc2RRbGFXX3RNeFcwYUlIVGNkRlBYRm1sRmRaS3BkTGNUeHpyOWxaV29vUHN6Q1lGSENrVVlCQ1lBZUFvQzFmZ2pSOUlJcDVDWndGSEJFaUUzVkxtWXIyWXMzeG5ENS14WVI3bE1PUlJMV0pB?oc=5" target="_blank">Hausse du coût du travail : l'Insee anticipe une accélération des destructions d'emplois</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -866,29 +874,5 @@
 `Tue, 17 Nov 2026 07:00:09 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5" target="_blank">Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : la facture des mesures anti-crise s'allonge dangereusement - Les Echos](https://news.google.com/rss/articles/CBMizwFBVV95cUxNVnlpSTgzakE1VVpvYmxuaTdFWmdndUxuMmRweW9pSTRZdWJ6RkJhY2ZKeDBPa1JDQUJLUVJSTVNnaVg1cEtXOUVrV3RtdEJaSHV5alNsMXVSZTNsS0h5OTNUdkJMeEx1aW1nT213RzNxbzdFRHozdmxaYk5rbmFnRVF2cUlfZmVCQ1prOEU5NS1YckxZQjVxMzk0R3c3T2U1WXV4OFF4R2N3VnZtMEdkR3Qybl9hMkdHTzdwejZqOHNCU2FiSW45NlpaeU0xS2s?oc=5)
-
-`Mon, 16 Nov 2026 16:49:15 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxNVnlpSTgzakE1VVpvYmxuaTdFWmdndUxuMmRweW9pSTRZdWJ6RkJhY2ZKeDBPa1JDQUJLUVJSTVNnaVg1cEtXOUVrV3RtdEJaSHV5alNsMXVSZTNsS0h5OTNUdkJMeEx1aW1nT213RzNxbzdFRHozdmxaYk5rbmFnRVF2cUlfZmVCQ1prOEU5NS1YckxZQjVxMzk0R3c3T2U1WXV4OFF4R2N3VnZtMEdkR3Qybl9hMkdHTzdwejZqOHNCU2FiSW45NlpaeU0xS2s?oc=5" target="_blank">Budget 2027 : la facture des mesures anti-crise s'allonge dangereusement</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Retraites : cette réforme censée profiter aux mères mais critiquée au sein de l'Armée - Les Echos](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWHMteFRxYy1kNVZmUkd1UUVaY3VGWm0tUlJMbTNqM3ZjckRHQzhJRmxrTlp1dENmZi1ZZGhfdjRwckZUcTdZLW85MGZKQzE5eVp5TDRmd1UxelowOF9OVWtGZHZQdkJNRGUxSmRHcHRXUUphUzBfOTdmVFFzc0Utb3VZRnFSYmhFWmoyTWdmdlU5SURMTWZ3ZjcweUtZdVJwOURQNDVQdHpTN2VUcWo5NzhnYjhJNG05dGNEaWtiN05ZXzB1TEp2WlV2SnBpOXBoLUx3?oc=5)
-
-`Mon, 16 Nov 2026 17:41:25 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWHMteFRxYy1kNVZmUkd1UUVaY3VGWm0tUlJMbTNqM3ZjckRHQzhJRmxrTlp1dENmZi1ZZGhfdjRwckZUcTdZLW85MGZKQzE5eVp5TDRmd1UxelowOF9OVWtGZHZQdkJNRGUxSmRHcHRXUUphUzBfOTdmVFFzc0Utb3VZRnFSYmhFWmoyTWdmdlU5SURMTWZ3ZjcweUtZdVJwOURQNDVQdHpTN2VUcWo5NzhnYjhJNG05dGNEaWtiN05ZXzB1TEp2WlV2SnBpOXBoLUx3?oc=5" target="_blank">Retraites : cette réforme censée profiter aux mères mais critiquée au sein de l'Armée</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Ecoles, transports, défilés… ce qu'il faut attendre de la nouvelle journée de grève mardi 17 novembre - Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUlpyNk9wUDRWVEhJTkVUaTNBNlF3TnZoaEFxWU9sWm9zZzV0R2lmR20tSXg5dk8yeGpZZFNzNmVPd3hMV0VyRVF2cWtnYWVsMG1EbzN1WWJJODN5WGtkSEtXaG8wU0FGaFZHUDRVUkl2LUxYZ2NXMmkwN3p0b2F1YVd2NkFkUzFldjJBYjVfdExQR1ZLMG5nMHJudTUzWWp1Rm1sUWtNUWpCWnVUdmJnSmdqN0FVWlFZWWhSb2U0NmxlQnd0NmZOdmZmSzJoN2MwREVBV1dzcGNPTlJzblJaRkdtT0ZjZHpJTFJ1MGtR?oc=5)
-
-`Mon, 16 Nov 2026 17:49:43 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUlpyNk9wUDRWVEhJTkVUaTNBNlF3TnZoaEFxWU9sWm9zZzV0R2lmR20tSXg5dk8yeGpZZFNzNmVPd3hMV0VyRVF2cWtnYWVsMG1EbzN1WWJJODN5WGtkSEtXaG8wU0FGaFZHUDRVUkl2LUxYZ2NXMmkwN3p0b2F1YVd2NkFkUzFldjJBYjVfdExQR1ZLMG5nMHJudTUzWWp1Rm1sUWtNUWpCWnVUdmJnSmdqN0FVWlFZWWhSb2U0NmxlQnd0NmZOdmZmSzJoN2MwREVBV1dzcGNPTlJzblJaRkdtT0ZjZHpJTFJ1MGtR?oc=5" target="_blank">Ecoles, transports, défilés… ce qu'il faut attendre de la nouvelle journée de grève mardi 17 novembre</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
