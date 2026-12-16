@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 16 Dec 2026 05:26:07 +0000`
-> 108 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 16 Dec 2026 07:48:56 +0000`
+> 109 articles (30 derniers jours)
+
+---
+
+### [Revoir la carte des sous-préfectures en France : une opportunité d'économies, selon la Cour des comptes - Les Echos](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMlZZTFJKeWRJdU5HN2JmS0hpZHFmMnoxOXl0WlJ1bDA0QURxWFp0c0FFV3Nwam1VR2JzWHVOdGFWX0NiVjVVS2FORXA3am1tLTU1amx1MkNNbzhWT2h4b01FUW5xVk5pcDNiZlNCX0pDX1ZYTnhKNURYbFNsVGxaNEo4Nm1fYVRtMzBtbnR6MEdzMVNfc2RRYmxRNXk1ZmtGV1RrX2s3OWtfTzViY1JRRVJvbmF5SU9waTJ1X2NjMW5NcmJDX3Y2QndWZWhRSjNvbHJVRFE1MGVLNjZGM2pFdTlnc2cwQ1BHLVpQblBzWnBjMW16WV9B?oc=5)
+
+`Wed, 16 Dec 2026 06:22:07 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMlZZTFJKeWRJdU5HN2JmS0hpZHFmMnoxOXl0WlJ1bDA0QURxWFp0c0FFV3Nwam1VR2JzWHVOdGFWX0NiVjVVS2FORXA3am1tLTU1amx1MkNNbzhWT2h4b01FUW5xVk5pcDNiZlNCX0pDX1ZYTnhKNURYbFNsVGxaNEo4Nm1fYVRtMzBtbnR6MEdzMVNfc2RRYmxRNXk1ZmtGV1RrX2s3OWtfTzViY1JRRVJvbmF5SU9waTJ1X2NjMW5NcmJDX3Y2QndWZWhRSjNvbHJVRFE1MGVLNjZGM2pFdTlnc2cwQ1BHLVpQblBzWnBjMW16WV9B?oc=5" target="_blank">Revoir la carte des sous-préfectures en France : une opportunité d'économies, selon la Cour des comptes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
