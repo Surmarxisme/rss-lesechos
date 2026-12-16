@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 16 Dec 2026 07:48:56 +0000`
-> 109 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 16 Dec 2026 16:20:59 +0000`
+> 111 articles (30 derniers jours)
+
+---
+
+### [Après la charge de Gérard Larcher sur le budget 2027, Sébastien Lecornu sort de ses gonds et fustige « l'acte II du bal des faux-culs - Les Echos](https://news.google.com/rss/articles/CBMinwJBVV95cUxOeU9QaE9NQzZEMHdVdmk2aEptb05fSzRnZzNGelY0X0RlMmlpVHdjRkFrZC14d002M20yVXF2QjZDOWIwdTRkZlRlRzF6UE1vVEx1bm45ZWloSlp1bkJWY0kwRHJtcVQyMlNRN3hhS0xISlZPaVdJaWNVT29hN3dVd29oWXoxWjlFNTU3NUVHcjYwalZmYm9QdFRtMkRySkphMFlueUp3OWJRQ2MwekJNX01JWVVHRGZCZEc5RjQ0YWhtOVRfbWlHZ0ZFNHU0d2h6ZzMtUGQ2bHdJamdMQ0J4OFY4QWNkYnUwbHJnWnBkdzBWRUUzNW9xNE5hMHpZYkRrRloxRVJRaFpqa1BEN0ZENHp5WDBjaWs2WS1pQzUwcw?oc=5)
+
+`Wed, 16 Dec 2026 08:27:12 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMinwJBVV95cUxOeU9QaE9NQzZEMHdVdmk2aEptb05fSzRnZzNGelY0X0RlMmlpVHdjRkFrZC14d002M20yVXF2QjZDOWIwdTRkZlRlRzF6UE1vVEx1bm45ZWloSlp1bkJWY0kwRHJtcVQyMlNRN3hhS0xISlZPaVdJaWNVT29hN3dVd29oWXoxWjlFNTU3NUVHcjYwalZmYm9QdFRtMkRySkphMFlueUp3OWJRQ2MwekJNX01JWVVHRGZCZEc5RjQ0YWhtOVRfbWlHZ0ZFNHU0d2h6ZzMtUGQ2bHdJamdMQ0J4OFY4QWNkYnUwbHJnWnBkdzBWRUUzNW9xNE5hMHpZYkRrRloxRVJRaFpqa1BEN0ZENHp5WDBjaWs2WS1pQzUwcw?oc=5" target="_blank">Après la charge de Gérard Larcher sur le budget 2027, Sébastien Lecornu sort de ses gonds et fustige « l'acte II du bal des faux-culs</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [« 2027 s'annonce à peine meilleure que 2026 » : l'économie française engluée dans une « morosité persistante » - Les Echos](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNjNHc0F5Vjl6Rm40RWM4WlZseXo1VXlZcDZQek1NTmVtX3NzdVNNQ0tEUXpYM3hWWW1yb2hLZTMtMXRQOGdFb3dyVjZReWFUenhzaXlFRDhJY3REcldSY0ZtZWFaZkRyZ194bExfc05YMmVuTFhZbngyX1BwQTZwcnRDczVPcmtBRGE0RFE4S1otdXNiZEZtc2dxWE5NeWtzS2R3cTlfQ3VwdXdrWnJTWXQ2WURsdVJOTG5FODI4anJFVzBpSHpOVGFYLWh0WGZXZ09VSDJ4eHZZUy1tdVNlcFB0YXhsRHFHbWhER25tVQ?oc=5)
+
+`Wed, 16 Dec 2026 16:00:41 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNjNHc0F5Vjl6Rm40RWM4WlZseXo1VXlZcDZQek1NTmVtX3NzdVNNQ0tEUXpYM3hWWW1yb2hLZTMtMXRQOGdFb3dyVjZReWFUenhzaXlFRDhJY3REcldSY0ZtZWFaZkRyZ194bExfc05YMmVuTFhZbngyX1BwQTZwcnRDczVPcmtBRGE0RFE4S1otdXNiZEZtc2dxWE5NeWtzS2R3cTlfQ3VwdXdrWnJTWXQ2WURsdVJOTG5FODI4anJFVzBpSHpOVGFYLWh0WGZXZ09VSDJ4eHZZUy1tdVNlcFB0YXhsRHFHbWhER25tVQ?oc=5" target="_blank">« 2027 s'annonce à peine meilleure que 2026 » : l'économie française engluée dans une « morosité persistante »</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
