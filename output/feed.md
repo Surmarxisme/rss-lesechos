@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 17 Dec 2026 17:28:10 +0000`
-> 107 articles (30 derniers jours)
+> Derniere mise a jour : `Thu, 17 Dec 2026 20:51:05 +0000`
+> 106 articles (30 derniers jours)
+
+---
+
+### [Intermittents du spectacle : le déficit du régime chômage s'envole - Les Echos](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNGFicHBwUS1vLWZ6ZzQ3TmpGNGpLa0dkUkF1QW4tTkxONmxrUVhQdENNZDg0cWhsd2FmbndCLUFLSGVNV0JESHQwT3RTT3o0X1pTNU11R2x6QWVDM2hOLVl2Rmo3RWxWS2hvaWZOSTJaM2xLTERybENGUFE1LXBTS3Y0V21YakVteHZMVnJpZzZrdzNjTmhKM3JnOHViSVlrNDZ2ZWstSXNOTEhCREszNkR6TlhGdERRTEE?oc=5)
+
+`Thu, 17 Dec 2026 19:00:15 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxNNGFicHBwUS1vLWZ6ZzQ3TmpGNGpLa0dkUkF1QW4tTkxONmxrUVhQdENNZDg0cWhsd2FmbndCLUFLSGVNV0JESHQwT3RTT3o0X1pTNU11R2x6QWVDM2hOLVl2Rmo3RWxWS2hvaWZOSTJaM2xLTERybENGUFE1LXBTS3Y0V21YakVteHZMVnJpZzZrdzNjTmhKM3JnOHViSVlrNDZ2ZWstSXNOTEhCREszNkR6TlhGdERRTEE?oc=5" target="_blank">Intermittents du spectacle : le déficit du régime chômage s'envole</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -842,21 +850,5 @@
 `Wed, 18 Nov 2026 17:32:32 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZDBzUnBVdDRPU09EMGVXX2I5OFBjbFVMVHk2a0QzZ3hNVEdTcHJwYVR0cTQ0UlhwMWpMcURKdHBMSS1GZjZMbU91RVZ2RFEycVlFRGRHNV9qX0xrdmw3cXEzLURGM1l6MVUxUm03Qk1tUlBXR3JXMzRzWG1LbzhYczVTTE9KZzdtU3EwcXROMG1mSWExZHluQzA0X25PNl9HM0ppaEh6T2xFR1RVY3NkZjBVTE93M29SUkJkbmVaZzlPTURjaUFGNnhDenljWURtb0pURG91V3NZdFNXQjNDNUdnMlRnMlVKMGFFbWFaOTlFVVJwT1FVUXZR?oc=5" target="_blank">Budget 2027 : pourquoi les retraités pourraient voir leur pension préservée, mais leurs impôts augmenter</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Âge légal, trimestres, décote, capitalisation : qui sont les gagnants et les perdants de la réforme des retraites du RN - Les Echos](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeHdJNy1TTVlBcGRvTDl2ay12M0Vvb2QyOVFzSG1PNm5XTTc5UHFZc0xrbFZ2Wm8ycVhnNHVRX3dkeWhYdlU0Z201aFUyVnNJMnhhNk9aTzByeExIUUlibEZCNFhHSHU4WHJCN3pDRHpKVWtyUUxGOWxHWTJGUFEtNVVPOG1NLVlwQnRFT0hNeDZKb3NzWVh4ZTlZWnpBM25tZVppdFVHLXFTMEZGay1QR0VsYk9MUWFWLU93aVowVHNFQ3JITFdhYzFFMVVycmpPckVuTTEzcmtnLWhYWUV1RDFaX2QtbWFDNmtGd2sxQUVvelJrdUw4cWJRYU84QQ?oc=5)
-
-`Tue, 17 Nov 2026 18:47:24 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeHdJNy1TTVlBcGRvTDl2ay12M0Vvb2QyOVFzSG1PNm5XTTc5UHFZc0xrbFZ2Wm8ycVhnNHVRX3dkeWhYdlU0Z201aFUyVnNJMnhhNk9aTzByeExIUUlibEZCNFhHSHU4WHJCN3pDRHpKVWtyUUxGOWxHWTJGUFEtNVVPOG1NLVlwQnRFT0hNeDZKb3NzWVh4ZTlZWnpBM25tZVppdFVHLXFTMEZGay1QR0VsYk9MUWFWLU93aVowVHNFQ3JITFdhYzFFMVVycmpPckVuTTEzcmtnLWhYWUV1RDFaX2QtbWFDNmtGd2sxQUVvelJrdUw4cWJRYU84QQ?oc=5" target="_blank">Âge légal, trimestres, décote, capitalisation : qui sont les gagnants et les perdants de la réforme des retraites du RN</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Pouvoir d'achat : la mobilisation des fonctionnaires fléchit - Les Echos](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzk1enVmREFkUHF3bjhRUkdQWWlZbmV5REh3T3h5MzkwMkFlRzNzQXgzeUM2Wng1VEpLUXVGVWVndzBQRFh2bjVfQlRCc2x1LWdweDNhXzBVZUI4YkY1a3ZDbm1ucW8yVUtoTW1henNTYjZsSm9ubE0tb1dQR0p0ZUNOSF8tc0lVWDJzSGJKNVZIUW9HdXQ4MXZHVHdhT3BkZGpDeHY3WDhVUFJhaVBvQzNn?oc=5)
-
-`Tue, 17 Nov 2026 17:43:00 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzk1enVmREFkUHF3bjhRUkdQWWlZbmV5REh3T3h5MzkwMkFlRzNzQXgzeUM2Wng1VEpLUXVGVWVndzBQRFh2bjVfQlRCc2x1LWdweDNhXzBVZUI4YkY1a3ZDbm1ucW8yVUtoTW1henNTYjZsSm9ubE0tb1dQR0p0ZUNOSF8tc0lVWDJzSGJKNVZIUW9HdXQ4MXZHVHdhT3BkZGpDeHY3WDhVUFJhaVBvQzNn?oc=5" target="_blank">Pouvoir d'achat : la mobilisation des fonctionnaires fléchit</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
