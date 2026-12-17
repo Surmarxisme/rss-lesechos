@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 17 Dec 2026 11:57:31 +0000`
-> 106 articles (30 derniers jours)
+> Derniere mise a jour : `Thu, 17 Dec 2026 15:41:46 +0000`
+> 107 articles (30 derniers jours)
+
+---
+
+### [Budget 2027 : la mutinerie tardive de la droite et du centre contre l'accumulation de mesures rétroactives - Les Echos](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd3BpVVhaQ3RwV2VTQ0p5X2J3YXpYRnktMlJpWEdDX1dqQjRwYTVoTE1jTVpjLUNiTU5hcHRSalBhTWpYNGQ3Yzlrc1VSMjdXVk5pUnlUYzFVSVNReE5NMVRkbTZWSTFWVUhUYjg1alRtWEJsMnluZVk1LVdPY0NpSXl4SjlwMzZGX3Y3VWl1bWhzUmlJaTRNTW0zRWk1VHV6MmFvUjJSaEJsdGM1OVNUZzI0QUY4Vi0xRF82R2RSZFY5RDQ3ejBYbzlRUXp0UDk0cldXRzZpc3JuclF6d2FxdnYtS0hldFNabFkxb0FuNDNfTnZTLU44eTl5T00?oc=5)
+
+`Thu, 17 Dec 2026 14:42:47 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd3BpVVhaQ3RwV2VTQ0p5X2J3YXpYRnktMlJpWEdDX1dqQjRwYTVoTE1jTVpjLUNiTU5hcHRSalBhTWpYNGQ3Yzlrc1VSMjdXVk5pUnlUYzFVSVNReE5NMVRkbTZWSTFWVUhUYjg1alRtWEJsMnluZVk1LVdPY0NpSXl4SjlwMzZGX3Y3VWl1bWhzUmlJaTRNTW0zRWk1VHV6MmFvUjJSaEJsdGM1OVNUZzI0QUY4Vi0xRF82R2RSZFY5RDQ3ejBYbzlRUXp0UDk0cldXRzZpc3JuclF6d2FxdnYtS0hldFNabFkxb0FuNDNfTnZTLU44eTl5T00?oc=5" target="_blank">Budget 2027 : la mutinerie tardive de la droite et du centre contre l'accumulation de mesures rétroactives</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Compétitivité des entreprises : le paradoxe français - Les Echos](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOXAzTUVCYWw5SkhpVjVMRmZqbFN2M1I3aDN5RkRNeC1ncEI3ZnNSaFNKX1h3bUNLWkxGZHpEZ1dtOFV5NURadlBCMWE4SlNDX01TckhBcmZCeE1WWkQxbzVfMU1wLW15QXFBalNoVmF5N3kwaTlXY0VycHhuTlBJVlZ6WXV2WDRhRlQyTXBodFFtOWYwcGk1YUotcVRXTTluV1ZUcTQyUU5BamNaSkRz?oc=5)
+
+`Thu, 17 Dec 2026 14:33:46 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQOXAzTUVCYWw5SkhpVjVMRmZqbFN2M1I3aDN5RkRNeC1ncEI3ZnNSaFNKX1h3bUNLWkxGZHpEZ1dtOFV5NURadlBCMWE4SlNDX01TckhBcmZCeE1WWkQxbzVfMU1wLW15QXFBalNoVmF5N3kwaTlXY0VycHhuTlBJVlZ6WXV2WDRhRlQyTXBodFFtOWYwcGk1YUotcVRXTTluV1ZUcTQyUU5BamNaSkRz?oc=5" target="_blank">Compétitivité des entreprises : le paradoxe français</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -834,14 +850,6 @@
 `Tue, 17 Nov 2026 18:47:24 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeHdJNy1TTVlBcGRvTDl2ay12M0Vvb2QyOVFzSG1PNm5XTTc5UHFZc0xrbFZ2Wm8ycVhnNHVRX3dkeWhYdlU0Z201aFUyVnNJMnhhNk9aTzByeExIUUlibEZCNFhHSHU4WHJCN3pDRHpKVWtyUUxGOWxHWTJGUFEtNVVPOG1NLVlwQnRFT0hNeDZKb3NzWVh4ZTlZWnpBM25tZVppdFVHLXFTMEZGay1QR0VsYk9MUWFWLU93aVowVHNFQ3JITFdhYzFFMVVycmpPckVuTTEzcmtnLWhYWUV1RDFaX2QtbWFDNmtGd2sxQUVvelJrdUw4cWJRYU84QQ?oc=5" target="_blank">Âge légal, trimestres, décote, capitalisation : qui sont les gagnants et les perdants de la réforme des retraites du RN</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Fiscalité : pourquoi il faut un big bang des impôts locaux - Les Echos](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVm5aOThNbkFRclM0YnlRcDRRbXVTQWQ1cGdZRGk1MW91M3UyM2JxZnpsNk92QWpVdWJ3ZGN6dU1MUDZVaTdJMVVyYzNNdEs1c0g1anFCR3RpVVMtLS0wSklwbU1qMjM3Rk1lS0poYWkxdTFLbGhsMkJPdF8zTDdkUFNwNk9vU25Kb0JQTWFNYzVCLVNnbkJuNTJrVEtFZmUzS2R2N1o4SnZQQy1uV3B5eHVLdjZRMUQ1dm5WMlBn?oc=5)
-
-`Tue, 17 Nov 2026 15:33:13 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQVm5aOThNbkFRclM0YnlRcDRRbXVTQWQ1cGdZRGk1MW91M3UyM2JxZnpsNk92QWpVdWJ3ZGN6dU1MUDZVaTdJMVVyYzNNdEs1c0g1anFCR3RpVVMtLS0wSklwbU1qMjM3Rk1lS0poYWkxdTFLbGhsMkJPdF8zTDdkUFNwNk9vU25Kb0JQTWFNYzVCLVNnbkJuNTJrVEtFZmUzS2R2N1o4SnZQQy1uV3B5eHVLdjZRMUQ1dm5WMlBn?oc=5" target="_blank">Fiscalité : pourquoi il faut un big bang des impôts locaux</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
