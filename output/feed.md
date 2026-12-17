@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 16 Dec 2026 20:38:26 +0000`
-> 109 articles (30 derniers jours)
+> Derniere mise a jour : `Thu, 17 Dec 2026 11:57:31 +0000`
+> 106 articles (30 derniers jours)
 
 ---
 
@@ -850,29 +850,5 @@
 `Tue, 17 Nov 2026 17:43:00 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNMzk1enVmREFkUHF3bjhRUkdQWWlZbmV5REh3T3h5MzkwMkFlRzNzQXgzeUM2Wng1VEpLUXVGVWVndzBQRFh2bjVfQlRCc2x1LWdweDNhXzBVZUI4YkY1a3ZDbm1ucW8yVUtoTW1henNTYjZsSm9ubE0tb1dQR0p0ZUNOSF8tc0lVWDJzSGJKNVZIUW9HdXQ4MXZHVHdhT3BkZGpDeHY3WDhVUFJhaVBvQzNn?oc=5" target="_blank">Pouvoir d'achat : la mobilisation des fonctionnaires fléchit</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Retraites : le gouvernement désavoué sur la réforme touchant les familles nombreuses en dépit de sa volte-face - Les Echos](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTW5IYUlLa1BrUmZzVmUyTzNyYVhxUE5Ed2pKWFc0cjNXSnhwWDJfeEsxYWxwUl9MTjBlMHhSU1FER2RJdmxTQnRWUjk0S2d2YVBRUkw5akt1SWxnd2RwZ3FqTno1a3dUc1pId2t2S3lRMTdfOEVQM0RBVWRGR18zQ19MYzBKWnZCbzRDRnNnVFdBNE1LSHRHeGFUVEJXaXh0eWs2SExwTUpJWkxUN0xlSmlTSFFTNjRLZDBtcWMxM2NiRFpWamlHSl9yRmh1cldXSnlOZW56ZW45bjlVLUlpdXpUOGgwT0JhVkF2a2VzRFhxOWVNSlE?oc=5)
-
-`Tue, 17 Nov 2026 05:15:51 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTW5IYUlLa1BrUmZzVmUyTzNyYVhxUE5Ed2pKWFc0cjNXSnhwWDJfeEsxYWxwUl9MTjBlMHhSU1FER2RJdmxTQnRWUjk0S2d2YVBRUkw5akt1SWxnd2RwZ3FqTno1a3dUc1pId2t2S3lRMTdfOEVQM0RBVWRGR18zQ19MYzBKWnZCbzRDRnNnVFdBNE1LSHRHeGFUVEJXaXh0eWs2SExwTUpJWkxUN0xlSmlTSFFTNjRLZDBtcWMxM2NiRFpWamlHSl9yRmh1cldXSnlOZW56ZW45bjlVLUlpdXpUOGgwT0JhVkF2a2VzRFhxOWVNSlE?oc=5" target="_blank">Retraites : le gouvernement désavoué sur la réforme touchant les familles nombreuses en dépit de sa volte-face</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Emploi des cadres : de très sombres perspectives d'embauches pour la fin 2026 - Les Echos](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1B6UkdyNDBtRGtKd2tPZHhvNVF6YnczY0dSMU9OUkdPQjN0eTFERmJLMmU4Tk1fWVQ0X09hbFFWR1ZkLWxBd3psQV9PTDFRb0RyZ2pVT3ZlV1NxQUhwc01ZdUJEdkpieXVrcDFxOVNlV3U3ZnJWdzBzYldpMUUtck1Ob3U4NUVlVWlrVnU4cFRaLVhhVExPVFhCekp2NnpxbGpnb0Rrd0xqYVdFcFNieHJEbXJOb19Galh0QmlJdUI5cDkxbXVHTQ?oc=5)
-
-`Tue, 17 Nov 2026 05:00:42 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1B6UkdyNDBtRGtKd2tPZHhvNVF6YnczY0dSMU9OUkdPQjN0eTFERmJLMmU4Tk1fWVQ0X09hbFFWR1ZkLWxBd3psQV9PTDFRb0RyZ2pVT3ZlV1NxQUhwc01ZdUJEdkpieXVrcDFxOVNlV3U3ZnJWdzBzYldpMUUtck1Ob3U4NUVlVWlrVnU4cFRaLVhhVExPVFhCekp2NnpxbGpnb0Rrd0xqYVdFcFNieHJEbXJOb19Galh0QmlJdUI5cDkxbXVHTQ?oc=5" target="_blank">Emploi des cadres : de très sombres perspectives d'embauches pour la fin 2026</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA - Les Echos](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5)
-
-`Tue, 17 Nov 2026 07:00:09 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5" target="_blank">Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
