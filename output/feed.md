@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Fri, 18 Dec 2026 17:10:11 +0000`
-> 109 articles (30 derniers jours)
+> Derniere mise a jour : `Fri, 18 Dec 2026 20:52:17 +0000`
+> 107 articles (30 derniers jours)
+
+---
+
+### [« On ne pourra pas toujours faire plus avec moins » : déjà sous tension, France Travail subit de nouvelles coupes dans ses effectifs - Les Echos](https://news.google.com/rss/articles/CBMijAJBVV95cUxQbHhPQ1FaTk5rVEJLTUFGQ0hjYzlNRk9QMUxqODUwT20xWmdpaWF5WFI2cU9hbE5OWDlabTgwckhVbFU3REc5cnVxYXVORW52T1cwZ2ZQb0l6YVN2QlNTaEhYc0Y0WnNYLXpSemdISC1CMTRQa3lyazE5bi1TcEVPUmlUc09CXzlFMFlTUDl2M3pMNlo0X3VqZnJ2N3ZucC1GUjJSOUQ3X1o0Ym1qNWVQd2gyN1pua3puRVFPVGZIS1hRbXBzZ1l3Q1lRQzhWenI5TW9Qb21GVWxJaGRlenJJVTcxMzZodUprcnFSYmk1b3E2RVFSRE95TlkyOGtSMWQ4ZmszSHQwSy1acjhO?oc=5)
+
+`Fri, 18 Dec 2026 17:54:10 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMijAJBVV95cUxQbHhPQ1FaTk5rVEJLTUFGQ0hjYzlNRk9QMUxqODUwT20xWmdpaWF5WFI2cU9hbE5OWDlabTgwckhVbFU3REc5cnVxYXVORW52T1cwZ2ZQb0l6YVN2QlNTaEhYc0Y0WnNYLXpSemdISC1CMTRQa3lyazE5bi1TcEVPUmlUc09CXzlFMFlTUDl2M3pMNlo0X3VqZnJ2N3ZucC1GUjJSOUQ3X1o0Ym1qNWVQd2gyN1pua3puRVFPVGZIS1hRbXBzZ1l3Q1lRQzhWenI5TW9Qb21GVWxJaGRlenJJVTcxMzZodUprcnFSYmk1b3E2RVFSRE95TlkyOGtSMWQ4ZmszSHQwSy1acjhO?oc=5" target="_blank">« On ne pourra pas toujours faire plus avec moins » : déjà sous tension, France Travail subit de nouvelles coupes dans ses effectifs</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -850,29 +858,5 @@
 `Thu, 19 Nov 2026 14:11:55 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd2c0SnNXSVNWLUFxSU5wZ0FpLTlsMmtzNVhmYjhNQ1dDaTBXeUcxU081NlZqZjBxU3hjNEQxbDhfTGE3cDZ0aVpOV3g4S1BKV1dzMHJ3OTlPQm80c0xxOU9WMzd0SnNjdkxvOEF5eHdEa05sU2xwRTNXOVI4MDVGY0dWaF9oUHNnM2wyeUt2dWNQVG1YOUVMemx3RlFFQUtHREFnX1BZS0dmWjVtVUZHZHRJU09uSDNLb0tlUzB1dUVWbHRZWnU3X1ZtZjMzSW96bnB4aDdSVUtTYmJHXzhDaUhIV2dqdDFvZGc?oc=5" target="_blank">Fraude fiscale : ces centaines de millions d'euros des cryptomonnaies qui échappent à l'impôt</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [L'éclairage inédit de l'Insee sur la relation des Français à leurs services publics - Les Echos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbXMtcWhiTGxwLWtzR19TZ3ItbFFqUWhtYjVIUUFNZUh0dzJ5cmxObnZMdWMxTFMxY1N1T2R1cWtDTXVOcG40cl9FODZLdmxUU1MxblFZQ3AxNldXY0hUVEdtTkJnbDhOc2ZncFJKODRnRmxoX05JY29oaDVVelVFTUhkLWZrNTQwMG5xdk5DMVNVQktPaER5OExKc2hQNEhuUDBGYlFPTVpjSUZJZks3dmZvODZuN0tqS2xjVVQ2aVdTVFJMMUd3WGdXWXJrVlBtZmlBV0tIeEo?oc=5)
-
-`Wed, 18 Nov 2026 17:12:15 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbXMtcWhiTGxwLWtzR19TZ3ItbFFqUWhtYjVIUUFNZUh0dzJ5cmxObnZMdWMxTFMxY1N1T2R1cWtDTXVOcG40cl9FODZLdmxUU1MxblFZQ3AxNldXY0hUVEdtTkJnbDhOc2ZncFJKODRnRmxoX05JY29oaDVVelVFTUhkLWZrNTQwMG5xdk5DMVNVQktPaER5OExKc2hQNEhuUDBGYlFPTVpjSUZJZks3dmZvODZuN0tqS2xjVVQ2aVdTVFJMMUd3WGdXWXJrVlBtZmlBV0tIeEo?oc=5" target="_blank">L'éclairage inédit de l'Insee sur la relation des Français à leurs services publics</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« Toutes les cessions sont interrompues » : la réforme de l'apport-cession continue d'affoler les chefs d'entreprise - Les Echos](https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkI3dFMzZ01lNTB0cWU5UmR0VVdPUXdxVllDS0JycjYzVE5RdDJndEctN25yMVdEdGluQUV1bmREYzREUXVpQUFxQl8tVHNPRWVERklxSkUydGxsUTdoR21nVy1NT1hidlJqaEhueEVVcHJSdHNhaDJFb0JsUC1wMDE2amZ4VTBPU0VOZm1pci0yMXFDTHNCVURsN0w0QmlpRUZ1Q2pmZXlxN2FIYU55cUs1NF93X2hQRDF0anZkamh0T093WWNHYWZHXzZVNFVjeVRMRW9Qak85QWd6NXBGMnVuODA5OGFBRmc2S0FobFd1dmJlMUU2enFZSnQzWUhUR1E?oc=5)
-
-`Wed, 18 Nov 2026 17:31:17 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkI3dFMzZ01lNTB0cWU5UmR0VVdPUXdxVllDS0JycjYzVE5RdDJndEctN25yMVdEdGluQUV1bmREYzREUXVpQUFxQl8tVHNPRWVERklxSkUydGxsUTdoR21nVy1NT1hidlJqaEhueEVVcHJSdHNhaDJFb0JsUC1wMDE2amZ4VTBPU0VOZm1pci0yMXFDTHNCVURsN0w0QmlpRUZ1Q2pmZXlxN2FIYU55cUs1NF93X2hQRDF0anZkamh0T093WWNHYWZHXzZVNFVjeVRMRW9Qak85QWd6NXBGMnVuODA5OGFBRmc2S0FobFd1dmJlMUU2enFZSnQzWUhUR1E?oc=5" target="_blank">« Toutes les cessions sont interrompues » : la réforme de l'apport-cession continue d'affoler les chefs d'entreprise</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : pourquoi les retraités pourraient voir leur pension préservée, mais leurs impôts augmenter - Les Echos](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZDBzUnBVdDRPU09EMGVXX2I5OFBjbFVMVHk2a0QzZ3hNVEdTcHJwYVR0cTQ0UlhwMWpMcURKdHBMSS1GZjZMbU91RVZ2RFEycVlFRGRHNV9qX0xrdmw3cXEzLURGM1l6MVUxUm03Qk1tUlBXR3JXMzRzWG1LbzhYczVTTE9KZzdtU3EwcXROMG1mSWExZHluQzA0X25PNl9HM0ppaEh6T2xFR1RVY3NkZjBVTE93M29SUkJkbmVaZzlPTURjaUFGNnhDenljWURtb0pURG91V3NZdFNXQjNDNUdnMlRnMlVKMGFFbWFaOTlFVVJwT1FVUXZR?oc=5)
-
-`Wed, 18 Nov 2026 17:32:32 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZDBzUnBVdDRPU09EMGVXX2I5OFBjbFVMVHk2a0QzZ3hNVEdTcHJwYVR0cTQ0UlhwMWpMcURKdHBMSS1GZjZMbU91RVZ2RFEycVlFRGRHNV9qX0xrdmw3cXEzLURGM1l6MVUxUm03Qk1tUlBXR3JXMzRzWG1LbzhYczVTTE9KZzdtU3EwcXROMG1mSWExZHluQzA0X25PNl9HM0ppaEh6T2xFR1RVY3NkZjBVTE93M29SUkJkbmVaZzlPTURjaUFGNnhDenljWURtb0pURG91V3NZdFNXQjNDNUdnMlRnMlVKMGFFbWFaOTlFVVJwT1FVUXZR?oc=5" target="_blank">Budget 2027 : pourquoi les retraités pourraient voir leur pension préservée, mais leurs impôts augmenter</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
