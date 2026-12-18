@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Fri, 18 Dec 2026 11:39:44 +0000`
-> 110 articles (30 derniers jours)
+> Derniere mise a jour : `Fri, 18 Dec 2026 17:10:11 +0000`
+> 109 articles (30 derniers jours)
+
+---
+
+### [Budget 2027 : les experts du Haut Conseil valident la copie de Lecornu mais recensent 27 milliards de hausses d'impôts - Les Echos](https://news.google.com/rss/articles/CBMijAJBVV95cUxQM05HZ1JKT0JVQUlGNEQyVjd5a25GSUpwNjNYeTBZMjNuUER6NXRWOWdxbFd2a1VNQk8yMHlNNFQwT0p6dHliSnBhTlE0NUxWZnE5bFF6NlZfVzNhYVdOOGtTV1p3dndaaFJha2ljWGRhREVkZm9hb25iQndabHVnN0lLdGJyd2NUb1ZmX1RKeDgzeUthNWVGbjd0akdlX0VhN1dlSzhUNE5tb3FHbHhjeXRibXJtZkt2dF9jeXdYbER6MWNTT1MwQXoxYjRybE5sT05HQmdpTEdfVnJnWWJseS1tQUtRQ0hVX3FLY1NPVFZaWmNMZEEteW14LTUyQTNmMzgtNXA3cUUtUzI4?oc=5)
+
+`Fri, 18 Dec 2026 12:08:12 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMijAJBVV95cUxQM05HZ1JKT0JVQUlGNEQyVjd5a25GSUpwNjNYeTBZMjNuUER6NXRWOWdxbFd2a1VNQk8yMHlNNFQwT0p6dHliSnBhTlE0NUxWZnE5bFF6NlZfVzNhYVdOOGtTV1p3dndaaFJha2ljWGRhREVkZm9hb25iQndabHVnN0lLdGJyd2NUb1ZmX1RKeDgzeUthNWVGbjd0akdlX0VhN1dlSzhUNE5tb3FHbHhjeXRibXJtZkt2dF9jeXdYbER6MWNTT1MwQXoxYjRybE5sT05HQmdpTEdfVnJnWWJseS1tQUtRQ0hVX3FLY1NPVFZaWmNMZEEteW14LTUyQTNmMzgtNXA3cUUtUzI4?oc=5" target="_blank">Budget 2027 : les experts du Haut Conseil valident la copie de Lecornu mais recensent 27 milliards de hausses d'impôts</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -845,14 +853,6 @@
 
 ---
 
-### [Assurance-chômage : les bons résultats du méconnu dispositif de « démission-reconversion - Les Echos](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcG9RcmtTN2Nkajk1d3M2Zzg5anVBbmREdWNEaUJkdG5PM0dKV1RGb29KRHBMWW5DN0pETmV0dFlSRXdhLVRBMWVhNGJzc0ZjLWdGeTNxWjZOaFFJNWhtdnk0RGg3bEdoYU5lZnhmMTYtZkNENHlkNEJBT0JweGhLenR0Z1F6UE5MVXFtM2dxZlhpUjdoZ0xHanJCcXJFZTRlOGRqWjNGZUY4Q1VaNjJrTjBfNnE4U2MwZk01RzhfNm5TZzc2NWJGaHVPTkozT2ZQdHQ1TDZn?oc=5)
-
-`Wed, 18 Nov 2026 15:13:10 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcG9RcmtTN2Nkajk1d3M2Zzg5anVBbmREdWNEaUJkdG5PM0dKV1RGb29KRHBMWW5DN0pETmV0dFlSRXdhLVRBMWVhNGJzc0ZjLWdGeTNxWjZOaFFJNWhtdnk0RGg3bEdoYU5lZnhmMTYtZkNENHlkNEJBT0JweGhLenR0Z1F6UE5MVXFtM2dxZlhpUjdoZ0xHanJCcXJFZTRlOGRqWjNGZUY4Q1VaNjJrTjBfNnE4U2MwZk01RzhfNm5TZzc2NWJGaHVPTkozT2ZQdHQ1TDZn?oc=5" target="_blank">Assurance-chômage : les bons résultats du méconnu dispositif de « démission-reconversion</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
 ### [L'éclairage inédit de l'Insee sur la relation des Français à leurs services publics - Les Echos](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbXMtcWhiTGxwLWtzR19TZ3ItbFFqUWhtYjVIUUFNZUh0dzJ5cmxObnZMdWMxTFMxY1N1T2R1cWtDTXVOcG40cl9FODZLdmxUU1MxblFZQ3AxNldXY0hUVEdtTkJnbDhOc2ZncFJKODRnRmxoX05JY29oaDVVelVFTUhkLWZrNTQwMG5xdk5DMVNVQktPaER5OExKc2hQNEhuUDBGYlFPTVpjSUZJZks3dmZvODZuN0tqS2xjVVQ2aVdTVFJMMUd3WGdXWXJrVlBtZmlBV0tIeEo?oc=5)
 
 `Wed, 18 Nov 2026 17:12:15 GMT`
@@ -866,14 +866,6 @@
 `Wed, 18 Nov 2026 17:31:17 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkI3dFMzZ01lNTB0cWU5UmR0VVdPUXdxVllDS0JycjYzVE5RdDJndEctN25yMVdEdGluQUV1bmREYzREUXVpQUFxQl8tVHNPRWVERklxSkUydGxsUTdoR21nVy1NT1hidlJqaEhueEVVcHJSdHNhaDJFb0JsUC1wMDE2amZ4VTBPU0VOZm1pci0yMXFDTHNCVURsN0w0QmlpRUZ1Q2pmZXlxN2FIYU55cUs1NF93X2hQRDF0anZkamh0T093WWNHYWZHXzZVNFVjeVRMRW9Qak85QWd6NXBGMnVuODA5OGFBRmc2S0FobFd1dmJlMUU2enFZSnQzWUhUR1E?oc=5" target="_blank">« Toutes les cessions sont interrompues » : la réforme de l'apport-cession continue d'affoler les chefs d'entreprise</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Prix des carburants : rebond spectaculaire des ventes à la pompe, après un « octobre noir » - Les Echos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVXYzcEYwY25WelR1UzVJelNFYkI1MThvZlZwcEJWZ2FSaG44V1lTSE1xZmlvT0QtbjI4aGg2LWhhLVcxN1RkNWNUSTJickIycGpfMG04RHlZQ0hfektmTXJyT2w0cGxoMDhxMFUwNnNRTG5POW15NDlTLWJqYmUxeUdRWkNaX3NEbnhib1k5NWg0akNlYWlqSm5JS0tCVTRKNTBSaUdnTGZ3cFZsYTJrdEFkX3FTV2MyeW1ldUw2QWY0UmpzWmdTZDBidU9ERWZ3NUFtU2x3emRaTlZJ?oc=5)
-
-`Wed, 18 Nov 2026 17:00:02 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVXYzcEYwY25WelR1UzVJelNFYkI1MThvZlZwcEJWZ2FSaG44V1lTSE1xZmlvT0QtbjI4aGg2LWhhLVcxN1RkNWNUSTJickIycGpfMG04RHlZQ0hfektmTXJyT2w0cGxoMDhxMFUwNnNRTG5POW15NDlTLWJqYmUxeUdRWkNaX3NEbnhib1k5NWg0akNlYWlqSm5JS0tCVTRKNTBSaUdnTGZ3cFZsYTJrdEFkX3FTV2MyeW1ldUw2QWY0UmpzWmdTZDBidU9ERWZ3NUFtU2x3emRaTlZJ?oc=5" target="_blank">Prix des carburants : rebond spectaculaire des ventes à la pompe, après un « octobre noir »</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
