@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Mon, 21 Dec 2026 13:37:22 +0000`
+> Derniere mise a jour : `Mon, 21 Dec 2026 18:46:43 +0000`
 > 103 articles (30 derniers jours)
+
+---
+
+### [Microentrepreneurs, travailleurs indépendants… cette France courtisée par David Lisnard - Les Echos](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVEkxb3kybGdMV2ZRb1pZWFFvVVlaQUExb1hlWnhoZlcyOFc1azRRQ2UzRkpTNTdaazZUUUdrMXFoVFFaMy16SHdnTHhxT1liUVRwLUFJRllyazBwQkRnSm1XTS1ZdWJueDNkeDVIUG9OOFdMeFc0a2dRYUp6RUYxY01IcHlQNXk4Y21UTUJfOGdKZDYwMUxBTmJWREYtY2R4clkzM3d6bzloY2h5NHA3VFFvanVkU1JLSjJoZjJnUmMwaWktVEVYOWh0cnE2dXBWcjl3aGhVbjhrcm45dlE?oc=5)
+
+`Mon, 21 Dec 2026 16:20:27 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVEkxb3kybGdMV2ZRb1pZWFFvVVlaQUExb1hlWnhoZlcyOFc1azRRQ2UzRkpTNTdaazZUUUdrMXFoVFFaMy16SHdnTHhxT1liUVRwLUFJRllyazBwQkRnSm1XTS1ZdWJueDNkeDVIUG9OOFdMeFc0a2dRYUp6RUYxY01IcHlQNXk4Y21UTUJfOGdKZDYwMUxBTmJWREYtY2R4clkzM3d6bzloY2h5NHA3VFFvanVkU1JLSjJoZjJnUmMwaWktVEVYOWh0cnE2dXBWcjl3aGhVbjhrcm45dlE?oc=5" target="_blank">Microentrepreneurs, travailleurs indépendants… cette France courtisée par David Lisnard</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -802,14 +810,6 @@
 `Sun, 22 Nov 2026 08:35:09 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUt0OHphSE5pWHRWQ2daaHdYdTVnTENDZ1ZiSmtUTTBwbV9jc2F2dk9RdlVpU1hNOE5KUERRT1VtclBsTU44cU1lSDJkRnY0MkUxaVdobmU0Y2Raem44SFdTQ3RLZDljU1FLekx5MWlYZEltQWFKb3gydHpnUVRWaVBOMlQ1M2RJajFROEFkM3pVLTh5MGJYSkVPWFBrSnBfd3dvdm03eHR3Zm5JUnRGTTF3cFpzaXZZOS02eWQxWHlVc2FSaXBpVFBmSHl2REVEeVdJTE9fRzVkbERBaTFMeA?oc=5" target="_blank">Choose France : l'investissement des entreprises, nouveau point noir de l'économie française</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Manifestations du 21 novembre : une mobilisation en baisse par rapport au samedi précédent - Les Echos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcWVQa1Brc0JhS09iS1c0ejNTU3dCeWVNY3BkQ01iUnZRbklEOEtSWUFxWEFQSGZaVzRRZk03eUV5ZmxTeTZLaGpySlVoZ1lSLXg4cFBYU3NQSlB4cUFBYnZNc1U4MkotdGZvM2FQeUh0aHhuMkFqdzhXaUZvd3liYVRwTFJGcElJel8wcnBxNjFCUWt6TV93RzdEd1lJYzNURTlQQ1U2VTlSM2RpalZQY1VzQkFVMWlDMlJWMEQ0NFZ4N1RHYUY1R3NPVlZCbEEyR3RjN2RqWlJ0MUU?oc=5)
-
-`Sat, 21 Nov 2026 18:06:54 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcWVQa1Brc0JhS09iS1c0ejNTU3dCeWVNY3BkQ01iUnZRbklEOEtSWUFxWEFQSGZaVzRRZk03eUV5ZmxTeTZLaGpySlVoZ1lSLXg4cFBYU3NQSlB4cUFBYnZNc1U4MkotdGZvM2FQeUh0aHhuMkFqdzhXaUZvd3liYVRwTFJGcElJel8wcnBxNjFCUWt6TV93RzdEd1lJYzNURTlQQ1U2VTlSM2RpalZQY1VzQkFVMWlDMlJWMEQ0NFZ4N1RHYUY1R3NPVlZCbEEyR3RjN2RqWlJ0MUU?oc=5" target="_blank">Manifestations du 21 novembre : une mobilisation en baisse par rapport au samedi précédent</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
