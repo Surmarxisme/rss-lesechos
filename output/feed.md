@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 22 Dec 2026 13:00:30 +0000`
-> 102 articles (30 derniers jours)
+> Derniere mise a jour : `Tue, 22 Dec 2026 16:34:44 +0000`
+> 101 articles (30 derniers jours)
+
+---
+
+### [Apprentissage : un millésime 2026 qui limite la casse malgré l'atonie économique - Les Echos](https://news.google.com/rss/articles/CBMizAFBVV95cUxOdndVTHljZkJVQUJLQTA2enBtVlVpby0tTVdsc25CT3hmZXNHajBhbm1rSUFqOEs3RFVqeW9OMktlT1lzSXVhbkdpN3k0bWtrQXVfQ0duNzU3VFhDSkwxTDFjMnJyT1RIYUVGZHJTM3ZpYmdnMHMzT29DUm9JUWlCWE9VUTAzbnNtY0ZfYnNsSU5vanBLYXBUdGNDdzVOaXRPbkppamRTWU02S01wcWpDRjYxcV8tX1NHTXRHUHBDU1gzMHZ1RlB6Tk4xVzE?oc=5)
+
+`Tue, 22 Dec 2026 14:43:02 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxOdndVTHljZkJVQUJLQTA2enBtVlVpby0tTVdsc25CT3hmZXNHajBhbm1rSUFqOEs3RFVqeW9OMktlT1lzSXVhbkdpN3k0bWtrQXVfQ0duNzU3VFhDSkwxTDFjMnJyT1RIYUVGZHJTM3ZpYmdnMHMzT29DUm9JUWlCWE9VUTAzbnNtY0ZfYnNsSU5vanBLYXBUdGNDdzVOaXRPbkppamRTWU02S01wcWpDRjYxcV8tX1NHTXRHUHBDU1gzMHZ1RlB6Tk4xVzE?oc=5" target="_blank">Apprentissage : un millésime 2026 qui limite la casse malgré l'atonie économique</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -802,21 +810,5 @@
 `Mon, 23 Nov 2026 16:16:01 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWN2cmNsNG0xcXYtZzhCQTN0RmVMc3dNUU9sZ0RtSldBZHZsMmFtYU1qOE5VYkdOalhpT0NXZnN2ZVBuNFRXZDFpR1ppTXZtRVVPRE9rLVM5Q0QyV25QRURlZ0RYYU0yRlhIMzh1Q24zeXdNbF96WXRFdFVtWGJqczdrSFlxNDV3X0FmUGEyM1VkN0tJZ1FCYmdKODhUX0VCcWhjTkVtNnBVS011NGgtaDZJOFRVVlU1ZUpkUVlkZUQzTGZQVFE0?oc=5" target="_blank">Budget : 5 questions sur la « règle d'or » poussée par Emmanuel Macron</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget : l'Elysée serait prêt à relancer le débat sur la règle d'or avant la présidentielle - Les Echos](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPazNQNHlPQjhtVkVWTzFPX3A3cjFrRWlDb3VFMV9rUmlkWXFMaF9RamRhN3NkeWwybm1xajAwelhJdXN0bS1yN3NoWFhPS1JGeUNBZ0hVOW1tSWVTLXpHX0EwM3p6cVVGei05NVNhazRGSDlNS1MxT3YxN1g3YzRVQWx3cVp4a3VTM3FSM1dWRVZYb0NYenlwVFYzc0VjNlJCdGVCdl9YbFZTSkpWMGp5dlA1LTM3b1M4VmJyWnByMnR0ZWRxTnhKVkVmendJS3lUUHpKZXdnUmE4STZpYm1tazk4amZSeXc?oc=5)
-
-`Sun, 22 Nov 2026 14:52:28 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxPazNQNHlPQjhtVkVWTzFPX3A3cjFrRWlDb3VFMV9rUmlkWXFMaF9RamRhN3NkeWwybm1xajAwelhJdXN0bS1yN3NoWFhPS1JGeUNBZ0hVOW1tSWVTLXpHX0EwM3p6cVVGei05NVNhazRGSDlNS1MxT3YxN1g3YzRVQWx3cVp4a3VTM3FSM1dWRVZYb0NYenlwVFYzc0VjNlJCdGVCdl9YbFZTSkpWMGp5dlA1LTM3b1M4VmJyWnByMnR0ZWRxTnhKVkVmendJS3lUUHpKZXdnUmE4STZpYm1tazk4amZSeXc?oc=5" target="_blank">Budget : l'Elysée serait prêt à relancer le débat sur la règle d'or avant la présidentielle</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« La règle d'or, c'est à terme une dizaine de milliards d'euros économisés chaque année » - Les Echos](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOODBja21pRXJYbVB2Y0ZXVzVTd2xDbnoyY0lrVVJuQ1UzdV9yZk9qQ2xOeF9vWDlKNUpUdFdZZ1dUZ0xEbE1uOFRrMHRSaWxXUHAwV2RLdHZJZUc1ZllmN0RWazBSQy1JZHVVN21SZEFUSzR0M2FZTUZiVDlpOS02UUJPeUt0LTgxdnBPRnBrMGZ4cVY4OEFhakwxcFc2NW02YnBjQ2FBcWFtUlpobWV0VjBLSzVObkxHNk1xc0gweWx0RUduVEtwSDZ6UWUyUU9qTlRZdlBmSkM1NGlVd3NJ?oc=5)
-
-`Sun, 22 Nov 2026 15:55:42 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOODBja21pRXJYbVB2Y0ZXVzVTd2xDbnoyY0lrVVJuQ1UzdV9yZk9qQ2xOeF9vWDlKNUpUdFdZZ1dUZ0xEbE1uOFRrMHRSaWxXUHAwV2RLdHZJZUc1ZllmN0RWazBSQy1JZHVVN21SZEFUSzR0M2FZTUZiVDlpOS02UUJPeUt0LTgxdnBPRnBrMGZ4cVY4OEFhakwxcFc2NW02YnBjQ2FBcWFtUlpobWV0VjBLSzVObkxHNk1xc0gweWx0RUduVEtwSDZ6UWUyUU9qTlRZdlBmSkM1NGlVd3NJ?oc=5" target="_blank">« La règle d'or, c'est à terme une dizaine de milliards d'euros économisés chaque année »</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
