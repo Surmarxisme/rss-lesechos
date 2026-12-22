@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Mon, 21 Dec 2026 23:20:20 +0000`
-> 103 articles (30 derniers jours)
+> Derniere mise a jour : `Tue, 22 Dec 2026 13:00:30 +0000`
+> 102 articles (30 derniers jours)
+
+---
+
+### [EXCLUSIF - Salaires, effectifs… un outil gratuit permet désormais aux chefs d'entreprise de comparer leurs pratiques - Les Echos](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNGZydVNjd3hPUkN6cnZBaWFVV09hRnRUWWs5UXRlbVNGenNyckdmeGMzbjlzSVU4Ry1QeFB6NmNSMk91bjdreEpiN25vSUU4cWd4ckVOazJUb2RvZmJIUHB3aW1pMld2M09iRXB4OE1ybnM2V25SNGU5MlB6cWY2RVduTzVCd0dFVzh1T29IalVJZEJBWmFhbW1PR3hOQmdnU0tZNnhmOGMybzBPM1FfX19MNlRxd05mc0RrdjEwMlZIaHZHQy16Z3dtbHJuTUQwR1RVSExzaFNja0R4VFYxZUE1RW5sMlh0YXFOX2dUVWhraDVuRFFiMzhR?oc=5)
+
+`Tue, 22 Dec 2026 05:00:08 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNGZydVNjd3hPUkN6cnZBaWFVV09hRnRUWWs5UXRlbVNGenNyckdmeGMzbjlzSVU4Ry1QeFB6NmNSMk91bjdreEpiN25vSUU4cWd4ckVOazJUb2RvZmJIUHB3aW1pMld2M09iRXB4OE1ybnM2V25SNGU5MlB6cWY2RVduTzVCd0dFVzh1T29IalVJZEJBWmFhbW1PR3hOQmdnU0tZNnhmOGMybzBPM1FfX19MNlRxd05mc0RrdjEwMlZIaHZHQy16Z3dtbHJuTUQwR1RVSExzaFNja0R4VFYxZUE1RW5sMlh0YXFOX2dUVWhraDVuRFFiMzhR?oc=5" target="_blank">EXCLUSIF - Salaires, effectifs… un outil gratuit permet désormais aux chefs d'entreprise de comparer leurs pratiques</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -794,22 +802,6 @@
 `Mon, 23 Nov 2026 16:16:01 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWN2cmNsNG0xcXYtZzhCQTN0RmVMc3dNUU9sZ0RtSldBZHZsMmFtYU1qOE5VYkdOalhpT0NXZnN2ZVBuNFRXZDFpR1ppTXZtRVVPRE9rLVM5Q0QyV25QRURlZ0RYYU0yRlhIMzh1Q24zeXdNbF96WXRFdFVtWGJqczdrSFlxNDV3X0FmUGEyM1VkN0tJZ1FCYmdKODhUX0VCcWhjTkVtNnBVS011NGgtaDZJOFRVVlU1ZUpkUVlkZUQzTGZQVFE0?oc=5" target="_blank">Budget : 5 questions sur la « règle d'or » poussée par Emmanuel Macron</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : la piste du 49.3 tient la corde - Les Echos](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1NpMzFQRnZRdzNaX3FuXzNQcTgwTlVLT3BQWWhDaEhVdEZDNmRHck5oLWJBbW9NakpYWXZYbGFzUWtMbko3ZEJSOTJPXzBTd25WaURjV042cFI2NjBNYzYtZG5uREtIOHFWcm4xYWRXV1F3dlA5aDRuM201QTBvUFo1ekZkWlV3WUJKUHVjY0o3LWJDM3VyQnQ2clFxNlhXT01fOExZVEJNOXc?oc=5)
-
-`Sun, 22 Nov 2026 08:05:09 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb1NpMzFQRnZRdzNaX3FuXzNQcTgwTlVLT3BQWWhDaEhVdEZDNmRHck5oLWJBbW9NakpYWXZYbGFzUWtMbko3ZEJSOTJPXzBTd25WaURjV042cFI2NjBNYzYtZG5uREtIOHFWcm4xYWRXV1F3dlA5aDRuM201QTBvUFo1ekZkWlV3WUJKUHVjY0o3LWJDM3VyQnQ2clFxNlhXT01fOExZVEJNOXc?oc=5" target="_blank">Budget 2027 : la piste du 49.3 tient la corde</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Choose France : l'investissement des entreprises, nouveau point noir de l'économie française - Les Echos](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUt0OHphSE5pWHRWQ2daaHdYdTVnTENDZ1ZiSmtUTTBwbV9jc2F2dk9RdlVpU1hNOE5KUERRT1VtclBsTU44cU1lSDJkRnY0MkUxaVdobmU0Y2Raem44SFdTQ3RLZDljU1FLekx5MWlYZEltQWFKb3gydHpnUVRWaVBOMlQ1M2RJajFROEFkM3pVLTh5MGJYSkVPWFBrSnBfd3dvdm03eHR3Zm5JUnRGTTF3cFpzaXZZOS02eWQxWHlVc2FSaXBpVFBmSHl2REVEeVdJTE9fRzVkbERBaTFMeA?oc=5)
-
-`Sun, 22 Nov 2026 08:35:09 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUt0OHphSE5pWHRWQ2daaHdYdTVnTENDZ1ZiSmtUTTBwbV9jc2F2dk9RdlVpU1hNOE5KUERRT1VtclBsTU44cU1lSDJkRnY0MkUxaVdobmU0Y2Raem44SFdTQ3RLZDljU1FLekx5MWlYZEltQWFKb3gydHpnUVRWaVBOMlQ1M2RJajFROEFkM3pVLTh5MGJYSkVPWFBrSnBfd3dvdm03eHR3Zm5JUnRGTTF3cFpzaXZZOS02eWQxWHlVc2FSaXBpVFBmSHl2REVEeVdJTE9fRzVkbERBaTFMeA?oc=5" target="_blank">Choose France : l'investissement des entreprises, nouveau point noir de l'économie française</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
