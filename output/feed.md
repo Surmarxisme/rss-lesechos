@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 22 Dec 2026 16:34:44 +0000`
+> Derniere mise a jour : `Tue, 22 Dec 2026 18:33:40 +0000`
 > 101 articles (30 derniers jours)
+
+---
+
+### [Budget 2027 : les ministères sommés de limiter leurs dépenses jusqu'à la présidentielle - Les Echos](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSDl3WmYxeTdNQldyTksyZG1pemYxWHI5d2ljLVpoZ1owSVN2c0RuUnBuOEU4dXhkblRXd01kTEZ1YlAwUDFQUTNUZVNSdG50VDU1UzFjRlE3VWMyMlM3aFlXQ3R5WVZyNG1FbHZhVkNsZkZrTDVzZEJ0Ry00ZVZYaC1JU0c1bEd2TEs1eWtlaXdIbEFTQUJzaEp4UXVSaDVFdUl3eTRiWlpsZUpra3FKTnFRaWRDeHZ0SC1HRkxYUFdVR3E5NjZYMU8teWo1clNwVmtHMy1KaHpMcVdadTVhV19DTQ?oc=5)
+
+`Tue, 22 Dec 2026 16:38:37 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSDl3WmYxeTdNQldyTksyZG1pemYxWHI5d2ljLVpoZ1owSVN2c0RuUnBuOEU4dXhkblRXd01kTEZ1YlAwUDFQUTNUZVNSdG50VDU1UzFjRlE3VWMyMlM3aFlXQ3R5WVZyNG1FbHZhVkNsZkZrTDVzZEJ0Ry00ZVZYaC1JU0c1bEd2TEs1eWtlaXdIbEFTQUJzaEp4UXVSaDVFdUl3eTRiWlpsZUpra3FKTnFRaWRDeHZ0SC1HRkxYUFdVR3E5NjZYMU8teWo1clNwVmtHMy1KaHpMcVdadTVhV19DTQ?oc=5" target="_blank">Budget 2027 : les ministères sommés de limiter leurs dépenses jusqu'à la présidentielle</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -778,14 +786,6 @@
 `Tue, 24 Nov 2026 16:59:27 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDI0Q3hqZE5BbzlXZ1dFTV9iOVZ6bUw3M3ZhUnRScnlFSU5vUVM1azZwYlAzVE9FN2hqejhfX3hIWEZuNVVTeVVVbDJuN292VElHa004QU9ScHpobHQ2VDFuYnF6M2J1UGhFRUx2QWoyaVg4dXZqZUs4RkY2Y1lGbExNaXhkRW9fZkNHQlg1SGhPbi0zeEQyYXE2SkUtWldzbENfTjFTMndHc3ZKUjRBUEFtWGxYNHpMRHFXUlplOHdBdFg1UFRTckxvRVhPVll6WXpQRlJjMUgzX2FqQnNHVXRB?oc=5" target="_blank">Un Français sur deux part en retraite avant l'âge légal : le chiffre choc de la Cour des comptes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Choose France : avec 42 milliards d'euros de promesses d'investissements, Emmanuel Macron défend son bilan industriel - Les Echos](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM3UyMFhpTlh3eGhQcmNwdjg3Z3VQZjhXSE1vNE9ONzA1ZWFqcHBGYWRsSUZxVzlmZ0pKLWJWVVZTTV9fcHZocE85T3hEQ1lua3RFc0JiM0xLVVlUb1JMYjFkN3M4dDFqVWtnR2VMTld2NkVORWkycXcwdUF3OVZWeGZjSXNiejY2dVljd0NGYjZRMmNzbUlrakFEU254QUlZbGtmaXJEQ2NfZEJyWHlROHMxMTd2eFhYR01hU0M4aU4tM3F6eEJjZHdVb3NZWkVCYlZyaHdnSmZyX1pJZXZZTzBoeWdhYm1XRzRXUUJLMzRUMGlFYVA0ODBsU0o?oc=5)
-
-`Sun, 22 Nov 2026 18:00:42 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi_AFBVV95cUxOM3UyMFhpTlh3eGhQcmNwdjg3Z3VQZjhXSE1vNE9ONzA1ZWFqcHBGYWRsSUZxVzlmZ0pKLWJWVVZTTV9fcHZocE85T3hEQ1lua3RFc0JiM0xLVVlUb1JMYjFkN3M4dDFqVWtnR2VMTld2NkVORWkycXcwdUF3OVZWeGZjSXNiejY2dVljd0NGYjZRMmNzbUlrakFEU254QUlZbGtmaXJEQ2NfZEJyWHlROHMxMTd2eFhYR01hU0M4aU4tM3F6eEJjZHdVb3NZWkVCYlZyaHdnSmZyX1pJZXZZTzBoeWdhYm1XRzRXUUJLMzRUMGlFYVA0ODBsU0o?oc=5" target="_blank">Choose France : avec 42 milliards d'euros de promesses d'investissements, Emmanuel Macron défend son bilan industriel</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
