@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 23 Dec 2026 12:45:15 +0000`
-> 101 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 23 Dec 2026 16:25:45 +0000`
+> 99 articles (30 derniers jours)
 
 ---
 
@@ -794,21 +794,5 @@
 `Tue, 24 Nov 2026 16:59:27 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDI0Q3hqZE5BbzlXZ1dFTV9iOVZ6bUw3M3ZhUnRScnlFSU5vUVM1azZwYlAzVE9FN2hqejhfX3hIWEZuNVVTeVVVbDJuN292VElHa004QU9ScHpobHQ2VDFuYnF6M2J1UGhFRUx2QWoyaVg4dXZqZUs4RkY2Y1lGbExNaXhkRW9fZkNHQlg1SGhPbi0zeEQyYXE2SkUtWldzbENfTjFTMndHc3ZKUjRBUEFtWGxYNHpMRHFXUlplOHdBdFg1UFRTckxvRVhPVll6WXpQRlJjMUgzX2FqQnNHVXRB?oc=5" target="_blank">Un Français sur deux part en retraite avant l'âge légal : le chiffre choc de la Cour des comptes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Règle d'or budgétaire dans la Constitution : ce qu'il faut savoir - Les Echos](https://news.google.com/rss/articles/CBMixAFBVV95cUxOS2xpdkMwMkVJOGw3b05RVXo4YnRYWFRrZ2xXR28tWVNZVHZ3QWpDcXhRdnVtOERsUHBiaEZ4bmc3S3JOVGRXNFVReWdJc3UxWFg0SXgyRUZBeWxZUE1IVW5NT1c0aG5vaFdVbXM1dDlVTDRSS1h0VjlrUENMbHVNaDNVeDdlRUUwbERPOW5oWFJ3REhXcFRCZUNIbmwwV2lWYXlxcVJobjgzOWhmZG9oRE12b1g4OWk0NE9PSUpWSFphdTgx?oc=5)
-
-`Mon, 23 Nov 2026 15:37:58 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOS2xpdkMwMkVJOGw3b05RVXo4YnRYWFRrZ2xXR28tWVNZVHZ3QWpDcXhRdnVtOERsUHBiaEZ4bmc3S3JOVGRXNFVReWdJc3UxWFg0SXgyRUZBeWxZUE1IVW5NT1c0aG5vaFdVbXM1dDlVTDRSS1h0VjlrUENMbHVNaDNVeDdlRUUwbERPOW5oWFJ3REhXcFRCZUNIbmwwV2lWYXlxcVJobjgzOWhmZG9oRE12b1g4OWk0NE9PSUpWSFphdTgx?oc=5" target="_blank">Règle d'or budgétaire dans la Constitution : ce qu'il faut savoir</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget : 5 questions sur la « règle d'or » poussée par Emmanuel Macron - Les Echos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWN2cmNsNG0xcXYtZzhCQTN0RmVMc3dNUU9sZ0RtSldBZHZsMmFtYU1qOE5VYkdOalhpT0NXZnN2ZVBuNFRXZDFpR1ppTXZtRVVPRE9rLVM5Q0QyV25QRURlZ0RYYU0yRlhIMzh1Q24zeXdNbF96WXRFdFVtWGJqczdrSFlxNDV3X0FmUGEyM1VkN0tJZ1FCYmdKODhUX0VCcWhjTkVtNnBVS011NGgtaDZJOFRVVlU1ZUpkUVlkZUQzTGZQVFE0?oc=5)
-
-`Mon, 23 Nov 2026 16:16:01 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWN2cmNsNG0xcXYtZzhCQTN0RmVMc3dNUU9sZ0RtSldBZHZsMmFtYU1qOE5VYkdOalhpT0NXZnN2ZVBuNFRXZDFpR1ppTXZtRVVPRE9rLVM5Q0QyV25QRURlZ0RYYU0yRlhIMzh1Q24zeXdNbF96WXRFdFVtWGJqczdrSFlxNDV3X0FmUGEyM1VkN0tJZ1FCYmdKODhUX0VCcWhjTkVtNnBVS011NGgtaDZJOFRVVlU1ZUpkUVlkZUQzTGZQVFE0?oc=5" target="_blank">Budget : 5 questions sur la « règle d'or » poussée par Emmanuel Macron</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
