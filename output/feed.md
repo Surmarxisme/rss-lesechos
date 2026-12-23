@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 22 Dec 2026 21:43:15 +0000`
+> Derniere mise a jour : `Wed, 23 Dec 2026 12:45:15 +0000`
 > 101 articles (30 derniers jours)
+
+---
+
+### [Elections professionnelles : la CGT conserve son leadership dans la fonction publique - Les Echos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVHAtNmNpaVB2WVlFRVhoYUVpbUthVFJrbWotTmlCSjZhOEV6ek92TUNIeC1hNm1tTDB6cVhvYnVQZV9XRi1TMVViNG41ZVdla21tNmgwTEYyQ0t1dW96eU5Ld2FmOEZweno0Rzl2RVo0d1dIOWM3Y09JMWZQaTI5SHpJYUJ0ZzhlOFpTRmgwVUo1M21EMThsSm5kOWF5YUl2bllUWkk3THVNdmhsUDlXZkRzdFlmWEJzSEFuS3NWZEY4eUJ5RnRXdVBCRHlpX1htMzZQbA?oc=5)
+
+`Wed, 23 Dec 2026 09:43:51 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVHAtNmNpaVB2WVlFRVhoYUVpbUthVFJrbWotTmlCSjZhOEV6ek92TUNIeC1hNm1tTDB6cVhvYnVQZV9XRi1TMVViNG41ZVdla21tNmgwTEYyQ0t1dW96eU5Ld2FmOEZweno0Rzl2RVo0d1dIOWM3Y09JMWZQaTI5SHpJYUJ0ZzhlOFpTRmgwVUo1M21EMThsSm5kOWF5YUl2bllUWkk3THVNdmhsUDlXZkRzdFlmWEJzSEFuS3NWZEY4eUJ5RnRXdVBCRHlpX1htMzZQbA?oc=5" target="_blank">Elections professionnelles : la CGT conserve son leadership dans la fonction publique</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -786,14 +794,6 @@
 `Tue, 24 Nov 2026 16:59:27 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDI0Q3hqZE5BbzlXZ1dFTV9iOVZ6bUw3M3ZhUnRScnlFSU5vUVM1azZwYlAzVE9FN2hqejhfX3hIWEZuNVVTeVVVbDJuN292VElHa004QU9ScHpobHQ2VDFuYnF6M2J1UGhFRUx2QWoyaVg4dXZqZUs4RkY2Y1lGbExNaXhkRW9fZkNHQlg1SGhPbi0zeEQyYXE2SkUtWldzbENfTjFTMndHc3ZKUjRBUEFtWGxYNHpMRHFXUlplOHdBdFg1UFRTckxvRVhPVll6WXpQRlJjMUgzX2FqQnNHVXRB?oc=5" target="_blank">Un Français sur deux part en retraite avant l'âge légal : le chiffre choc de la Cour des comptes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Règle d'or budgétaire : quand la France s'inspire de l'Allemagne - Les Echos](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ0NjVTdfcHBzc3NYVzlDT1gzOVdTN3lzaVE5OE5rOU05WWZ4ZmRMR2tQUlVLRml5aExsc3NMVUFpUU5hQmUxYVRlSWp3V0tSSGRVRGdZbXBTbGl1RHlfeGhid05UR05KY3pEQjlTZzUyMU9neEhiaS1QYjNXTlhqMGZ6NDNzd3BTTlBJUGVXOV9BU25iWDdsZXNUSUFUVlV6Z01RNmpyODJsdzl5NzZ0cmZ5RTRXdEljOEU2TEk3T1RPUQ?oc=5)
-
-`Mon, 23 Nov 2026 10:48:42 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ0NjVTdfcHBzc3NYVzlDT1gzOVdTN3lzaVE5OE5rOU05WWZ4ZmRMR2tQUlVLRml5aExsc3NMVUFpUU5hQmUxYVRlSWp3V0tSSGRVRGdZbXBTbGl1RHlfeGhid05UR05KY3pEQjlTZzUyMU9neEhiaS1QYjNXTlhqMGZ6NDNzd3BTTlBJUGVXOV9BU25iWDdsZXNUSUFUVlV6Z01RNmpyODJsdzl5NzZ0cmZ5RTRXdEljOEU2TEk3T1RPUQ?oc=5" target="_blank">Règle d'or budgétaire : quand la France s'inspire de l'Allemagne</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
