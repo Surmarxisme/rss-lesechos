@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 23 Dec 2026 16:25:45 +0000`
-> 99 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 23 Dec 2026 18:28:10 +0000`
+> 100 articles (30 derniers jours)
+
+---
+
+### [Sécurité sociale : vers une hausse des forfaits hospitaliers le 1er février - Les Echos](https://news.google.com/rss/articles/CBMixwFBVV95cUxNVFR5U3JtcmRTVDZ1VFFQOXgwQUJVLXFkMnR3OEltUVhIbDN4ZHJDNEQ5NnJnRzc4V1BwUlRvM2ZPMFVEbFNadVB0djI4dl9zX1U4RUFpSEtpenphazVyWVdxcktrdnVTVDJzY1ZUeGFuVFl3Q21tc1FyNlYtRU9qWFdTYnpqaXNDYWRVUTZETGd0UUE4UGVwMjNZYmo4eUpUaDdJUGtYTm8xeWtVdWxXS2R3MXdEUWhNX0d3RmRQNkR3dFhHSWJn?oc=5)
+
+`Wed, 23 Dec 2026 16:39:51 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNVFR5U3JtcmRTVDZ1VFFQOXgwQUJVLXFkMnR3OEltUVhIbDN4ZHJDNEQ5NnJnRzc4V1BwUlRvM2ZPMFVEbFNadVB0djI4dl9zX1U4RUFpSEtpenphazVyWVdxcktrdnVTVDJzY1ZUeGFuVFl3Q21tc1FyNlYtRU9qWFdTYnpqaXNDYWRVUTZETGd0UUE4UGVwMjNZYmo4eUpUaDdJUGtYTm8xeWtVdWxXS2R3MXdEUWhNX0d3RmRQNkR3dFhHSWJn?oc=5" target="_blank">Sécurité sociale : vers une hausse des forfaits hospitaliers le 1er février</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
