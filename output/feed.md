@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 24 Dec 2026 18:06:55 +0000`
-> 97 articles (30 derniers jours)
+> Derniere mise a jour : `Thu, 24 Dec 2026 21:43:08 +0000`
+> 96 articles (30 derniers jours)
 
 ---
 
@@ -770,13 +770,5 @@
 `Wed, 25 Nov 2026 08:05:04 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxQd04yNDJjUkhLdVZUYUdQV3V6bmhlUHpGTmo3dHM5MDJBWHNKZEF0MWRiVlROMUJCV2FjMm12dllMSWlBVGhoSmJLYzdUZ1E3eUxhdGx5NW0yT1U0QW94Tjh3UlJla2FYTEltMFVuTnRuQ2lZcG0yODdpRGJIWmFhUnQzT3UwdFhkb2Fqc2xlelczNXg4TV84eGk3cEVBbGlmZmtPY3F4cDBqNDJpdTlRTjJudTVoSjhlY1Y0b0JqNU5QZXFtY3JzbG5oam1VWjdmOXE5aWIxbTNSY0E0ZFhJSEdUMGJWQUpEMXZkQjNtZFp4R1l2VlZfOTY4bXdjYThnOWctNXd1NERYU2xVR0E?oc=5" target="_blank">Faux apprentis, employeurs douteux, organismes de formation fantômes… le bilan cinglant de la Cour des comptes sur l'apprentissage</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Le Parlement valide l'atterrissage du budget 2026 - Les Echos](https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUxwbExBUWdMLXlubHRIRTBvS1hrZEV0NWlveG1oaFo5NWl2cHhJLVp0dEtsM2QySEZkUW1lcTlaNzJLVnFoNmhod2pZZ1pzRjFFNVpqcmdaNTdnSlRmRlYyS0dyTW9KNXhlT1UzLUdLQ3FBRHZNenlQak82ZnFLdnZoVUcxMTFRQmVnc09KX1oyd0VTbEFHWkNtS3pRbXhsQTBENGdrODNMMFdBajBWOEI2WQ?oc=5)
-
-`Tue, 24 Nov 2026 19:05:31 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUxwbExBUWdMLXlubHRIRTBvS1hrZEV0NWlveG1oaFo5NWl2cHhJLVp0dEtsM2QySEZkUW1lcTlaNzJLVnFoNmhod2pZZ1pzRjFFNVpqcmdaNTdnSlRmRlYyS0dyTW9KNXhlT1UzLUdLQ3FBRHZNenlQak82ZnFLdnZoVUcxMTFRQmVnc09KX1oyd0VTbEFHWkNtS3pRbXhsQTBENGdrODNMMFdBajBWOEI2WQ?oc=5" target="_blank">Le Parlement valide l'atterrissage du budget 2026</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
