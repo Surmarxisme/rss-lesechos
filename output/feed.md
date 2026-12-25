@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Fri, 25 Dec 2026 18:08:06 +0000`
-> 96 articles (30 derniers jours)
+> Derniere mise a jour : `Fri, 25 Dec 2026 21:43:46 +0000`
+> 95 articles (30 derniers jours)
 
 ---
 
@@ -762,13 +762,5 @@
 `Thu, 26 Nov 2026 05:30:32 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZC13Nld6S2FFVkxXRlZmc2RUdXpUZWZZaTdXZUc0QXYyeTVpSk9LTGpzb2FYbWFJZXU1ZUpJT0ViclBhNU1uZXVqRExHWDNnTFNVQVljNzNFYmtCMkJ5eTE3bm5QX2VWWkxMX3YtUkk1UEV2MW5xTks2RkJaOTBHY1laU2p0QTdUUHJkUmg4bTNreEJudEdmSGdpM2k0UkpkU0d0cDRfVlRXclkwY1c5QW94MlhCODhzajdHZzFEYTJwdFR6VGt1RGtHcTBjNl9Hd2FJWHFQNjRGZ3M?oc=5" target="_blank">Sophie Binet : « Il y a un blocage patronal sur les négociations de branche sur les salaires »</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Santé : le projet de mutuelle pour les agents des hôpitaux dans le flou - Les Echos](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc0NNQjhNYXBsQTB2U3g2WXZzQzhQSTBtUXZGU1daWHhrNlpNczhfYm90SU1fOWpJZEotYW1JZmpQNXZjNXJEb1N0Y0FDRk5CM2hSM0pUVGc0RE5UYWxKQnZDUXpwWkxYczZfU1FucFg1bFlFM19Pc0s4TUM4SXo0SjNteEVueXVpdUF4WHRiaDhIcXU3SmdoSjZxZ18zTXNzQ3pBMnpLY1A0SmxaQURzelhkaWE1Z0hlWFlHbXRfY3FTUQ?oc=5)
-
-`Wed, 25 Nov 2026 18:55:01 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc0NNQjhNYXBsQTB2U3g2WXZzQzhQSTBtUXZGU1daWHhrNlpNczhfYm90SU1fOWpJZEotYW1JZmpQNXZjNXJEb1N0Y0FDRk5CM2hSM0pUVGc0RE5UYWxKQnZDUXpwWkxYczZfU1FucFg1bFlFM19Pc0s4TUM4SXo0SjNteEVueXVpdUF4WHRiaDhIcXU3SmdoSjZxZ18zTXNzQ3pBMnpLY1A0SmxaQURzelhkaWE1Z0hlWFlHbXRfY3FTUQ?oc=5" target="_blank">Santé : le projet de mutuelle pour les agents des hôpitaux dans le flou</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
