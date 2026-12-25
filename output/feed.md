@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 24 Dec 2026 21:43:08 +0000`
+> Derniere mise a jour : `Fri, 25 Dec 2026 12:42:03 +0000`
 > 96 articles (30 derniers jours)
+
+---
+
+### [Budget 2027 : comment la niche fiscale des frais de scolarité a été discrètement supprimée - Les Echos](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRkdFU29aaHZIR25MOFM3SmZVU3lNVVhjVVVrRjl2emRFUmxaMDlJTkFIVnAzb3lxMUc1SFI5NUxlVGllSXJyQVN5T1VFbFJXWng5U1F6WEp6ZVJtdmVyZC1oazJ6b2NLN2lnZDk2NVZmZWhfY1gxZmZKV2lxcEd1ejlDV1pDNkx6Sy14T1JudXptVXYzVnpGVWtZbGdxN0EwOFlEdDMxTDJvb2xKYUk2N1J5S0c4bDRaZk04MFBFazkyQTZWby1jQ0pJclJJOVJDQkZ1cGVDTXM3TUZfMXQzUmw1VHFiZDBQ?oc=5)
+
+`Fri, 25 Dec 2026 07:03:08 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRkdFU29aaHZIR25MOFM3SmZVU3lNVVhjVVVrRjl2emRFUmxaMDlJTkFIVnAzb3lxMUc1SFI5NUxlVGllSXJyQVN5T1VFbFJXWng5U1F6WEp6ZVJtdmVyZC1oazJ6b2NLN2lnZDk2NVZmZWhfY1gxZmZKV2lxcEd1ejlDV1pDNkx6Sy14T1JudXptVXYzVnpGVWtZbGdxN0EwOFlEdDMxTDJvb2xKYUk2N1J5S0c4bDRaZk04MFBFazkyQTZWby1jQ0pJclJJOVJDQkZ1cGVDTXM3TUZfMXQzUmw1VHFiZDBQ?oc=5" target="_blank">Budget 2027 : comment la niche fiscale des frais de scolarité a été discrètement supprimée</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -762,13 +770,5 @@
 `Wed, 25 Nov 2026 18:55:01 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc0NNQjhNYXBsQTB2U3g2WXZzQzhQSTBtUXZGU1daWHhrNlpNczhfYm90SU1fOWpJZEotYW1JZmpQNXZjNXJEb1N0Y0FDRk5CM2hSM0pUVGc0RE5UYWxKQnZDUXpwWkxYczZfU1FucFg1bFlFM19Pc0s4TUM4SXo0SjNteEVueXVpdUF4WHRiaDhIcXU3SmdoSjZxZ18zTXNzQ3pBMnpLY1A0SmxaQURzelhkaWE1Z0hlWFlHbXRfY3FTUQ?oc=5" target="_blank">Santé : le projet de mutuelle pour les agents des hôpitaux dans le flou</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Faux apprentis, employeurs douteux, organismes de formation fantômes… le bilan cinglant de la Cour des comptes sur l'apprentissage - Les Echos](https://news.google.com/rss/articles/CBMijgJBVV95cUxQd04yNDJjUkhLdVZUYUdQV3V6bmhlUHpGTmo3dHM5MDJBWHNKZEF0MWRiVlROMUJCV2FjMm12dllMSWlBVGhoSmJLYzdUZ1E3eUxhdGx5NW0yT1U0QW94Tjh3UlJla2FYTEltMFVuTnRuQ2lZcG0yODdpRGJIWmFhUnQzT3UwdFhkb2Fqc2xlelczNXg4TV84eGk3cEVBbGlmZmtPY3F4cDBqNDJpdTlRTjJudTVoSjhlY1Y0b0JqNU5QZXFtY3JzbG5oam1VWjdmOXE5aWIxbTNSY0E0ZFhJSEdUMGJWQUpEMXZkQjNtZFp4R1l2VlZfOTY4bXdjYThnOWctNXd1NERYU2xVR0E?oc=5)
-
-`Wed, 25 Nov 2026 08:05:04 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxQd04yNDJjUkhLdVZUYUdQV3V6bmhlUHpGTmo3dHM5MDJBWHNKZEF0MWRiVlROMUJCV2FjMm12dllMSWlBVGhoSmJLYzdUZ1E3eUxhdGx5NW0yT1U0QW94Tjh3UlJla2FYTEltMFVuTnRuQ2lZcG0yODdpRGJIWmFhUnQzT3UwdFhkb2Fqc2xlelczNXg4TV84eGk3cEVBbGlmZmtPY3F4cDBqNDJpdTlRTjJudTVoSjhlY1Y0b0JqNU5QZXFtY3JzbG5oam1VWjdmOXE5aWIxbTNSY0E0ZFhJSEdUMGJWQUpEMXZkQjNtZFp4R1l2VlZfOTY4bXdjYThnOWctNXd1NERYU2xVR0E?oc=5" target="_blank">Faux apprentis, employeurs douteux, organismes de formation fantômes… le bilan cinglant de la Cour des comptes sur l'apprentissage</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
