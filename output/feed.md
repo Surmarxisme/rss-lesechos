@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Fri, 25 Dec 2026 21:43:46 +0000`
+> Derniere mise a jour : `Sat, 26 Dec 2026 15:34:46 +0000`
 > 95 articles (30 derniers jours)
+
+---
+
+### [Pour gagner en salaire, rien de tel que de changer d'employeur… surtout si on est jeune et cadre - Les Echos](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdkNTclNvQXJWNmNub0lFLTBWaGpXWVdxNGsxU1BkR3p5ZjcydE9LS0Q5VmE3NDBjdW9rQ1hyclJUc2VrVnF6WTBtS0dEeUhxc3ZFQ1pKalVVSlpsMnRLZUlpWF9sVUJlZG1kMXN5NlVzSW91ZElEZE9CNU1PVDF2d1FQajVoN0ZfTFY2NzN4Vy16c1MwalZtVE83RmVxVW9SLUVNaW9jd3ZUQUc2c2tXNVVrbm95LW1WNHRxSmtQUnFRZ2VFNzRRMUhEM29TSllJMGE1UElkWHlVSFE4c0J0dFBn?oc=5)
+
+`Sat, 26 Dec 2026 07:25:08 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdkNTclNvQXJWNmNub0lFLTBWaGpXWVdxNGsxU1BkR3p5ZjcydE9LS0Q5VmE3NDBjdW9rQ1hyclJUc2VrVnF6WTBtS0dEeUhxc3ZFQ1pKalVVSlpsMnRLZUlpWF9sVUJlZG1kMXN5NlVzSW91ZElEZE9CNU1PVDF2d1FQajVoN0ZfTFY2NzN4Vy16c1MwalZtVE83RmVxVW9SLUVNaW9jd3ZUQUc2c2tXNVVrbm95LW1WNHRxSmtQUnFRZ2VFNzRRMUhEM29TSllJMGE1UElkWHlVSFE4c0J0dFBn?oc=5" target="_blank">Pour gagner en salaire, rien de tel que de changer d'employeur… surtout si on est jeune et cadre</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -754,13 +762,5 @@
 `Thu, 26 Nov 2026 17:58:57 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRl9MVXB5Skg3dXlsUnVTMnFUWlVVdERFVGV5dlF5V3VidG8waVRMRUVPVmtMdDVGZ3kxdjFMQW9Kajd5ZG84WHpldjhqMm5vOTBSQ29FRWUyUkdHZHlCS1ZmT1JuTUdTeGhfZmdrVF9iMC1HX1Y2VGJweUNGRFN3d2hkVnJnbXg2Zmg2Y29hRTd4cFdPTTV2RXQ0bHdFMktMcTBhYnp4WFdMMk9RbUN1SnlnTkh6Tm1aeWh2bl9Pa3MyUDVHNjE5OUdUblU1SmZXVmhyN0JkOEFmdW9EOW1WbWVR?oc=5" target="_blank">Budget de la Sécu : toujours divisés, les parlementaires attendent que Lecornu abatte ses cartes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Sophie Binet : « Il y a un blocage patronal sur les négociations de branche sur les salaires » - Les Echos](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZC13Nld6S2FFVkxXRlZmc2RUdXpUZWZZaTdXZUc0QXYyeTVpSk9LTGpzb2FYbWFJZXU1ZUpJT0ViclBhNU1uZXVqRExHWDNnTFNVQVljNzNFYmtCMkJ5eTE3bm5QX2VWWkxMX3YtUkk1UEV2MW5xTks2RkJaOTBHY1laU2p0QTdUUHJkUmg4bTNreEJudEdmSGdpM2k0UkpkU0d0cDRfVlRXclkwY1c5QW94MlhCODhzajdHZzFEYTJwdFR6VGt1RGtHcTBjNl9Hd2FJWHFQNjRGZ3M?oc=5)
-
-`Thu, 26 Nov 2026 05:30:32 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZC13Nld6S2FFVkxXRlZmc2RUdXpUZWZZaTdXZUc0QXYyeTVpSk9LTGpzb2FYbWFJZXU1ZUpJT0ViclBhNU1uZXVqRExHWDNnTFNVQVljNzNFYmtCMkJ5eTE3bm5QX2VWWkxMX3YtUkk1UEV2MW5xTks2RkJaOTBHY1laU2p0QTdUUHJkUmg4bTNreEJudEdmSGdpM2k0UkpkU0d0cDRfVlRXclkwY1c5QW94MlhCODhzajdHZzFEYTJwdFR6VGt1RGtHcTBjNl9Hd2FJWHFQNjRGZ3M?oc=5" target="_blank">Sophie Binet : « Il y a un blocage patronal sur les négociations de branche sur les salaires »</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
