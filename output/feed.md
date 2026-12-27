@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sat, 26 Dec 2026 15:34:46 +0000`
-> 95 articles (30 derniers jours)
+> Derniere mise a jour : `Sun, 27 Dec 2026 15:56:46 +0000`
+> 91 articles (30 derniers jours)
+
+---
+
+### [Missionnés par Bercy, quatre économistes devront bientôt proposer des solutions pour redresser les comptes publics - Les Echos](https://news.google.com/rss/articles/CBMiigJBVV95cUxPVl9Na3BzdDlEU0x5T090UTNoWHI2Nk80eEJ1dXpDSGRPcEhYT2FudVdpWE1WeVh5VWhjMW1hZW92V09LLXd0SnBwbkx4cjE4TDZhelc0SWRacTlwTW0yeDFrQ05FX0xnbkVlbzJ6N2FWM0Z3RWdsQ2tyZGFlUk1NZDd5VndpMjgtY2s0aVhHRVlLMGxHSWxzYmYzLU9UNnZFOTFMRU1pYlZ5cHplYzNJbkgtWVZndnRHZFVJdnMzWHBJVEVnVGktcVJFSXJ6Sk9VRE9ma2JhbHVEcVBEM05HSExYektCdldVblcwTVhCSlpRQ3FGWFBBWTIwbnBsTDdsU01xTVdRdS1vZw?oc=5)
+
+`Sun, 27 Dec 2026 14:18:35 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMiigJBVV95cUxPVl9Na3BzdDlEU0x5T090UTNoWHI2Nk80eEJ1dXpDSGRPcEhYT2FudVdpWE1WeVh5VWhjMW1hZW92V09LLXd0SnBwbkx4cjE4TDZhelc0SWRacTlwTW0yeDFrQ05FX0xnbkVlbzJ6N2FWM0Z3RWdsQ2tyZGFlUk1NZDd5VndpMjgtY2s0aVhHRVlLMGxHSWxzYmYzLU9UNnZFOTFMRU1pYlZ5cHplYzNJbkgtWVZndnRHZFVJdnMzWHBJVEVnVGktcVJFSXJ6Sk9VRE9ma2JhbHVEcVBEM05HSExYektCdldVblcwTVhCSlpRQ3FGWFBBWTIwbnBsTDdsU01xTVdRdS1vZw?oc=5" target="_blank">Missionnés par Bercy, quatre économistes devront bientôt proposer des solutions pour redresser les comptes publics</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -722,45 +730,5 @@
 `Fri, 27 Nov 2026 17:00:47 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMilwJBVV95cUxQSWx5YnlLdEs5OUNWNENnR3h4c2ZaTUNkOGdYZkhUTC1uc2QyOGVuenhuZG16ZzBGMkoyWnVXNHdrSTlVMVJVR2cwSUQ0cUxfbTd1VmJrLW84QkFzNmp2dlR6TFZTWkZVeXdSUHh5TUMyM2JpNGVjQnozM0YzbzJVS29JNjRib3g3c1Bjd0J0TnRUa2RDcjNJN1R0ODRlWTVrWWswblpodnlpN2ZmeC1pS1JzNzJwWE9aWTZLTld4c0NkY2hnTFBOMWVfQzRYN01GT3oyV1lqRy1HTlV4VVRkMXJkMjdhc3FTSzlqNXkwWTBvd0FjeWo3UkNabUIzejlLZ2ljUi1rWWRjR2pFaEpYVzFnSDd1b0U?oc=5" target="_blank">Coût du travail : le gel du barème des allègements de charges va provoquer des destructions massives d'emplois, selon un rapport officiel</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [La croissance française encore plus sombre que prévu - Les Echos](https://news.google.com/rss/articles/CBMisgFBVV95cUxNT2R0VEtzNk9RWjJPSG1lZTNldjM2VmllMDBScGwwT0lMNnE1RW1McTVOc1VvNWJ5S085c25jSHVnaXpWMWlQM0JhcThsWTdWcExwYi1DTVRxTGdqTGM1Q2lZTUZlTi1ONTA3TURpdVhoQVZtZjJKMXFxcnFBZGNSUGtBMzlyOVJfVE5pei1uOEZyV2R6MTIxREswUndxZElFaU9LZU1sMlA2eHVJb0N6MklR?oc=5)
-
-`Fri, 27 Nov 2026 08:12:23 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNT2R0VEtzNk9RWjJPSG1lZTNldjM2VmllMDBScGwwT0lMNnE1RW1McTVOc1VvNWJ5S085c25jSHVnaXpWMWlQM0JhcThsWTdWcExwYi1DTVRxTGdqTGM1Q2lZTUZlTi1ONTA3TURpdVhoQVZtZjJKMXFxcnFBZGNSUGtBMzlyOVJfVE5pei1uOEZyV2R6MTIxREswUndxZElFaU9LZU1sMlA2eHVJb0N6MklR?oc=5" target="_blank">La croissance française encore plus sombre que prévu</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : le Sénat fait marche arrière sur les économies proposées - Les Echos](https://news.google.com/rss/articles/CBMizgFBVV95cUxQa1FGS1lGQTlzUDBEU2NYNkZ3X2NtMV84N1p2dWdjRkQzZGQ0SkRkS1M5b0oxM2FVTUxPb0ZERzJfbi15NmtraTdfU1U2TUNFNjRzczR3SVJZYndMaDJmZXNLWTdHbjlCSFpvMW1XeXQ1N04tWUZhR1Z4U0hPR29WN0k4ZmxXRU5IejVsT1MyZm56SkZRdk1Id3paMjNJdHczZGhncDk5UzVscVRiN3JTS0dycms5Qy1jLVBTajQ5d2RqajdzamZ6OU1lRHk3Zw?oc=5)
-
-`Fri, 27 Nov 2026 05:20:09 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxQa1FGS1lGQTlzUDBEU2NYNkZ3X2NtMV84N1p2dWdjRkQzZGQ0SkRkS1M5b0oxM2FVTUxPb0ZERzJfbi15NmtraTdfU1U2TUNFNjRzczR3SVJZYndMaDJmZXNLWTdHbjlCSFpvMW1XeXQ1N04tWUZhR1Z4U0hPR29WN0k4ZmxXRU5IejVsT1MyZm56SkZRdk1Id3paMjNJdHczZGhncDk5UzVscVRiN3JTS0dycms5Qy1jLVBTajQ5d2RqajdzamZ6OU1lRHk3Zw?oc=5" target="_blank">Budget 2027 : le Sénat fait marche arrière sur les économies proposées</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Auchan, Decathlon, Kiabi : quand la famille Mulliez prend la plume pour dénoncer la hausse du coût du travail prévue dans le budget 2027 - Les Echos](https://news.google.com/rss/articles/CBMiowJBVV95cUxOakRmSGdTekVyOGRsZVFNNndGVkFDT292TVRBUFdiQ2RXSEhDWHMyX29jdEc1UzI0T1FvU2Nuelp4XzBpRGJyWTlXMEVPQzRKUEU5dzBrQ1dyYndWLTBhdGswMG9Xbk5xLVdaRVlvb1VnUW0wX0FGcmdnNi1sS0F5VVBUcER3dTZfWVl5Q2xrNFVpaHJkUEpzM0I2Q1dySXdpUTBPYlNBS3l2QUVZSnk2VmtBMmJKaTg0Uk9obC1DM1ZTbGRxNFlpaEY3Sk5ybldsVThVS04zWllCMDlibEs5NzU3V2tpSmtiSGFabC01VHNtdkRwZURsTG9sbDNmNk1mOFJlNEh0TTl1YkxFNklzeEV3Rm0xa1IyX3l5SzVXTFpTX2s?oc=5)
-
-`Fri, 27 Nov 2026 12:05:22 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiowJBVV95cUxOakRmSGdTekVyOGRsZVFNNndGVkFDT292TVRBUFdiQ2RXSEhDWHMyX29jdEc1UzI0T1FvU2Nuelp4XzBpRGJyWTlXMEVPQzRKUEU5dzBrQ1dyYndWLTBhdGswMG9Xbk5xLVdaRVlvb1VnUW0wX0FGcmdnNi1sS0F5VVBUcER3dTZfWVl5Q2xrNFVpaHJkUEpzM0I2Q1dySXdpUTBPYlNBS3l2QUVZSnk2VmtBMmJKaTg0Uk9obC1DM1ZTbGRxNFlpaEY3Sk5ybldsVThVS04zWllCMDlibEs5NzU3V2tpSmtiSGFabC01VHNtdkRwZURsTG9sbDNmNk1mOFJlNEh0TTl1YkxFNklzeEV3Rm0xa1IyX3l5SzVXTFpTX2s?oc=5" target="_blank">Auchan, Decathlon, Kiabi : quand la famille Mulliez prend la plume pour dénoncer la hausse du coût du travail prévue dans le budget 2027</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Sans réforme des droits de succession, « vous allez produire une société d'héritiers et de rentiers - Les Echos](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU3hPVDB6alZfNDZnMWNKOEl1Zkl0eGxQYlQ3Yk41V2lhYUtVUEtCbVZNSXdnaXhOMHdpUlh5THYtWVUtMnl1UENuVlRKc1BQZzdKOFhNdFRlZGdSa3VDTnBuYnZQZzM3Q2ZTUGJvVE9zYzFKNkFRTHRuSEdwbm5zRm83d19PSy1lcEhoUjZRa0lwY1pXRG1oYXBYdlFrOEJzSmFtVWxWTG40UkJTSU4xXy10ZWQteW5UR0FmaEdyd0hpeWxYc25rRENjRmlLMWVaS3hCZ1FZOFNSR1k5RVQyMG56eG1Bbm81dnpLaE85dFRNQQ?oc=5)
-
-`Thu, 26 Nov 2026 16:41:19 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU3hPVDB6alZfNDZnMWNKOEl1Zkl0eGxQYlQ3Yk41V2lhYUtVUEtCbVZNSXdnaXhOMHdpUlh5THYtWVUtMnl1UENuVlRKc1BQZzdKOFhNdFRlZGdSa3VDTnBuYnZQZzM3Q2ZTUGJvVE9zYzFKNkFRTHRuSEdwbm5zRm83d19PSy1lcEhoUjZRa0lwY1pXRG1oYXBYdlFrOEJzSmFtVWxWTG40UkJTSU4xXy10ZWQteW5UR0FmaEdyd0hpeWxYc25rRENjRmlLMWVaS3hCZ1FZOFNSR1k5RVQyMG56eG1Bbm81dnpLaE85dFRNQQ?oc=5" target="_blank">Sans réforme des droits de succession, « vous allez produire une société d'héritiers et de rentiers</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget de la Sécu : toujours divisés, les parlementaires attendent que Lecornu abatte ses cartes - Les Echos](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRl9MVXB5Skg3dXlsUnVTMnFUWlVVdERFVGV5dlF5V3VidG8waVRMRUVPVmtMdDVGZ3kxdjFMQW9Kajd5ZG84WHpldjhqMm5vOTBSQ29FRWUyUkdHZHlCS1ZmT1JuTUdTeGhfZmdrVF9iMC1HX1Y2VGJweUNGRFN3d2hkVnJnbXg2Zmg2Y29hRTd4cFdPTTV2RXQ0bHdFMktMcTBhYnp4WFdMMk9RbUN1SnlnTkh6Tm1aeWh2bl9Pa3MyUDVHNjE5OUdUblU1SmZXVmhyN0JkOEFmdW9EOW1WbWVR?oc=5)
-
-`Thu, 26 Nov 2026 17:58:57 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRl9MVXB5Skg3dXlsUnVTMnFUWlVVdERFVGV5dlF5V3VidG8waVRMRUVPVmtMdDVGZ3kxdjFMQW9Kajd5ZG84WHpldjhqMm5vOTBSQ29FRWUyUkdHZHlCS1ZmT1JuTUdTeGhfZmdrVF9iMC1HX1Y2VGJweUNGRFN3d2hkVnJnbXg2Zmg2Y29hRTd4cFdPTTV2RXQ0bHdFMktMcTBhYnp4WFdMMk9RbUN1SnlnTkh6Tm1aeWh2bl9Pa3MyUDVHNjE5OUdUblU1SmZXVmhyN0JkOEFmdW9EOW1WbWVR?oc=5" target="_blank">Budget de la Sécu : toujours divisés, les parlementaires attendent que Lecornu abatte ses cartes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
