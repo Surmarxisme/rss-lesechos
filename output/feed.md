@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Sun, 27 Dec 2026 15:56:46 +0000`
-> 91 articles (30 derniers jours)
+> Derniere mise a jour : `Mon, 28 Dec 2026 14:54:30 +0000`
+> 90 articles (30 derniers jours)
+
+---
+
+### [Politique de l'offre : au-delà des controverses, quel bilan peut-on tirer des années Macron ? - Les Echos](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbHZ4aWp5Y3dpS1ZuUWxhaC0xUmlZbHlOd1BOX3lFS1BzOHB1Y1JVQ042NS1HUTlpOXo3Z2RIMWVkRVVIRjlCbmRsMFhGUTRtVGhXeVY0dHdmTFczQm90QXNVdVFDWklaZHZGVWxYZkRRZ2EySTUzQmtZaGZHYnZWbGdQMXRxd1UyTGsyR0txTThyczlOU2Z6VkphMDdIdmpRNzJKWmdDQUhKcHpqT2xDVXU2aUZhQndUb3lZQXhBbGRSdmp5WFA2TTRJaDZuSVBTOHRnRlJSaF9NdTRSQWp6dQ?oc=5)
+
+`Mon, 28 Dec 2026 12:22:23 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbHZ4aWp5Y3dpS1ZuUWxhaC0xUmlZbHlOd1BOX3lFS1BzOHB1Y1JVQ042NS1HUTlpOXo3Z2RIMWVkRVVIRjlCbmRsMFhGUTRtVGhXeVY0dHdmTFczQm90QXNVdVFDWklaZHZGVWxYZkRRZ2EySTUzQmtZaGZHYnZWbGdQMXRxd1UyTGsyR0txTThyczlOU2Z6VkphMDdIdmpRNzJKWmdDQUhKcHpqT2xDVXU2aUZhQndUb3lZQXhBbGRSdmp5WFA2TTRJaDZuSVBTOHRnRlJSaF9NdTRSQWp6dQ?oc=5" target="_blank">Politique de l'offre : au-delà des controverses, quel bilan peut-on tirer des années Macron ?</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -714,21 +722,5 @@
 `Mon, 30 Nov 2026 16:27:23 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxPbjd2QnhXYVVUNEhrWGJ2aE81aUJsWU81N21YQmxQTE9aRFFDUjhYaVlJc2NFMFZ3MzJnbXVhazFJM2hZWGJQaHBDY1ItSFE2SktwaU8yWUY1blg5a3YwaWItbGJaeksyQm1vbll3VzhldERFQXkxYnc3dEpjMDhrZkd0b2V0SWtLd0NVSnBUdlI2Y2Z1UWlhSlZZTzR3X0FjeEdESXdCOHBIaHgtck1UV1dRWS03cmNmblZlQnZES0d4Y3NINEVyRm13Tlh3Q2luLThCeUxLLXVPTHFjSUYySF9ENHlwOXJRNEVUT3k1YmRZSHAzbnhfV3A1dERDb0tnWmJTRHJR?oc=5" target="_blank">Après les inondations, l'incroyable casse-tête des collectivités locales pour trier les milliers de tonnes de déchets</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Dette publique : S&P maintient la note de la France à A+, mais l'assortit d'une perspective négative - Les Echos](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcmVQUXU4Mnl4QkhLSmJfZFhXQkVZZHY1WlFsMy1CeVNSM0ZSeGMzTzA0bnlWMTQ5clo4ZHhESG9IVkluZEFna1NiWDVRUzhVTkF2d2tfTUhNMjlEMVZjN0NKbnBUYmNMNkQ4T0VNVHZWOEVDUDlTQkRuaFcxT2VpeHZiamVsdzVrQjZwNHc2WjVWYzFnVkM3SUhrcUNUeFdaS1Z2bU01VnpkQ2dqWDVBN0E2OXZfdWhCNTJZci1Kam9LMWtaNEF2eWxZdXF0VmxIU3oyUjdPVWdQSGNfMTdJenNseWNPVzdNUEE?oc=5)
-
-`Fri, 27 Nov 2026 22:03:47 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcmVQUXU4Mnl4QkhLSmJfZFhXQkVZZHY1WlFsMy1CeVNSM0ZSeGMzTzA0bnlWMTQ5clo4ZHhESG9IVkluZEFna1NiWDVRUzhVTkF2d2tfTUhNMjlEMVZjN0NKbnBUYmNMNkQ4T0VNVHZWOEVDUDlTQkRuaFcxT2VpeHZiamVsdzVrQjZwNHc2WjVWYzFnVkM3SUhrcUNUeFdaS1Z2bU01VnpkQ2dqWDVBN0E2OXZfdWhCNTJZci1Kam9LMWtaNEF2eWxZdXF0VmxIU3oyUjdPVWdQSGNfMTdJenNseWNPVzdNUEE?oc=5" target="_blank">Dette publique : S&amp;P maintient la note de la France à A+, mais l'assortit d'une perspective négative</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Coût du travail : le gel du barème des allègements de charges va provoquer des destructions massives d'emplois, selon un rapport officiel - Les Echos](https://news.google.com/rss/articles/CBMilwJBVV95cUxQSWx5YnlLdEs5OUNWNENnR3h4c2ZaTUNkOGdYZkhUTC1uc2QyOGVuenhuZG16ZzBGMkoyWnVXNHdrSTlVMVJVR2cwSUQ0cUxfbTd1VmJrLW84QkFzNmp2dlR6TFZTWkZVeXdSUHh5TUMyM2JpNGVjQnozM0YzbzJVS29JNjRib3g3c1Bjd0J0TnRUa2RDcjNJN1R0ODRlWTVrWWswblpodnlpN2ZmeC1pS1JzNzJwWE9aWTZLTld4c0NkY2hnTFBOMWVfQzRYN01GT3oyV1lqRy1HTlV4VVRkMXJkMjdhc3FTSzlqNXkwWTBvd0FjeWo3UkNabUIzejlLZ2ljUi1rWWRjR2pFaEpYVzFnSDd1b0U?oc=5)
-
-`Fri, 27 Nov 2026 17:00:47 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMilwJBVV95cUxQSWx5YnlLdEs5OUNWNENnR3h4c2ZaTUNkOGdYZkhUTC1uc2QyOGVuenhuZG16ZzBGMkoyWnVXNHdrSTlVMVJVR2cwSUQ0cUxfbTd1VmJrLW84QkFzNmp2dlR6TFZTWkZVeXdSUHh5TUMyM2JpNGVjQnozM0YzbzJVS29JNjRib3g3c1Bjd0J0TnRUa2RDcjNJN1R0ODRlWTVrWWswblpodnlpN2ZmeC1pS1JzNzJwWE9aWTZLTld4c0NkY2hnTFBOMWVfQzRYN01GT3oyV1lqRy1HTlV4VVRkMXJkMjdhc3FTSzlqNXkwWTBvd0FjeWo3UkNabUIzejlLZ2ljUi1rWWRjR2pFaEpYVzFnSDd1b0U?oc=5" target="_blank">Coût du travail : le gel du barème des allègements de charges va provoquer des destructions massives d'emplois, selon un rapport officiel</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
