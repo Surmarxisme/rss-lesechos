@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 29 Dec 2026 14:02:34 +0000`
-> 93 articles (30 derniers jours)
+> Derniere mise a jour : `Tue, 29 Dec 2026 17:02:18 +0000`
+> 95 articles (30 derniers jours)
+
+---
+
+### [Série d'annulations, danseurs en jogging, ballets sans décor... La grève à l'Opéra de Paris plombe les fêtes de fin d'année et creuse les pertes - Les Echos](https://news.google.com/rss/articles/CBMimwJBVV95cUxOQ21DOG5aM2tORE5sQkpCa1FRbkRFU3RuVkZEVnRPQ3ptcXo1dS12SjNDbm5NS1pkUlcteUd1a1NaaTg4a2pNUTFCWmF3RC1lMG5RcF9DTFdqNWxGVGpsRXRUaTkxWGNxVlREM1oySmVHREVDbU45a0FoNE1jdGx0Sl9VZno1b2I2dUJOSnNHWlZTOEZaMVkzUFhNTzBsUFJONGFNNVNfM1NzM3hCeG5ScUZVNmtXeHNhaklZTVdXZnBqVFVJWTBVTUNxdjZQRmJ3LVdkOS04NV9OMUY0Ni1XV0FtaXBDMzZSeFVQaEVTLXFjQVFIdDFXQ2ZqdmtUU21ISmZYbDNLNmFNNU9TTDFqZEtVSUNjS013VktF?oc=5)
+
+`Tue, 29 Dec 2026 14:15:10 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMimwJBVV95cUxOQ21DOG5aM2tORE5sQkpCa1FRbkRFU3RuVkZEVnRPQ3ptcXo1dS12SjNDbm5NS1pkUlcteUd1a1NaaTg4a2pNUTFCWmF3RC1lMG5RcF9DTFdqNWxGVGpsRXRUaTkxWGNxVlREM1oySmVHREVDbU45a0FoNE1jdGx0Sl9VZno1b2I2dUJOSnNHWlZTOEZaMVkzUFhNTzBsUFJONGFNNVNfM1NzM3hCeG5ScUZVNmtXeHNhaklZTVdXZnBqVFVJWTBVTUNxdjZQRmJ3LVdkOS04NV9OMUY0Ni1XV0FtaXBDMzZSeFVQaEVTLXFjQVFIdDFXQ2ZqdmtUU21ISmZYbDNLNmFNNU9TTDFqZEtVSUNjS013VktF?oc=5" target="_blank">Série d'annulations, danseurs en jogging, ballets sans décor... La grève à l'Opéra de Paris plombe les fêtes de fin d'année et creuse les pertes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Représentativité syndicale : un trio de tête CFDT, CGT et FO inchangé mais dont l'audience s'érode - Les Echos](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclJsTHVmLVcycmlFMC01cjBGUmU2bVcyb1ZBbUhPVy13eldGcDhOd2t4YnhZa2QwbHVlSzg3V3pMdDFkYjE4X3k4NW85SjdoQTRsSzBDcTNGREF5N2VaWVpnT1NBbTRmWTV4VWdRbG5FN2FCdko2ZDYzblVLeW1SYnZNMHFrU2Y2UXF4ZkVzS0pxN2lRMXhrYURIcXdPLXBjUmQtMDl1dzUtVnlGdjJrMzRobHlnLXBaaExwS3dZY0tKWXk5UENZenEzOUc0S1pRLUhrS1d2bU1XTlpNUklmVnB3?oc=5)
+
+`Tue, 29 Dec 2026 16:49:48 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclJsTHVmLVcycmlFMC01cjBGUmU2bVcyb1ZBbUhPVy13eldGcDhOd2t4YnhZa2QwbHVlSzg3V3pMdDFkYjE4X3k4NW85SjdoQTRsSzBDcTNGREF5N2VaWVpnT1NBbTRmWTV4VWdRbG5FN2FCdko2ZDYzblVLeW1SYnZNMHFrU2Y2UXF4ZkVzS0pxN2lRMXhrYURIcXdPLXBjUmQtMDl1dzUtVnlGdjJrMzRobHlnLXBaaExwS3dZY0tKWXk5UENZenEzOUc0S1pRLUhrS1d2bU1XTlpNUklmVnB3?oc=5" target="_blank">Représentativité syndicale : un trio de tête CFDT, CGT et FO inchangé mais dont l'audience s'érode</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
