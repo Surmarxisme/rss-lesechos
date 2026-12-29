@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 29 Dec 2026 17:02:18 +0000`
+> Derniere mise a jour : `Tue, 29 Dec 2026 19:27:15 +0000`
 > 95 articles (30 derniers jours)
+
+---
+
+### [Leboncoin, Vinted : pourquoi l'Urssaf renforce ses contrôles - Les Echos](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzlDZXdTWDVUcHBONlZTV0VvVDUyRVFBbEVpT1oweVYydzJwQkNqdzlnOHRZYTk3c3hLQ1pxUXVyX0RhTDF0dlpIanZJcHhWWnJyYW85U0NsT21LSVFOZFZhay1Zc182UWFpQkwxQlhOS2N3ZkFmQWxMZldtaUR0Tm1ONXBISGlXRnBKRlVUUEJkVVJZUnhtVXJJMGZYT3BzWUI4aXcyVzRsT3FKMDJhZnk4X0JRaVd2R2dmc3FR?oc=5)
+
+`Tue, 29 Dec 2026 17:18:20 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzlDZXdTWDVUcHBONlZTV0VvVDUyRVFBbEVpT1oweVYydzJwQkNqdzlnOHRZYTk3c3hLQ1pxUXVyX0RhTDF0dlpIanZJcHhWWnJyYW85U0NsT21LSVFOZFZhay1Zc182UWFpQkwxQlhOS2N3ZkFmQWxMZldtaUR0Tm1ONXBISGlXRnBKRlVUUEJkVVJZUnhtVXJJMGZYT3BzWUI4aXcyVzRsT3FKMDJhZnk4X0JRaVd2R2dmc3FR?oc=5" target="_blank">Leboncoin, Vinted : pourquoi l'Urssaf renforce ses contrôles</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -738,14 +746,6 @@
 `Mon, 30 Nov 2026 16:00:52 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGFEYktMeWNQUExYMEl3SG01QXlVV3c4eVNfVUtpdGN0QzdBNkxuZUIxNGRzRkRpTTlUdXc2cFp6UWRRM0ZabEVOekE3TzlYSURtN3U1RGFyekNaeUJfSEFlak9qckRKS1czYmdPNGNjRjJ3Q3ZYaXZyM2NGdndlRXNDa2dHYlVoZFBFZ0xheWttUWU0LXlSZ00zdDlzdVJBd3pCTTB3Z2JQdHYxSFhGbDBHbjZjY203SGU4SzcwSXM1WUF1WFhkdHdCU2c0RGJTNkwxQnRpT2U2VXhEbGlXVUp5ai1CMTJIYlJhRl9vcUx4VkVI?oc=5" target="_blank">« Le pari d'un redressement des comptes publics par l'emploi s'est révélé perdant » pour Emmanuel Macron</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : les sénateurs n'arrivent pas à résorber le déficit autant qu'espéré - Les Echos](https://news.google.com/rss/articles/CBMi2gFBVV95cUxONW9XUjYyQ1IyZDAtdHkwS2EyQklVak9acXhOSjF0SlpmYnlhMU8tUUEzUXhXZHlrd1B6LXY4TFpiRXRlbl9obXQyTi01WG96V0psSmhVZWdLeUpqT2ozSkFWczRvWXY3RFVCb2ZtVGdGMjVIMkdWTkRHZXFVX1B3dE1XOXBYd0xVeXNBdXJpWV9YaFRUd280V3FvTVRzdm0wakJ4blJSZUtYQXRoUmF5ZllPU3hBTFFGYm8wX21WbkxJZ0ZlYmFJcGR0SDFHTTZxZkpnNlFEdlhSZw?oc=5)
-
-`Sun, 29 Nov 2026 17:56:47 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxONW9XUjYyQ1IyZDAtdHkwS2EyQklVak9acXhOSjF0SlpmYnlhMU8tUUEzUXhXZHlrd1B6LXY4TFpiRXRlbl9obXQyTi01WG96V0psSmhVZWdLeUpqT2ozSkFWczRvWXY3RFVCb2ZtVGdGMjVIMkdWTkRHZXFVX1B3dE1XOXBYd0xVeXNBdXJpWV9YaFRUd280V3FvTVRzdm0wakJ4blJSZUtYQXRoUmF5ZllPU3hBTFFGYm8wX21WbkxJZ0ZlYmFJcGR0SDFHTTZxZkpnNlFEdlhSZw?oc=5" target="_blank">Budget 2027 : les sénateurs n'arrivent pas à résorber le déficit autant qu'espéré</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
