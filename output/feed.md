@@ -1,7 +1,31 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 29 Dec 2026 00:49:01 +0000`
-> 90 articles (30 derniers jours)
+> Derniere mise a jour : `Tue, 29 Dec 2026 14:02:34 +0000`
+> 93 articles (30 derniers jours)
+
+---
+
+### [Série noire pour la « forteresse de Bercy », victime d'une nouvelle cyberattaque - Les Echos](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeFdlZEo5cmNaOXZzbVpvakZXX1hpMTRqcGJ1aFhsSER0QXhFVEcyZmxFVnF3RlBoWmtCZUJkbGMtbUJpR09ybEx4dzNiZ3RObE1Fa3Y0VkFOeW4tcVZYM0lfTTY5anlxZ25HM0VSRVlPSUlneEtabkF4R3RSTkE5LV9tYW5iVjBtMzgwQmktZXZ1NW5ldkxha2RqTGZwZmdRTW9hTEtXTDVwOHo3VkNGeDBpSGY4WnY4WGh3aS1VM3BwMmRlYks3NUZScElKYUdvaF8xQzN3?oc=5)
+
+`Tue, 29 Dec 2026 10:24:56 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeFdlZEo5cmNaOXZzbVpvakZXX1hpMTRqcGJ1aFhsSER0QXhFVEcyZmxFVnF3RlBoWmtCZUJkbGMtbUJpR09ybEx4dzNiZ3RObE1Fa3Y0VkFOeW4tcVZYM0lfTTY5anlxZ25HM0VSRVlPSUlneEtabkF4R3RSTkE5LV9tYW5iVjBtMzgwQmktZXZ1NW5ldkxha2RqTGZwZmdRTW9hTEtXTDVwOHo3VkNGeDBpSGY4WnY4WGh3aS1VM3BwMmRlYks3NUZScElKYUdvaF8xQzN3?oc=5" target="_blank">Série noire pour la « forteresse de Bercy », victime d'une nouvelle cyberattaque</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [« Test entreprises » : ce que l'on sait du conseil de la simplification qui sera mis en place en janvier - Les Echos](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWpSb3NDVnJQTFNaSUMtUmx1RjkzS0hiVzBPM2ZCQ3RzYW5LbjUyaDJhVVZQem5VbkZTSkN2UEYtNUg0ZVRMU0lRWU55RjdMWXJhU2FXMDN5SjByZGdWRXpfX2pvQmNhUmE0a0xybHdCT2x5UEJJZHlDSi1yR2hMNVFLa2J2ZmRhX1pLNnhmanNEVGgzbFZ1VHMwT3ZPZDBmeDk3NEZ3SGFXZmhHRVpfcjVOMFVqOHlkbkRidkg4Q2dMdGhPc1NDV2pGNHdyRmZsaThtMndJRzRvVklmOFQtaExXdHhaakE?oc=5)
+
+`Tue, 29 Dec 2026 07:38:55 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWpSb3NDVnJQTFNaSUMtUmx1RjkzS0hiVzBPM2ZCQ3RzYW5LbjUyaDJhVVZQem5VbkZTSkN2UEYtNUg0ZVRMU0lRWU55RjdMWXJhU2FXMDN5SjByZGdWRXpfX2pvQmNhUmE0a0xybHdCT2x5UEJJZHlDSi1yR2hMNVFLa2J2ZmRhX1pLNnhmanNEVGgzbFZ1VHMwT3ZPZDBmeDk3NEZ3SGFXZmhHRVpfcjVOMFVqOHlkbkRidkg4Q2dMdGhPc1NDV2pGNHdyRmZsaThtMndJRzRvVklmOFQtaExXdHhaakE?oc=5" target="_blank">« Test entreprises » : ce que l'on sait du conseil de la simplification qui sera mis en place en janvier</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Les cinq pistes poussées par la France et l'Allemagne pour doper l'innovation en Europe - Les Echos](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdm9SNC1TWkwzbl9sclZ5RTYzdmJpalRXaUZVVEJadVFIM2RCQUFCR3VybU9NaHVKc2tLRHJtYjNaeVhnWmZqejNyT0NlVnJKUW5VSzNqdkhFZlRBd0JHaFF4cVFxTDlzNWJ0YWw3eXZZSmZZOVJEMF9ydndoWDdOeVlDSHMybDZ6a3R2dXdMLWhVWGJNX1BlZ0ZWZWtKTjJXa3FZVWZ4LXgwNVVVN0tkb0xkQVE1TkZqUkF3enhqejVlY0FfVFl5NS1SaVJ0Vk9vSmtmTUFYRkEyVFl1eXc?oc=5)
+
+`Tue, 29 Dec 2026 06:25:09 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdm9SNC1TWkwzbl9sclZ5RTYzdmJpalRXaUZVVEJadVFIM2RCQUFCR3VybU9NaHVKc2tLRHJtYjNaeVhnWmZqejNyT0NlVnJKUW5VSzNqdkhFZlRBd0JHaFF4cVFxTDlzNWJ0YWw3eXZZSmZZOVJEMF9ydndoWDdOeVlDSHMybDZ6a3R2dXdMLWhVWGJNX1BlZ0ZWZWtKTjJXa3FZVWZ4LXgwNVVVN0tkb0xkQVE1TkZqUkF3enhqejVlY0FfVFl5NS1SaVJ0Vk9vSmtmTUFYRkEyVFl1eXc?oc=5" target="_blank">Les cinq pistes poussées par la France et l'Allemagne pour doper l'innovation en Europe</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
