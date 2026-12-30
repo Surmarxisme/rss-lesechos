@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 30 Dec 2026 13:14:11 +0000`
-> 96 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 30 Dec 2026 16:54:01 +0000`
+> 93 articles (30 derniers jours)
+
+---
+
+### [Emploi : le vrai bilan d'Emmanuel Macron - Les Echos](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWGktV1Z1cldiYWp2NEUtUnpGSHRDc3VsYVkxaGJHM01hNGYwX25wRGJTN1d4UVFVVDRRd1M3cklPN0psejhjZ0Q3RVhudWdxZnhid2ZldkVEYm85Mm82UmcxbWFHcnFPZUs2emNkU0JpZ1l4X2ZLRUtWRkMtZHYwV0hwU1IwRlF1alJzZ19JT0g3X2NaVzBv?oc=5)
+
+`Wed, 30 Dec 2026 16:30:09 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQWGktV1Z1cldiYWp2NEUtUnpGSHRDc3VsYVkxaGJHM01hNGYwX25wRGJTN1d4UVFVVDRRd1M3cklPN0psejhjZ0Q3RVhudWdxZnhid2ZldkVEYm85Mm82UmcxbWFHcnFPZUs2emNkU0JpZ1l4X2ZLRUtWRkMtZHYwV0hwU1IwRlF1alJzZ19JT0g3X2NaVzBv?oc=5" target="_blank">Emploi : le vrai bilan d'Emmanuel Macron</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -738,37 +746,5 @@
 `Mon, 30 Nov 2026 17:57:10 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2pIQVV3dEZEYmFFaEVWR2dNRGhHR0tHRmVuQ1BiOG1JYmpVdlVrWllQMEhQWHVZVVRMa1hsLUNFMVBzNEtCMDh6ZUo4akZOYnZGQ2pMOFFRVkZudHd3enBrMjV4bjlLTmFJRzJVQkhGb1ZRZXl3eUo4R3lMUzFzRHBBRnVZX1VYVzRiNGFESjg4ZE1tX1R4Zkw3dWpTMFNGdlhxeHRpaXJQeVJnMzVEUi1xcDZabWwwMVY0?oc=5" target="_blank">Peu de salariés du privé échappent au chômage dans leur carrière</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [France 2030, ce programme d'investissements que Macron voudrait voir prolongé envers et contre tout - Les Echos](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV2ZCdmQ1R2NoeFRDaU5aX2hvYUlmN1BsNTlIemxlRTFSWDBoVklMaDhvS2h3UkpfcU4tajh6RzRlUEM2VlJ5QUd3MFZHRmJRM0RydHpLWE1tdFJHWVVydW9Sd05EcWRKMGlrcVh1NGNqNGFsSUd0MUFpSDBnMi11VXFOcFhnYmYtMk5yTlZuZ2tUVURpZjBWTlo2TkRXNjBLNDJLUlhfbmJvckJ2Y0ZwRTdaZllLUVRvRzNVOWRHNXZoX3lzcUdzSF9jTDB0SWJqcUhURWZZWnZCd1Z5bjhaU0VoN1BLbC1jNmY5ZjhR?oc=5)
-
-`Mon, 30 Nov 2026 16:24:46 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV2ZCdmQ1R2NoeFRDaU5aX2hvYUlmN1BsNTlIemxlRTFSWDBoVklMaDhvS2h3UkpfcU4tajh6RzRlUEM2VlJ5QUd3MFZHRmJRM0RydHpLWE1tdFJHWVVydW9Sd05EcWRKMGlrcVh1NGNqNGFsSUd0MUFpSDBnMi11VXFOcFhnYmYtMk5yTlZuZ2tUVURpZjBWTlo2TkRXNjBLNDJLUlhfbmJvckJ2Y0ZwRTdaZllLUVRvRzNVOWRHNXZoX3lzcUdzSF9jTDB0SWJqcUhURWZZWnZCd1Z5bjhaU0VoN1BLbC1jNmY5ZjhR?oc=5" target="_blank">France 2030, ce programme d'investissements que Macron voudrait voir prolongé envers et contre tout</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« Le pari d'un redressement des comptes publics par l'emploi s'est révélé perdant » pour Emmanuel Macron - Les Echos](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGFEYktMeWNQUExYMEl3SG01QXlVV3c4eVNfVUtpdGN0QzdBNkxuZUIxNGRzRkRpTTlUdXc2cFp6UWRRM0ZabEVOekE3TzlYSURtN3U1RGFyekNaeUJfSEFlak9qckRKS1czYmdPNGNjRjJ3Q3ZYaXZyM2NGdndlRXNDa2dHYlVoZFBFZ0xheWttUWU0LXlSZ00zdDlzdVJBd3pCTTB3Z2JQdHYxSFhGbDBHbjZjY203SGU4SzcwSXM1WUF1WFhkdHdCU2c0RGJTNkwxQnRpT2U2VXhEbGlXVUp5ai1CMTJIYlJhRl9vcUx4VkVI?oc=5)
-
-`Mon, 30 Nov 2026 16:00:52 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGFEYktMeWNQUExYMEl3SG01QXlVV3c4eVNfVUtpdGN0QzdBNkxuZUIxNGRzRkRpTTlUdXc2cFp6UWRRM0ZabEVOekE3TzlYSURtN3U1RGFyekNaeUJfSEFlak9qckRKS1czYmdPNGNjRjJ3Q3ZYaXZyM2NGdndlRXNDa2dHYlVoZFBFZ0xheWttUWU0LXlSZ00zdDlzdVJBd3pCTTB3Z2JQdHYxSFhGbDBHbjZjY203SGU4SzcwSXM1WUF1WFhkdHdCU2c0RGJTNkwxQnRpT2U2VXhEbGlXVUp5ai1CMTJIYlJhRl9vcUx4VkVI?oc=5" target="_blank">« Le pari d'un redressement des comptes publics par l'emploi s'est révélé perdant » pour Emmanuel Macron</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [« Passer d'un sprint à un marathon » ou comment lutter contre l'abstention abyssale aux élections professionnelles dans les TPE - Les Echos](https://news.google.com/rss/articles/CBMihwJBVV95cUxNZ05abXA4WmVMRGxLSHluNXBFWUxfTmJjbW5VR2MxbDhyRDFTVG4tVnh0Y0VJSUp6TVVNeUMwQTlXdVhudGhaRVJFczl0UUtaMF9EUGN0NUprMmNyMG1RVkJNRkJnaWE5UTI0UVJXYVh6azJ4ak4tRk43aVhHZ0dEUnBDdGNEYkgzcUZ4cHlrYnBkWkRHcnFQMjFxX2p2ckZMbU9FZVAxQXA0NzZVMHF1ZUE5QVRDU0x6V096ZXdoUHJNWmF6UmptTFNOd2VPNVZyYVk0VGowSTg1N3QxWXJpVWk3bk1ZbzFBWnJvcTBBblROMFFPVXlreVhZRlA1SWFmNExvMnV4cw?oc=5)
-
-`Mon, 30 Nov 2026 14:24:14 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMihwJBVV95cUxNZ05abXA4WmVMRGxLSHluNXBFWUxfTmJjbW5VR2MxbDhyRDFTVG4tVnh0Y0VJSUp6TVVNeUMwQTlXdVhudGhaRVJFczl0UUtaMF9EUGN0NUprMmNyMG1RVkJNRkJnaWE5UTI0UVJXYVh6azJ4ak4tRk43aVhHZ0dEUnBDdGNEYkgzcUZ4cHlrYnBkWkRHcnFQMjFxX2p2ckZMbU9FZVAxQXA0NzZVMHF1ZUE5QVRDU0x6V096ZXdoUHJNWmF6UmptTFNOd2VPNVZyYVk0VGowSTg1N3QxWXJpVWk3bk1ZbzFBWnJvcTBBblROMFFPVXlreVhZRlA1SWFmNExvMnV4cw?oc=5" target="_blank">« Passer d'un sprint à un marathon » ou comment lutter contre l'abstention abyssale aux élections professionnelles dans les TPE</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Après les inondations, l'incroyable casse-tête des collectivités locales pour trier les milliers de tonnes de déchets - Les Echos](https://news.google.com/rss/articles/CBMihgJBVV95cUxPbjd2QnhXYVVUNEhrWGJ2aE81aUJsWU81N21YQmxQTE9aRFFDUjhYaVlJc2NFMFZ3MzJnbXVhazFJM2hZWGJQaHBDY1ItSFE2SktwaU8yWUY1blg5a3YwaWItbGJaeksyQm1vbll3VzhldERFQXkxYnc3dEpjMDhrZkd0b2V0SWtLd0NVSnBUdlI2Y2Z1UWlhSlZZTzR3X0FjeEdESXdCOHBIaHgtck1UV1dRWS03cmNmblZlQnZES0d4Y3NINEVyRm13Tlh3Q2luLThCeUxLLXVPTHFjSUYySF9ENHlwOXJRNEVUT3k1YmRZSHAzbnhfV3A1dERDb0tnWmJTRHJR?oc=5)
-
-`Mon, 30 Nov 2026 16:27:23 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMihgJBVV95cUxPbjd2QnhXYVVUNEhrWGJ2aE81aUJsWU81N21YQmxQTE9aRFFDUjhYaVlJc2NFMFZ3MzJnbXVhazFJM2hZWGJQaHBDY1ItSFE2SktwaU8yWUY1blg5a3YwaWItbGJaeksyQm1vbll3VzhldERFQXkxYnc3dEpjMDhrZkd0b2V0SWtLd0NVSnBUdlI2Y2Z1UWlhSlZZTzR3X0FjeEdESXdCOHBIaHgtck1UV1dRWS03cmNmblZlQnZES0d4Y3NINEVyRm13Tlh3Q2luLThCeUxLLXVPTHFjSUYySF9ENHlwOXJRNEVUT3k1YmRZSHAzbnhfV3A1dERDb0tnWmJTRHJR?oc=5" target="_blank">Après les inondations, l'incroyable casse-tête des collectivités locales pour trier les milliers de tonnes de déchets</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
