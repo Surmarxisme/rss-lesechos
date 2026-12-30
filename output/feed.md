@@ -1,7 +1,23 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Wed, 30 Dec 2026 16:54:01 +0000`
-> 93 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 30 Dec 2026 18:53:59 +0000`
+> 94 articles (30 derniers jours)
+
+---
+
+### [Le chômage continue de remonter lentement mais sûrement - Les Echos](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkh1V2Rpd20yNU55VGYwQWptNGhScVVPS21WLXBMeTc1Tnp0cTEyNWVqU01vd0plVlgxel9vVXJpS0cxZEVXdE5HeGFpMXo3ZHpzVVhoa3JOZnRWUmpWVWZrS3dNZmJpUzU2OHdfcF8ya3FoWjRxUnRrbHkyZXBLQWc2SER6MlB4bnQzaXNjMnYzWldYRE9qMEhIT0Y5b29TMU5YU3N6UVJlRUR6WXpz?oc=5)
+
+`Wed, 30 Dec 2026 16:58:52 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkh1V2Rpd20yNU55VGYwQWptNGhScVVPS21WLXBMeTc1Tnp0cTEyNWVqU01vd0plVlgxel9vVXJpS0cxZEVXdE5HeGFpMXo3ZHpzVVhoa3JOZnRWUmpWVWZrS3dNZmJpUzU2OHdfcF8ya3FoWjRxUnRrbHkyZXBLQWc2SER6MlB4bnQzaXNjMnYzWldYRE9qMEhIT0Y5b29TMU5YU3N6UVJlRUR6WXpz?oc=5" target="_blank">Le chômage continue de remonter lentement mais sûrement</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
+
+---
+
+### [Budget 2027 : le Conseil constitutionnel valide l'essentiel des textes - Les Echos](https://news.google.com/rss/articles/CBMizAFBVV95cUxQRTBlemNSTExGSGQ2YjhLbHlNampOX2FXWHl2UWNUcnFzQ19hTG9CSy1hUEoxTlJtR19sUVQ5bFA5eFcxWmp1aWJUVi1BLXYzSkU2bkxBQnpaejlkQzFwT3MwekRnb1Azdm9nN0tWUkRUdHJRTVZYTHVKY096Z1p1MGRvVVNlS183eURwdHZpWFcwUmtUdWRBRnBHRU8wd25KQUhSVFJlTTVzcEVqSkw5a2hfZTZtSE14OExObjZGWVNKN1BOc2NrSlNZcU0?oc=5)
+
+`Wed, 30 Dec 2026 18:51:04 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQRTBlemNSTExGSGQ2YjhLbHlNampOX2FXWHl2UWNUcnFzQ19hTG9CSy1hUEoxTlJtR19sUVQ5bFA5eFcxWmp1aWJUVi1BLXYzSkU2bkxBQnpaejlkQzFwT3MwekRnb1Azdm9nN0tWUkRUdHJRTVZYTHVKY096Z1p1MGRvVVNlS183eURwdHZpWFcwUmtUdWRBRnBHRU8wd25KQUhSVFJlTTVzcEVqSkw5a2hfZTZtSE14OExObjZGWVNKN1BOc2NrSlNZcU0?oc=5" target="_blank">Budget 2027 : le Conseil constitutionnel valide l'essentiel des textes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
@@ -738,13 +754,5 @@
 `Tue, 01 Dec 2026 05:20:08 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRElNM0dWcXZVc3I1NkZvekhWNVQ5NEZGWnVPb2RzNGFYdElYSThYQkR1MHBxekJEaklGSE9DQWoyTXhnVnB4VGhzSG10TkRBRThpRXM3Y19GS0RLSkZYQW9mR2lYNm1UdnM5Y180RnlaZnRWTVlHWnhCQUJTVlFzRWFXYjc3XzAxTnZMT3pkN2xoOVVYU1BUenZRS0tHdlRJRDNXd2FPSnY1b1Q0anpleERqeWUweVVCQlhWVkVsQ0k4cWlRWVM0X2FFUW9Vd2xBNXptVXd1OXNZX0lEVmh0MGJfQTV1RTQ?oc=5" target="_blank">Retraites : vive passe d'armes entre le ministre du Travail et le RN sur la réforme de Marine Le Pen</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Peu de salariés du privé échappent au chômage dans leur carrière - Les Echos](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2pIQVV3dEZEYmFFaEVWR2dNRGhHR0tHRmVuQ1BiOG1JYmpVdlVrWllQMEhQWHVZVVRMa1hsLUNFMVBzNEtCMDh6ZUo4akZOYnZGQ2pMOFFRVkZudHd3enBrMjV4bjlLTmFJRzJVQkhGb1ZRZXl3eUo4R3lMUzFzRHBBRnVZX1VYVzRiNGFESjg4ZE1tX1R4Zkw3dWpTMFNGdlhxeHRpaXJQeVJnMzVEUi1xcDZabWwwMVY0?oc=5)
-
-`Mon, 30 Nov 2026 17:57:10 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2pIQVV3dEZEYmFFaEVWR2dNRGhHR0tHRmVuQ1BiOG1JYmpVdlVrWllQMEhQWHVZVVRMa1hsLUNFMVBzNEtCMDh6ZUo4akZOYnZGQ2pMOFFRVkZudHd3enBrMjV4bjlLTmFJRzJVQkhGb1ZRZXl3eUo4R3lMUzFzRHBBRnVZX1VYVzRiNGFESjg4ZE1tX1R4Zkw3dWpTMFNGdlhxeHRpaXJQeVJnMzVEUi1xcDZabWwwMVY0?oc=5" target="_blank">Peu de salariés du privé échappent au chômage dans leur carrière</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
