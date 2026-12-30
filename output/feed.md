@@ -1,7 +1,15 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Tue, 29 Dec 2026 22:30:15 +0000`
-> 95 articles (30 derniers jours)
+> Derniere mise a jour : `Wed, 30 Dec 2026 13:14:11 +0000`
+> 96 articles (30 derniers jours)
+
+---
+
+### [Suspension des allocations chômage : comment la nouvelle loi anti-fraude va s'appliquer - Les Echos](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmY3NFpUbGRDVG1INUY5OHNnbmVJUzRYMjNINXJJdVZDWkdDelN5NGtuR2p4MVpqdkItOWliMUs0NUVSQTJiVmQ3LVVjajd0ZUxzSm5MRzZ4QzBPUTlpOElsUm1uOWFzRW9XcjFIUThVYW5GRkNSTDFfOXM3VTNtd1JnMzFiWVV5WTVBX044VlV3ZmZKMkhGc2VkYU1SRF96OHZuUUhtTE53NlV4WjhrQ21xTVpHZmFKSERGSGxBQ2R0bk9fWDNIV3VjUDRGN3lVQ3prVVZR?oc=5)
+
+`Wed, 30 Dec 2026 11:48:30 GMT`
+
+<a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmY3NFpUbGRDVG1INUY5OHNnbmVJUzRYMjNINXJJdVZDWkdDelN5NGtuR2p4MVpqdkItOWliMUs0NUVSQTJiVmQ3LVVjajd0ZUxzSm5MRzZ4QzBPUTlpOElsUm1uOWFzRW9XcjFIUThVYW5GRkNSTDFfOXM3VTNtd1JnMzFiWVV5WTVBX044VlV3ZmZKMkhGc2VkYU1SRF96OHZuUUhtTE53NlV4WjhrQ21xTVpHZmFKSERGSGxBQ2R0bk9fWDNIV3VjUDRGN3lVQ3prVVZR?oc=5" target="_blank">Suspension des allocations chômage : comment la nouvelle loi anti-fraude va s'appliquer</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
 
