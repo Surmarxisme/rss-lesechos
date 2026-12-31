@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 31 Dec 2026 17:02:52 +0000`
-> 95 articles (30 derniers jours)
+> Derniere mise a jour : `Thu, 31 Dec 2026 19:17:37 +0000`
+> 93 articles (30 derniers jours)
 
 ---
 
@@ -746,21 +746,5 @@
 `Wed, 02 Dec 2026 05:05:08 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRnRXSjdLWFBMSEpQcjBlRzhlUFlaZzlLMEY5YkZvZDBsSTdybmxVTGYtZWk4a3NEWkZqcEkxaVh0dDJlVlBiUmoyVDRFQjVaUlJkUXJYQmlZdVVmRS12R1RGWVI0QXc4WXhLcUZLR1pYZXFob3c2QVlyRUtvTFhUREZLSFllR29lMF8zVHlsclMtam10SUExVl9tblQxLV9GREZjSkpyeFowem92NkwwTWZEZHRUM2hBZWZGZVpvS3A?oc=5" target="_blank">Fonction publique : ce qui se joue dans les élections professionnelles</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Ordonnances, 49.3, loi spéciale… Lecornu prêt à tous les scénarios sur le budget et à quelques gestes pour les lycéens et les entreprises - Les Echos](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjRtXzQzSHVOY3NoQXV6S1EyREE4VnR6Q2haWGlIbDNEZXpRbWlfc0NWckVibzJUUUFpSnRKSEdGenk1d2p4T0FNM1RfUkE2VEYwV1c1djM2THNIOWpXYUJOVkJLMmVMUG01alpuaDZVbGRXeEhmVkVuUS0zMzFTQmRkUlVFeUdtalhZdW1MUjZqVXM5QXVndGVnbWl2Y1dUeHZFaF9BQ1N3ZlhEWlNxY29UT0Q3bGNuWXJjN3pGVDBvd3BUUlZ4OVA2RDVoNVZkeGpFY3JpWXdxbFA0aXVyN1Y1OGF4Mktqd1kzMk9DUGx5eW5yVE56eEpJZVBSYnBjMjM3WjBzQnBQaEJialpPZUtldndvQkNETVd2WHNVUVdQUGky?oc=5)
-
-`Tue, 01 Dec 2026 18:41:58 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjRtXzQzSHVOY3NoQXV6S1EyREE4VnR6Q2haWGlIbDNEZXpRbWlfc0NWckVibzJUUUFpSnRKSEdGenk1d2p4T0FNM1RfUkE2VEYwV1c1djM2THNIOWpXYUJOVkJLMmVMUG01alpuaDZVbGRXeEhmVkVuUS0zMzFTQmRkUlVFeUdtalhZdW1MUjZqVXM5QXVndGVnbWl2Y1dUeHZFaF9BQ1N3ZlhEWlNxY29UT0Q3bGNuWXJjN3pGVDBvd3BUUlZ4OVA2RDVoNVZkeGpFY3JpWXdxbFA0aXVyN1Y1OGF4Mktqd1kzMk9DUGx5eW5yVE56eEpJZVBSYnBjMjM3WjBzQnBQaEJialpPZUtldndvQkNETVd2WHNVUVdQUGky?oc=5" target="_blank">Ordonnances, 49.3, loi spéciale… Lecornu prêt à tous les scénarios sur le budget et à quelques gestes pour les lycéens et les entreprises</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Pouvoir d'achat : la mobilisation dans la rue marque nettement le pas, les syndicats échouent à faire pression sur le patronat - Les Echos](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzhPeVQwUlRGdUo2cW50NGlneWhiSnhSQ2UzaVBUWGVvamw1RENETjVNa2NMLXdXd2lpRmpLbGpDRl8zSGpnMndEOVc3MDVjbXdScDd2ZklHNmdzQUtWNFUxMEViNGxEZDd2b3JjVllVT1dPTm9GX2ZaRm5waW54SExOZ3lIbmZHNm1PTnNTcElKRlRfZTVIcEgzdzRnMXBvMnNJeWxUaE9mZnUwY1VObUNHa2I2STEtVDU2MEp3?oc=5)
-
-`Tue, 01 Dec 2026 18:10:52 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzhPeVQwUlRGdUo2cW50NGlneWhiSnhSQ2UzaVBUWGVvamw1RENETjVNa2NMLXdXd2lpRmpLbGpDRl8zSGpnMndEOVc3MDVjbXdScDd2ZklHNmdzQUtWNFUxMEViNGxEZDd2b3JjVllVT1dPTm9GX2ZaRm5waW54SExOZ3lIbmZHNm1PTnNTcElKRlRfZTVIcEgzdzRnMXBvMnNJeWxUaE9mZnUwY1VObUNHa2I2STEtVDU2MEp3?oc=5" target="_blank">Pouvoir d'achat : la mobilisation dans la rue marque nettement le pas, les syndicats échouent à faire pression sur le patronat</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
