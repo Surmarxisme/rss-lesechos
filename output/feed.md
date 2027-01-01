@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Thu, 31 Dec 2026 22:22:50 +0000`
-> 93 articles (30 derniers jours)
+> Derniere mise a jour : `Fri, 01 Jan 2027 13:59:39 +0000`
+> 92 articles (30 derniers jours)
 
 ---
 
@@ -738,13 +738,5 @@
 `Wed, 02 Dec 2026 16:49:04 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMigwJBVV95cUxOY1dCOWl1Z19BdFhtUkdXZE5aNThKZi13V3JwT1hhX2NVN0xla2hENUx6MklmcU1EQ2pINGdUaG9EdldIcnhZLW5RNERydWRlRm5uT0s1aGJzX2JYdlljYWlMRHJGYmZZMHdrMGE5R2pvalQ4WHV3elFCeGF4ejJWcjBkdHZYdFhJOVBmTVM1b3NkY2FEWXZfYV9qUFE5ck5BVWVqMUxONkI0U3VhN3JyZ1h3RWg3Uk83T096MDdzdVNhakQ2QmdoU0pvZldNV2l1b1BXU0FEdEtiZVBhMWN1S0lZSWJudFVMajBYaTU5amhCMER3b0JfVW5FMmtGdjZYS2FZ?oc=5" target="_blank">Cinq fois plus nombreux, épanouis, attirés par l'IA : la patronne de l'Apec affiche un optimisme iconoclaste pour les cadres</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Fonction publique : ce qui se joue dans les élections professionnelles - Les Echos](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRnRXSjdLWFBMSEpQcjBlRzhlUFlaZzlLMEY5YkZvZDBsSTdybmxVTGYtZWk4a3NEWkZqcEkxaVh0dDJlVlBiUmoyVDRFQjVaUlJkUXJYQmlZdVVmRS12R1RGWVI0QXc4WXhLcUZLR1pYZXFob3c2QVlyRUtvTFhUREZLSFllR29lMF8zVHlsclMtam10SUExVl9tblQxLV9GREZjSkpyeFowem92NkwwTWZEZHRUM2hBZWZGZVpvS3A?oc=5)
-
-`Wed, 02 Dec 2026 05:05:08 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRnRXSjdLWFBMSEpQcjBlRzhlUFlaZzlLMEY5YkZvZDBsSTdybmxVTGYtZWk4a3NEWkZqcEkxaVh0dDJlVlBiUmoyVDRFQjVaUlJkUXJYQmlZdVVmRS12R1RGWVI0QXc4WXhLcUZLR1pYZXFob3c2QVlyRUtvTFhUREZLSFllR29lMF8zVHlsclMtam10SUExVl9tblQxLV9GREZjSkpyeFowem92NkwwTWZEZHRUM2hBZWZGZVpvS3A?oc=5" target="_blank">Fonction publique : ce qui se joue dans les élections professionnelles</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
