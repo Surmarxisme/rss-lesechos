@@ -1,7 +1,7 @@
 # Les Echos - Economie France
 
-> Derniere mise a jour : `Fri, 01 Jan 2027 17:13:46 +0000`
-> 90 articles (30 derniers jours)
+> Derniere mise a jour : `Fri, 01 Jan 2027 19:16:02 +0000`
+> 89 articles (30 derniers jours)
 
 ---
 
@@ -714,13 +714,5 @@
 `Thu, 03 Dec 2026 09:52:19 GMT`
 
 <a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxPbEdla1ZPcVdSLWVkWmJER0dYNndVWkJibUlKQjg5YW0wUmNtbnZUY1lCeUtRUWhYQUVmd3pvSHNYWHlrU29tbjlQN3FmVXVyN1hHV3FmTE9VUHRIYjJjMElGVWV2dW5tWDlVYUZTOFFwQjBrSU9oVElUT3Z4TDVCaUlNMmoxN0NLX3I0MnNqbE5mclBLUUlleEpYenlpVS16TnJ0dE9tVnBYOGpZQ1U3RlBoMUdNUDJ2T1pZamFxVkVTRkgtdGVUUk9TNlJLR2JYYmdaZ1Q4MWNSYm9PeTQyRVhBdjk5N1N1cEVOUXJmYzB2a0tRZTVQazNaUlFReEox?oc=5" target="_blank">Un risque de fragiliser la confiance entre police et population » : l'Europe épingle la France sur la gestion des émeutes</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
-
----
-
-### [Budget 2027 : toutes ces mesures qui tomberaient avec les ordonnances - Les Echos](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHZZTUVWa0RqWDZUM0Mwc25pMk5TeHc3eVZtdUpBVDNwTVJlLVVFcUN5MXZsb2M2cTF1OHo4WTBhNlhMeGRUUlRoeDIzR0d4cXN4bWxMbzFKMGlpOXpiNEl4Tk5KOHhFU3R4ODFNYTFSQXdFU211Q3B3ejYwS0x5U3l6bTE1bUVZd3Rtdkk0YmptVy1FdlpRZ01mYUFoX0Zlb2N5NWhtNWRBSFFpOTcwYkY2TWZCMlBFQUZVNFRJTkZNRHBQWi1OQW4tUzk?oc=5)
-
-`Wed, 02 Dec 2026 18:13:48 GMT`
-
-<a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHZZTUVWa0RqWDZUM0Mwc25pMk5TeHc3eVZtdUpBVDNwTVJlLVVFcUN5MXZsb2M2cTF1OHo4WTBhNlhMeGRUUlRoeDIzR0d4cXN4bWxMbzFKMGlpOXpiNEl4Tk5KOHhFU3R4ODFNYTFSQXdFU211Q3B3ejYwS0x5U3l6bTE1bUVZd3Rtdkk0YmptVy1FdlpRZ01mYUFoX0Zlb2N5NWhtNWRBSFFpOTcwYkY2TWZCMlBFQUZVNFRJTkZNRHBQWi1OQW4tUzk?oc=5" target="_blank">Budget 2027 : toutes ces mesures qui tomberaient avec les ordonnances</a>&nbsp;&nbsp;<font color="#6f6f6f">Les Echos</font>
 
 ---
